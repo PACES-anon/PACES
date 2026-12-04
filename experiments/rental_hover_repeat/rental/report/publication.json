@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "ready": true,
+  "files": {
+    "all.json": "24883c721ee5868d39a0655c78995028de11ffe96d7f541f44cc02a57bed0581",
+    "immediate/all.json": "fc715fffc722f2caa1b77665aa5e2557d2e42a55e7398e18ca6d5120ee02d369",
+    "immediate/all_conditions.csv": "c29bf7dff772a299cb71d5d355f3212a1eb84c388265d39c0e20e566668df7eb",
+    "immediate/episodes.csv": "815c7f8969f774334d0fd0429b2e246da7b802850fb2a1b81940217ba24b8103",
+    "immediate/grouped.csv": "9f7ef9fb2c6b33d45556dcb95772b60fd22b4e7ee536da4de6da7f137d592a57",
+    "immediate/latency_cost_table.tex": "746dd534cfb341946d9a9eb1f2fe03910d50ccb4c14288950764d73bf5168722",
+    "immediate/paired.csv": "8c9629c214c8f168f5e8cfe0ec2a67972787ac5e12af2590c285119a57f22906",
+    "immediate/pooled.csv": "ebc3ac5eee74743a4623ac3db172c52ec0d220e38706824cff485da8eb563326",
+    "immediate/quality_table.tex": "5889dd00c9e76731f898460ba59914a287ced46d03e33c9e362ad077c891b06d",
+    "immediate/relative_cost.csv": "f9531d288fb146ce9f9960aef92230735053cb8841dfe7213fcf9f7aedc2b6f5",
+    "immediate/strict_groups.csv": "33a86e8235c76068cf5dbd093d01ada0ae015244ec9bfb8d1f8414a92d16b4b8",
+    "measured/all.json": "8751318d2d2c8b81590bd274eb1b67eb6d3253aaf560d5ba249087a4ef42e84a",
+    "measured/all_conditions.csv": "3f25ff32d8a793241bb7a55c7a2c7739d589484e0b611ebb898e5e289395f07b",
+    "measured/episodes.csv": "424798a52c9aa4eed4846d6296cdef625ba5cd74fa5f1bc679616ba56921df36",
+    "measured/grouped.csv": "f4527aa710e9a6f921e3784a87c23a00583a6b0501145a513155632d2e280bc3",
+    "measured/latency_cost_table.tex": "f07860ffd90725f7c83ab8d0503e7b35af8d18ec18c9de7445e12958552dcf41",
+    "measured/paired.csv": "4e2a80eb3b60e516671ca34ebe79f379df2cb693520eae5fcc9db05c4f151bf0",
+    "measured/pooled.csv": "ea0270e8ab84b1148bc07acbf8abb4e3dadc5dc6fd17be7768f879680af26051",
+    "measured/quality_table.tex": "735f598f0af0633e81b1a480fbe966a33ec09e7dff30679b6a0f2dd2e2290738",
+    "measured/relative_cost.csv": "25c0bddb2d2e7491499e9e27c663f22c398b2ae2d95ceb3a8c9e9cdf3cd5cb0b",
+    "measured/strict_groups.csv": "292bd766993e927192503b161b020146d74326347e1cf6589e65076dad058775",
+    "paper_table.tex": "deeaf72acf1ad4a86af33580535a0be68a80bc155982f50994c13f7b34ed456a",
+    "plot_data.json": "0c160fb4cc1f7a33acc54647e96749ef6a095fd4d2f1cb8a9070881b00631305",
+    "timing_components.csv": "a1ccde4147e574f173c0b8fb897e0398f43a417e0f50ce20ef1e84859c20f90a",
+    "timing_components.json": "8cc9039eb5441992d1e4d08915db2488cef7a3272217282ea9e8fa2d7385a7fb"
+  },
+  "report_sources": {
+    "experiments/certificate_closed_loop/report.py": "0153baa0426d989245d7a667c16c2439e0fef3135a1c6e98a85e5a69f976302a",
+    "experiments/first_tick/report.py": "c27562b0402b7877ad791e3d2084d7fb8669f990e1ea7b7f8ef6bc424caeb4c1",
+    "experiments/fixed_nmpc/report.py": "53569b66ff9f169c6e4093fe64090ce1c57e47a68e6edf58a29e69c982c7ef0b",
+    "experiments/certificate_closed_loop/run.py": "5f4c05ac02164bc32f67d675a4ffff9564dd3bc8a393b93f3203b3415b110140",
+    "experiments/certificate_closed_loop/audit.py": "ce069eb564d0cdef87c32cf021176fdefb693329c38ec9f519d9fbe772341976",
+    "experiments/certificate_closed_loop/supplemental.py": "ed8811d1208b389c63aba8d0322461eea96aad91c366a0c91a17144a4791d818",
+    "experiments/certificate_closed_loop/workflow.py": "4f929e4cd7412a736eebe03cfd0c35006fadb091e9a6d59884e4103c51f8bb1f",
+    "experiments/certificate_closed_loop/figure.py": "a0559e381efca2427c14c8d7fd00077a27f43c4cf4825d0390c8ef17b9633190",
+    "experiments/strict_latency/campaign.py": "222332a32afead1ebe8c3f7a6cfcb744ba151f65615e25500a2bc5f110387d53",
+    "experiments/strict_latency/report.py": "f6753619f7849edebe88921cc94feeb76eb4db7672c5b28a184a1791b8d465b2",
+    "experiments/strict_runtime/report.py": "3b508e6ee604d03cfdaa39bdf7d4832135b3c9ebc0a9fe3c55cc5baceda83dde",
+    "experiments/strict_runtime/figure.py": "bc386ad9d78a84dcd72df64e77db7455fa405c246c46947c867466d37a2b4e00",
+    "experiments/strict_runtime/supplemental.py": "0234bbcff79715a0c9d5b551a7504d186080cd1079917a268348869684178952",
+    "experiments/gc_lifetime_confirmation/supplemental_queue.py": "b6999c6f2ba168603b86ab171103865405e4f87c5d4c74921aa815056c43ddc7",
+    "experiments/gc_lifetime_confirmation/_reuse.py": "04982ff576b7e8bb8ee029f8e06f1bc2409257946c1de5f2addde79677efd67a",
+    "experiments/certificate_closed_loop/supplemental_queue.py": "aabd2bf139ed8280d42a6b1ebd6c7a0c250577aeef9b65abb2ab259a0c85e50b",
+    "experiments/gc_lifetime_confirmation/report.py": "9998cf06a5837ed073da8d14ab9bc3aa3e9d073eaeb8461754db0f91b8510f9a"
+  },
+  "data_registration_sha256": "97a05b7f27ffe78d2606c393b091bc651a3ad7d8dedef38094fb320660d265fe",
+  "physical_verification_route": "supplemental_predeclared",
+  "legacy_physical_validation_sha256": "eae0cb100c2a0ff755f938292184b3caa6a94684505c8397b5fcebe7864ba7db",
+  "legacy_physical_validation_verified": true,
+  "supplemental_validation_sha256": "2f50e90f606776ed4f6946dccbdb56ec78462578e2e59971fb62b162c5125486",
+  "scope": "Integrity gate only; no performance threshold filters outcomes",
+  "study": "gc_lifetime_confirmation",
+  "engine_bindings": {
+    "package": "experiments.gc_lifetime_confirmation",
+    "sources": {
+      "experiments/certificate_closed_loop/run.py": "5f4c05ac02164bc32f67d675a4ffff9564dd3bc8a393b93f3203b3415b110140",
+      "experiments/certificate_closed_loop/audit.py": "ce069eb564d0cdef87c32cf021176fdefb693329c38ec9f519d9fbe772341976",
+      "experiments/certificate_closed_loop/supplemental.py": "ed8811d1208b389c63aba8d0322461eea96aad91c366a0c91a17144a4791d818",
+      "experiments/certificate_closed_loop/workflow.py": "4f929e4cd7412a736eebe03cfd0c35006fadb091e9a6d59884e4103c51f8bb1f",
+      "experiments/certificate_closed_loop/report.py": "0153baa0426d989245d7a667c16c2439e0fef3135a1c6e98a85e5a69f976302a",
+      "experiments/certificate_closed_loop/figure.py": "a0559e381efca2427c14c8d7fd00077a27f43c4cf4825d0390c8ef17b9633190",
+      "experiments/strict_latency/campaign.py": "222332a32afead1ebe8c3f7a6cfcb744ba151f65615e25500a2bc5f110387d53",
+      "experiments/strict_latency/report.py": "f6753619f7849edebe88921cc94feeb76eb4db7672c5b28a184a1791b8d465b2",
+      "experiments/strict_runtime/report.py": "3b508e6ee604d03cfdaa39bdf7d4832135b3c9ebc0a9fe3c55cc5baceda83dde",
+      "experiments/strict_runtime/figure.py": "bc386ad9d78a84dcd72df64e77db7455fa405c246c46947c867466d37a2b4e00",
+      "experiments/strict_runtime/supplemental.py": "0234bbcff79715a0c9d5b551a7504d186080cd1079917a268348869684178952"
+    }
+  },
+  "worker_implementations": {
+    "immediate": {
+      "setup_sha256": "6fb7640dec83fd9f05df40779bee08d45b41326459b37b38db57653fb2cffb27",
+      "arms": {
+        "full": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "previous_paces": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": false
+        },
+        "fixed_refined": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": null,
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "paces": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": true
+        }
+      }
+    },
+    "measured": {
+      "setup_sha256": "2e30cfbba8fdbfb6070167b9bbc8b79b1af47cb3cb3f586a92e497154dad82a0",
+      "arms": {
+        "full": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "previous_paces": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": false
+        },
+        "fixed_refined": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": null,
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "paces": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": true
+        }
+      }
+    },
+    "same_input": {
+      "setup_sha256": "e99c10ffde36061e7aac92c1456ff88963fd01f4ba49449b11b63f71e1da9d31",
+      "arms": {
+        "full": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "previous_paces": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": false
+        },
+        "paces": {
+          "sqp_library": "d4014e6ba098f1d8b15df806cc5477d00e4fcb1f3f73a796d471bc79447ad29f",
+          "paired_lower_library": "66ab4ffbd1ab57c74c75fb703f22f79ad8c41a8264cdc810f485f1972a880acb",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": true
+        }
+      }
+    }
+  },
+  "method_labels": {
+    "full": "Full",
+    "previous_paces": "PACES",
+    "paces": "PACES + cleanup",
+    "fixed_refined": "Fixed SQP"
+  },
+  "registration_sha256": "97a05b7f27ffe78d2606c393b091bc651a3ad7d8dedef38094fb320660d265fe"
+}

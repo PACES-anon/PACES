@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "stage": "pre-formal implementation development",
+  "control_parameter_retuning": false,
+  "constraint_or_precision_change": false,
+  "development_starts": 8,
+  "cold_comparison_groups": 48,
+  "selected_interval_variant": "neighbors",
+  "cold_ordering_enabled": true,
+  "source_samples": "All eight existing development starts, zero previous commands and elapsed shift zero; six balanced passes",
+  "selection_basis": "Retain bitwise numerical identity; choose the checked-neighbor implementation from Linux kernel comparison, then admit cold ordering after complete cold development comparison. No formal retained-task outcome used.",
+  "cold_identity_passed": true,
+  "cold_prior_p95_ms": 11.5946185,
+  "cold_candidate_p95_ms": 10.4558278,
+  "evidence_sha256": {
+    "engineering/interval_probe.json": "359bea53d2d5742f38da71342813e7a452ee7737a5f90eb4d5097383101f93f1",
+    "engineering/cold_initial/summary.json": "7b41f7812b45c28339d1e13c06f9e49b09be1dff3305d9d84e373e29cfe460f3",
+    "engineering/cold_order/summary.json": "8c4ffd8f804eafe3444aa566e34f4746153bd1e459863ef1a0ec05df808296cb"
+  },
+  "unmet_development_target": "No PACES first-request return within 5 ms; formal actual installation is measured separately"
+}

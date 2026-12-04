@@ -1,0 +1,26 @@
+{
+  "study": "Guarded Scout closed-loop delay-aware retest with the development-selected fixed horizon",
+  "selection": "Read selected_horizon from the frozen 24-start, 58-horizon guarded development sweep.",
+  "population": "48 previously observed test starts, four in each of 12 distance/turn/speed cells. Each start runs under each method, deadline and order.",
+  "methods": [
+    "full",
+    "paces",
+    "fixed"
+  ],
+  "budgets_ms": [
+    50,
+    100
+  ],
+  "episodes": 576,
+  "ordering": "Frozen scout_fixed_mpc.design.schedule: budgets alternate by start, six method permutations rotate over starts and budgets. Reverse the complete 288-episode primary order for the second block. One serial worker.",
+  "scheduling": "8 s in MuJoCo. Release every 200 ms. The registered guard samples planner and reference preparation service plus priority wheel control at 2 ms ticks. A timely plan is installed at the next available tick boundary. Late plans are discarded and control overruns hold the previous command.",
+  "endpoints": "Primary endpoint is mean restricted settling time in seconds, 8 s for failure. Report success, executed cost, release status, planner service and modeled response P95, speed and acceleration violations. Pair by start; report each deadline separately.",
+  "population_scope": "A new host and measured planner delivery, with repeated test starts from the original study.",
+  "source_sha256": {
+    "experiments/scout_fixed_mpc/inputs.json": "cca98f65b33284c2178c82a011c4880eba301f4eaa8eca42687955c152dfb250",
+    "experiments/scout_execution_guard/registration.json": "8ef5350084d7ecca097d015fec4cf6ed9aa97dfcec26d3b10eea8c56584a6fef",
+    "experiments/task_value/guard_protocol.json": "ec9d5f825bc80f067cf3e17ed1fae0696bb438f8abfe89b3cff4b0c672cbed3b",
+    "experiments/task_value/data/guard_selection/selection.json": "a3d588c792a252eea0ee60b611afe5f2046d06a0ddc378dbd502f9759de5cdb0",
+    "experiments/task_value_measured/runner.py": "b36c000419b0ca911a34f5cfb28096a84fa5903538233b78bfa4e0d7d12ebf94"
+  }
+}

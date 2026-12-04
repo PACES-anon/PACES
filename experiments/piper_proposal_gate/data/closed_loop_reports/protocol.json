@@ -1,0 +1,2806 @@
+{
+  "protocol_version": 8,
+  "physics_dt_s": 0.002,
+  "control_dt_s": 0.02,
+  "reference_duration_s": 6.0,
+  "episode_duration_s": 8.0,
+  "settling": {
+    "position_m": 0.005,
+    "orientation_rad": 0.035,
+    "tcp_speed_m_s": 0.015,
+    "joint_speed_rad_s": 0.05,
+    "dwell_s": 0.4
+  },
+  "horizons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "joint_order": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6"
+  ],
+  "command_unit": "N m",
+  "selection": "All candidates share the canonical QP and tie rule; only validated certificates prune.",
+  "delivery": "Observe every 20 ms, charge each independent plant its measured full service wall time, install the validated current row on the next eligible 2 ms tick.",
+  "objective": {
+    "running_position": 80.0,
+    "running_velocity": 0.45,
+    "running_bias_relative_torque": 0.003,
+    "time_per_s": 0.02,
+    "terminal_position": 10.0,
+    "terminal_velocity": 0.06,
+    "terminal_target": "last row of the common longest reference window"
+  },
+  "solver_tolerances": {
+    "primal": 1e-09,
+    "stationarity": 1e-07
+  },
+  "source_sha256": {
+    "figure_source/platforms/piper.py": "f35df85976420d667c09d0f18f661c3c2325932da677eebfa38800af4cfa9d07",
+    "figure_source/platforms/piper_collision.xml": "55c5cf5f2325a746593cb685eaddaf1df8c23d1a42317ee3e801d82c10390930",
+    "figure_source/platforms/piper_trace.csv": "96d15640a625774515c51718b5820ba8b38224e90e13ffad8c4fe56719040066",
+    "experiments/piper_transfer/plant.py": "a7923c8b9b2c8bca1a632105ebd038253d5a8c66b395a21208a6f41d66b9f870",
+    "experiments/piper_transfer/planner.py": "ca8913c75ecccdf17d61f761abed8f5c01978ed102f69ac1f9bd00a8efd4c44b",
+    "experiments/piper_transfer/run.py": "1ebe2b20dfd8232fc53808895ef5a8eebf62accc322c17af9d8d9891032a95a1",
+    "experiments/piper_direct_fallback/closed_loop.py": "4d4c107a4197837191a24ac673ad80baee331dbdaee0be9dd2757f2a59c8a40f",
+    "experiments/piper_direct_fallback/frontend.c": "57e79c8ab9e804bb9523cac9af87574055f3698cadfff6eb7b165dd7d67f475a",
+    "experiments/piper_direct_fallback/frontend.py": "807ac0038d20fbe0fd65731db00ba81b13cc95884a7c24b5a76d519d68e583d8",
+    "experiments/piper_direct_fallback/planner.py": "a5560e2a81245b7c78629cdc5b607b6542f1972ad9ce68648fa567a186db6554",
+    "experiments/piper_gate/delayed.py": "810f1d41eaa1d8cd1e18f6e788c66cb163c9c3a38ec37a43542bc703b26c3c17",
+    "experiments/piper_gate/interleaved.py": "a08a6a0b9a11c7641e424c1f3a8b493adf04e6559e0a065068ddafe3953aa383",
+    "experiments/piper_hold_tail/confirm.py": "628502e30c1c889b3f10488e8aa7d6f69a0ce616283e5176b79b63bc5d3b1c8c",
+    "experiments/piper_hold_tail/optimized.py": "db4becc296580d037432f6a9ea100a2e05052a7e1818ff2c70a5ea2e30324c49",
+    "experiments/piper_motion_tail/closed_loop.py": "c79e320f43074fa994cf6e48c5b231c6d64f035d66a123b1040a7ef8aeb1d5aa",
+    "experiments/piper_motion_tail/confirm_native.py": "b48e6a6f4a4fa89fcb2fe25b8842e9fd2a9947216f32db0054f8cf16c6045e42",
+    "experiments/piper_motion_tail/kernel.c": "2ea30dd92fe9f07eacbd5409435876ed82de4b802ae8f5be0dad1c622aaec54b",
+    "experiments/piper_motion_tail/second.py": "bda9031fed5cb8324487a7da0e43178385373aad43332f4c6218ebad97fa52dd",
+    "experiments/piper_no_gain/closed_loop.py": "b14f4a7bd49a9c1a0303c4f641977e0fffad1a81a5d5d1cb67d7d6c74ca7b244",
+    "experiments/piper_no_gain/planner.py": "83550c8479f7ce0bffb111e940010c13ee0ebdab5232053669bea6a4344a7ea0",
+    "experiments/piper_proposal_gate/closed_loop.py": "db5b2d30c12350cc5d1734902f41aefa06e650857fec2b43a36e2ef3c45a4202",
+    "experiments/piper_proposal_gate/planner.py": "344a1bcbe5003b0d5bed8af09d71a13d4b1db56ce1baa5bbccb51afdc4caa5e2",
+    "experiments/piper_proposal_gate/protocol.json": "30fe6a7f9ffc6a30c2e8a39de4a07c9b727c4fb46ed47750b6b73750a04241bb",
+    "experiments/piper_screening/benchmark_env.py": "4f212b93a6a38a769c2875cae0cede63da0262182e47da865bff95451ccc9bfa",
+    "experiments/piper_screening/gated.py": "d9c182ae061616e09bee902c225c042df43c12b7b44f67211a13a775b7b14f6e",
+    "experiments/piper_transfer/delayed.py": "cf632c9870f78ed415164563d5d9977ad2ca626a8078697835dc79e63de47db1",
+    "experiments/piper_transfer/screening.py": "06db83ca1acc1033b108e96a6e429e750a0f5d8dec5d149b19410d98858874fa"
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "os": "Linux",
+    "machine": "x86_64",
+    "cpu_model": "AMD Ryzen Threadripper PRO 7965WX 24-Cores",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "affinity": [
+      23
+    ],
+    "sibling_cpus": "23,47",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      4.54736328125,
+      4.59228515625,
+      6.2919921875
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "registration_sha256": "30fe6a7f9ffc6a30c2e8a39de4a07c9b727c4fb46ed47750b6b73750a04241bb",
+  "rounds": 72,
+  "schedule": [
+    {
+      "round": 1,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r01-50-full"
+    },
+    {
+      "round": 1,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r01-50-gated"
+    },
+    {
+      "round": 1,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r01-50-optimized"
+    },
+    {
+      "round": 1,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r01-100-full"
+    },
+    {
+      "round": 1,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r01-100-gated"
+    },
+    {
+      "round": 1,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r01-100-optimized"
+    },
+    {
+      "round": 2,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r02-100-full"
+    },
+    {
+      "round": 2,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r02-100-gated"
+    },
+    {
+      "round": 2,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r02-100-optimized"
+    },
+    {
+      "round": 2,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r02-50-full"
+    },
+    {
+      "round": 2,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r02-50-gated"
+    },
+    {
+      "round": 2,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r02-50-optimized"
+    },
+    {
+      "round": 3,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r03-50-full"
+    },
+    {
+      "round": 3,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r03-50-gated"
+    },
+    {
+      "round": 3,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r03-50-optimized"
+    },
+    {
+      "round": 3,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r03-100-full"
+    },
+    {
+      "round": 3,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r03-100-gated"
+    },
+    {
+      "round": 3,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r03-100-optimized"
+    },
+    {
+      "round": 4,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r04-100-full"
+    },
+    {
+      "round": 4,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r04-100-gated"
+    },
+    {
+      "round": 4,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r04-100-optimized"
+    },
+    {
+      "round": 4,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r04-50-full"
+    },
+    {
+      "round": 4,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r04-50-gated"
+    },
+    {
+      "round": 4,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r04-50-optimized"
+    },
+    {
+      "round": 5,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r05-50-full"
+    },
+    {
+      "round": 5,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r05-50-gated"
+    },
+    {
+      "round": 5,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r05-50-optimized"
+    },
+    {
+      "round": 5,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r05-100-full"
+    },
+    {
+      "round": 5,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r05-100-gated"
+    },
+    {
+      "round": 5,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r05-100-optimized"
+    },
+    {
+      "round": 6,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r06-100-full"
+    },
+    {
+      "round": 6,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r06-100-gated"
+    },
+    {
+      "round": 6,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r06-100-optimized"
+    },
+    {
+      "round": 6,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r06-50-full"
+    },
+    {
+      "round": 6,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r06-50-gated"
+    },
+    {
+      "round": 6,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r06-50-optimized"
+    },
+    {
+      "round": 7,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r07-50-full"
+    },
+    {
+      "round": 7,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r07-50-gated"
+    },
+    {
+      "round": 7,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r07-50-optimized"
+    },
+    {
+      "round": 7,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r07-100-full"
+    },
+    {
+      "round": 7,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r07-100-gated"
+    },
+    {
+      "round": 7,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r07-100-optimized"
+    },
+    {
+      "round": 8,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r08-100-full"
+    },
+    {
+      "round": 8,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r08-100-gated"
+    },
+    {
+      "round": 8,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r08-100-optimized"
+    },
+    {
+      "round": 8,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r08-50-full"
+    },
+    {
+      "round": 8,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r08-50-gated"
+    },
+    {
+      "round": 8,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r08-50-optimized"
+    },
+    {
+      "round": 9,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r09-50-full"
+    },
+    {
+      "round": 9,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r09-50-gated"
+    },
+    {
+      "round": 9,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r09-50-optimized"
+    },
+    {
+      "round": 9,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r09-100-full"
+    },
+    {
+      "round": 9,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r09-100-gated"
+    },
+    {
+      "round": 9,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r09-100-optimized"
+    },
+    {
+      "round": 10,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r10-100-full"
+    },
+    {
+      "round": 10,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r10-100-gated"
+    },
+    {
+      "round": 10,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r10-100-optimized"
+    },
+    {
+      "round": 10,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r10-50-full"
+    },
+    {
+      "round": 10,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r10-50-gated"
+    },
+    {
+      "round": 10,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r10-50-optimized"
+    },
+    {
+      "round": 11,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r11-50-full"
+    },
+    {
+      "round": 11,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r11-50-gated"
+    },
+    {
+      "round": 11,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r11-50-optimized"
+    },
+    {
+      "round": 11,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r11-100-full"
+    },
+    {
+      "round": 11,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r11-100-gated"
+    },
+    {
+      "round": 11,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r11-100-optimized"
+    },
+    {
+      "round": 12,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r12-100-full"
+    },
+    {
+      "round": 12,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r12-100-gated"
+    },
+    {
+      "round": 12,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r12-100-optimized"
+    },
+    {
+      "round": 12,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r12-50-full"
+    },
+    {
+      "round": 12,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r12-50-gated"
+    },
+    {
+      "round": 12,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r12-50-optimized"
+    },
+    {
+      "round": 13,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r13-50-full"
+    },
+    {
+      "round": 13,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r13-50-gated"
+    },
+    {
+      "round": 13,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r13-50-optimized"
+    },
+    {
+      "round": 13,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r13-100-full"
+    },
+    {
+      "round": 13,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r13-100-gated"
+    },
+    {
+      "round": 13,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r13-100-optimized"
+    },
+    {
+      "round": 14,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r14-100-full"
+    },
+    {
+      "round": 14,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r14-100-gated"
+    },
+    {
+      "round": 14,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r14-100-optimized"
+    },
+    {
+      "round": 14,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r14-50-full"
+    },
+    {
+      "round": 14,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r14-50-gated"
+    },
+    {
+      "round": 14,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r14-50-optimized"
+    },
+    {
+      "round": 15,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r15-50-full"
+    },
+    {
+      "round": 15,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r15-50-gated"
+    },
+    {
+      "round": 15,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r15-50-optimized"
+    },
+    {
+      "round": 15,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r15-100-full"
+    },
+    {
+      "round": 15,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r15-100-gated"
+    },
+    {
+      "round": 15,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r15-100-optimized"
+    },
+    {
+      "round": 16,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r16-100-full"
+    },
+    {
+      "round": 16,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r16-100-gated"
+    },
+    {
+      "round": 16,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r16-100-optimized"
+    },
+    {
+      "round": 16,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r16-50-full"
+    },
+    {
+      "round": 16,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r16-50-gated"
+    },
+    {
+      "round": 16,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r16-50-optimized"
+    },
+    {
+      "round": 17,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r17-50-full"
+    },
+    {
+      "round": 17,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r17-50-gated"
+    },
+    {
+      "round": 17,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r17-50-optimized"
+    },
+    {
+      "round": 17,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r17-100-full"
+    },
+    {
+      "round": 17,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r17-100-gated"
+    },
+    {
+      "round": 17,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r17-100-optimized"
+    },
+    {
+      "round": 18,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r18-100-full"
+    },
+    {
+      "round": 18,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r18-100-gated"
+    },
+    {
+      "round": 18,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r18-100-optimized"
+    },
+    {
+      "round": 18,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r18-50-full"
+    },
+    {
+      "round": 18,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r18-50-gated"
+    },
+    {
+      "round": 18,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r18-50-optimized"
+    },
+    {
+      "round": 19,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r19-50-full"
+    },
+    {
+      "round": 19,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r19-50-gated"
+    },
+    {
+      "round": 19,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r19-50-optimized"
+    },
+    {
+      "round": 19,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r19-100-full"
+    },
+    {
+      "round": 19,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r19-100-gated"
+    },
+    {
+      "round": 19,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r19-100-optimized"
+    },
+    {
+      "round": 20,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r20-100-full"
+    },
+    {
+      "round": 20,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r20-100-gated"
+    },
+    {
+      "round": 20,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r20-100-optimized"
+    },
+    {
+      "round": 20,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r20-50-full"
+    },
+    {
+      "round": 20,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r20-50-gated"
+    },
+    {
+      "round": 20,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r20-50-optimized"
+    },
+    {
+      "round": 21,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r21-50-full"
+    },
+    {
+      "round": 21,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r21-50-gated"
+    },
+    {
+      "round": 21,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r21-50-optimized"
+    },
+    {
+      "round": 21,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r21-100-full"
+    },
+    {
+      "round": 21,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r21-100-gated"
+    },
+    {
+      "round": 21,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r21-100-optimized"
+    },
+    {
+      "round": 22,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r22-100-full"
+    },
+    {
+      "round": 22,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r22-100-gated"
+    },
+    {
+      "round": 22,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r22-100-optimized"
+    },
+    {
+      "round": 22,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r22-50-full"
+    },
+    {
+      "round": 22,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r22-50-gated"
+    },
+    {
+      "round": 22,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r22-50-optimized"
+    },
+    {
+      "round": 23,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r23-50-full"
+    },
+    {
+      "round": 23,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r23-50-gated"
+    },
+    {
+      "round": 23,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r23-50-optimized"
+    },
+    {
+      "round": 23,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r23-100-full"
+    },
+    {
+      "round": 23,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r23-100-gated"
+    },
+    {
+      "round": 23,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r23-100-optimized"
+    },
+    {
+      "round": 24,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r24-100-full"
+    },
+    {
+      "round": 24,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r24-100-gated"
+    },
+    {
+      "round": 24,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r24-100-optimized"
+    },
+    {
+      "round": 24,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r24-50-full"
+    },
+    {
+      "round": 24,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r24-50-gated"
+    },
+    {
+      "round": 24,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r24-50-optimized"
+    },
+    {
+      "round": 25,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r25-50-full"
+    },
+    {
+      "round": 25,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r25-50-gated"
+    },
+    {
+      "round": 25,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r25-50-optimized"
+    },
+    {
+      "round": 25,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r25-100-full"
+    },
+    {
+      "round": 25,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r25-100-gated"
+    },
+    {
+      "round": 25,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r25-100-optimized"
+    },
+    {
+      "round": 26,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r26-100-full"
+    },
+    {
+      "round": 26,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r26-100-gated"
+    },
+    {
+      "round": 26,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r26-100-optimized"
+    },
+    {
+      "round": 26,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r26-50-full"
+    },
+    {
+      "round": 26,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r26-50-gated"
+    },
+    {
+      "round": 26,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r26-50-optimized"
+    },
+    {
+      "round": 27,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r27-50-full"
+    },
+    {
+      "round": 27,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r27-50-gated"
+    },
+    {
+      "round": 27,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r27-50-optimized"
+    },
+    {
+      "round": 27,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r27-100-full"
+    },
+    {
+      "round": 27,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r27-100-gated"
+    },
+    {
+      "round": 27,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r27-100-optimized"
+    },
+    {
+      "round": 28,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r28-100-full"
+    },
+    {
+      "round": 28,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r28-100-gated"
+    },
+    {
+      "round": 28,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r28-100-optimized"
+    },
+    {
+      "round": 28,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r28-50-full"
+    },
+    {
+      "round": 28,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r28-50-gated"
+    },
+    {
+      "round": 28,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r28-50-optimized"
+    },
+    {
+      "round": 29,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r29-50-full"
+    },
+    {
+      "round": 29,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r29-50-gated"
+    },
+    {
+      "round": 29,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r29-50-optimized"
+    },
+    {
+      "round": 29,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r29-100-full"
+    },
+    {
+      "round": 29,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r29-100-gated"
+    },
+    {
+      "round": 29,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r29-100-optimized"
+    },
+    {
+      "round": 30,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r30-100-full"
+    },
+    {
+      "round": 30,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r30-100-gated"
+    },
+    {
+      "round": 30,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r30-100-optimized"
+    },
+    {
+      "round": 30,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r30-50-full"
+    },
+    {
+      "round": 30,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r30-50-gated"
+    },
+    {
+      "round": 30,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r30-50-optimized"
+    },
+    {
+      "round": 31,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r31-50-full"
+    },
+    {
+      "round": 31,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r31-50-gated"
+    },
+    {
+      "round": 31,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r31-50-optimized"
+    },
+    {
+      "round": 31,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r31-100-full"
+    },
+    {
+      "round": 31,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r31-100-gated"
+    },
+    {
+      "round": 31,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r31-100-optimized"
+    },
+    {
+      "round": 32,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r32-100-full"
+    },
+    {
+      "round": 32,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r32-100-gated"
+    },
+    {
+      "round": 32,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r32-100-optimized"
+    },
+    {
+      "round": 32,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r32-50-full"
+    },
+    {
+      "round": 32,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r32-50-gated"
+    },
+    {
+      "round": 32,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r32-50-optimized"
+    },
+    {
+      "round": 33,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r33-50-full"
+    },
+    {
+      "round": 33,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r33-50-gated"
+    },
+    {
+      "round": 33,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r33-50-optimized"
+    },
+    {
+      "round": 33,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r33-100-full"
+    },
+    {
+      "round": 33,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r33-100-gated"
+    },
+    {
+      "round": 33,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r33-100-optimized"
+    },
+    {
+      "round": 34,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r34-100-full"
+    },
+    {
+      "round": 34,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r34-100-gated"
+    },
+    {
+      "round": 34,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r34-100-optimized"
+    },
+    {
+      "round": 34,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r34-50-full"
+    },
+    {
+      "round": 34,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r34-50-gated"
+    },
+    {
+      "round": 34,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r34-50-optimized"
+    },
+    {
+      "round": 35,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r35-50-full"
+    },
+    {
+      "round": 35,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r35-50-gated"
+    },
+    {
+      "round": 35,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r35-50-optimized"
+    },
+    {
+      "round": 35,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r35-100-full"
+    },
+    {
+      "round": 35,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r35-100-gated"
+    },
+    {
+      "round": 35,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r35-100-optimized"
+    },
+    {
+      "round": 36,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r36-100-full"
+    },
+    {
+      "round": 36,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r36-100-gated"
+    },
+    {
+      "round": 36,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r36-100-optimized"
+    },
+    {
+      "round": 36,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r36-50-full"
+    },
+    {
+      "round": 36,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r36-50-gated"
+    },
+    {
+      "round": 36,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r36-50-optimized"
+    },
+    {
+      "round": 37,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r37-50-full"
+    },
+    {
+      "round": 37,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r37-50-gated"
+    },
+    {
+      "round": 37,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r37-50-optimized"
+    },
+    {
+      "round": 37,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r37-100-full"
+    },
+    {
+      "round": 37,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r37-100-gated"
+    },
+    {
+      "round": 37,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r37-100-optimized"
+    },
+    {
+      "round": 38,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r38-100-full"
+    },
+    {
+      "round": 38,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r38-100-gated"
+    },
+    {
+      "round": 38,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r38-100-optimized"
+    },
+    {
+      "round": 38,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r38-50-full"
+    },
+    {
+      "round": 38,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r38-50-gated"
+    },
+    {
+      "round": 38,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r38-50-optimized"
+    },
+    {
+      "round": 39,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r39-50-full"
+    },
+    {
+      "round": 39,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r39-50-gated"
+    },
+    {
+      "round": 39,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r39-50-optimized"
+    },
+    {
+      "round": 39,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r39-100-full"
+    },
+    {
+      "round": 39,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r39-100-gated"
+    },
+    {
+      "round": 39,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r39-100-optimized"
+    },
+    {
+      "round": 40,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r40-100-full"
+    },
+    {
+      "round": 40,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r40-100-gated"
+    },
+    {
+      "round": 40,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r40-100-optimized"
+    },
+    {
+      "round": 40,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r40-50-full"
+    },
+    {
+      "round": 40,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r40-50-gated"
+    },
+    {
+      "round": 40,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r40-50-optimized"
+    },
+    {
+      "round": 41,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r41-50-full"
+    },
+    {
+      "round": 41,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r41-50-gated"
+    },
+    {
+      "round": 41,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r41-50-optimized"
+    },
+    {
+      "round": 41,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r41-100-full"
+    },
+    {
+      "round": 41,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r41-100-gated"
+    },
+    {
+      "round": 41,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r41-100-optimized"
+    },
+    {
+      "round": 42,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r42-100-full"
+    },
+    {
+      "round": 42,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r42-100-gated"
+    },
+    {
+      "round": 42,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r42-100-optimized"
+    },
+    {
+      "round": 42,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r42-50-full"
+    },
+    {
+      "round": 42,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r42-50-gated"
+    },
+    {
+      "round": 42,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r42-50-optimized"
+    },
+    {
+      "round": 43,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r43-50-full"
+    },
+    {
+      "round": 43,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r43-50-gated"
+    },
+    {
+      "round": 43,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r43-50-optimized"
+    },
+    {
+      "round": 43,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r43-100-full"
+    },
+    {
+      "round": 43,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r43-100-gated"
+    },
+    {
+      "round": 43,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r43-100-optimized"
+    },
+    {
+      "round": 44,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r44-100-full"
+    },
+    {
+      "round": 44,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r44-100-gated"
+    },
+    {
+      "round": 44,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r44-100-optimized"
+    },
+    {
+      "round": 44,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r44-50-full"
+    },
+    {
+      "round": 44,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r44-50-gated"
+    },
+    {
+      "round": 44,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r44-50-optimized"
+    },
+    {
+      "round": 45,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r45-50-full"
+    },
+    {
+      "round": 45,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r45-50-gated"
+    },
+    {
+      "round": 45,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r45-50-optimized"
+    },
+    {
+      "round": 45,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r45-100-full"
+    },
+    {
+      "round": 45,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r45-100-gated"
+    },
+    {
+      "round": 45,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r45-100-optimized"
+    },
+    {
+      "round": 46,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r46-100-full"
+    },
+    {
+      "round": 46,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r46-100-gated"
+    },
+    {
+      "round": 46,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r46-100-optimized"
+    },
+    {
+      "round": 46,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r46-50-full"
+    },
+    {
+      "round": 46,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r46-50-gated"
+    },
+    {
+      "round": 46,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r46-50-optimized"
+    },
+    {
+      "round": 47,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r47-50-full"
+    },
+    {
+      "round": 47,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r47-50-gated"
+    },
+    {
+      "round": 47,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r47-50-optimized"
+    },
+    {
+      "round": 47,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r47-100-full"
+    },
+    {
+      "round": 47,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r47-100-gated"
+    },
+    {
+      "round": 47,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r47-100-optimized"
+    },
+    {
+      "round": 48,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r48-100-full"
+    },
+    {
+      "round": 48,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r48-100-gated"
+    },
+    {
+      "round": 48,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r48-100-optimized"
+    },
+    {
+      "round": 48,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r48-50-full"
+    },
+    {
+      "round": 48,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r48-50-gated"
+    },
+    {
+      "round": 48,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r48-50-optimized"
+    },
+    {
+      "round": 49,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r49-50-full"
+    },
+    {
+      "round": 49,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r49-50-gated"
+    },
+    {
+      "round": 49,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r49-50-optimized"
+    },
+    {
+      "round": 49,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r49-100-full"
+    },
+    {
+      "round": 49,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r49-100-gated"
+    },
+    {
+      "round": 49,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r49-100-optimized"
+    },
+    {
+      "round": 50,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r50-100-full"
+    },
+    {
+      "round": 50,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r50-100-gated"
+    },
+    {
+      "round": 50,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r50-100-optimized"
+    },
+    {
+      "round": 50,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r50-50-full"
+    },
+    {
+      "round": 50,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r50-50-gated"
+    },
+    {
+      "round": 50,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r50-50-optimized"
+    },
+    {
+      "round": 51,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r51-50-full"
+    },
+    {
+      "round": 51,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r51-50-gated"
+    },
+    {
+      "round": 51,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r51-50-optimized"
+    },
+    {
+      "round": 51,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r51-100-full"
+    },
+    {
+      "round": 51,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r51-100-gated"
+    },
+    {
+      "round": 51,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r51-100-optimized"
+    },
+    {
+      "round": 52,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r52-100-full"
+    },
+    {
+      "round": 52,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r52-100-gated"
+    },
+    {
+      "round": 52,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r52-100-optimized"
+    },
+    {
+      "round": 52,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r52-50-full"
+    },
+    {
+      "round": 52,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r52-50-gated"
+    },
+    {
+      "round": 52,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r52-50-optimized"
+    },
+    {
+      "round": 53,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r53-50-full"
+    },
+    {
+      "round": 53,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r53-50-gated"
+    },
+    {
+      "round": 53,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r53-50-optimized"
+    },
+    {
+      "round": 53,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r53-100-full"
+    },
+    {
+      "round": 53,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r53-100-gated"
+    },
+    {
+      "round": 53,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r53-100-optimized"
+    },
+    {
+      "round": 54,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r54-100-full"
+    },
+    {
+      "round": 54,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r54-100-gated"
+    },
+    {
+      "round": 54,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r54-100-optimized"
+    },
+    {
+      "round": 54,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r54-50-full"
+    },
+    {
+      "round": 54,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r54-50-gated"
+    },
+    {
+      "round": 54,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r54-50-optimized"
+    },
+    {
+      "round": 55,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r55-50-full"
+    },
+    {
+      "round": 55,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r55-50-gated"
+    },
+    {
+      "round": 55,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r55-50-optimized"
+    },
+    {
+      "round": 55,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r55-100-full"
+    },
+    {
+      "round": 55,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r55-100-gated"
+    },
+    {
+      "round": 55,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r55-100-optimized"
+    },
+    {
+      "round": 56,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r56-100-full"
+    },
+    {
+      "round": 56,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r56-100-gated"
+    },
+    {
+      "round": 56,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r56-100-optimized"
+    },
+    {
+      "round": 56,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r56-50-full"
+    },
+    {
+      "round": 56,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r56-50-gated"
+    },
+    {
+      "round": 56,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r56-50-optimized"
+    },
+    {
+      "round": 57,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r57-50-full"
+    },
+    {
+      "round": 57,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r57-50-gated"
+    },
+    {
+      "round": 57,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r57-50-optimized"
+    },
+    {
+      "round": 57,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r57-100-full"
+    },
+    {
+      "round": 57,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r57-100-gated"
+    },
+    {
+      "round": 57,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r57-100-optimized"
+    },
+    {
+      "round": 58,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r58-100-full"
+    },
+    {
+      "round": 58,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r58-100-gated"
+    },
+    {
+      "round": 58,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r58-100-optimized"
+    },
+    {
+      "round": 58,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r58-50-full"
+    },
+    {
+      "round": 58,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r58-50-gated"
+    },
+    {
+      "round": 58,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r58-50-optimized"
+    },
+    {
+      "round": 59,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r59-50-full"
+    },
+    {
+      "round": 59,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r59-50-gated"
+    },
+    {
+      "round": 59,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r59-50-optimized"
+    },
+    {
+      "round": 59,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r59-100-full"
+    },
+    {
+      "round": 59,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r59-100-gated"
+    },
+    {
+      "round": 59,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r59-100-optimized"
+    },
+    {
+      "round": 60,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r60-100-full"
+    },
+    {
+      "round": 60,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r60-100-gated"
+    },
+    {
+      "round": 60,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r60-100-optimized"
+    },
+    {
+      "round": 60,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r60-50-full"
+    },
+    {
+      "round": 60,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r60-50-gated"
+    },
+    {
+      "round": 60,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r60-50-optimized"
+    },
+    {
+      "round": 61,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r61-50-full"
+    },
+    {
+      "round": 61,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r61-50-gated"
+    },
+    {
+      "round": 61,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r61-50-optimized"
+    },
+    {
+      "round": 61,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r61-100-full"
+    },
+    {
+      "round": 61,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r61-100-gated"
+    },
+    {
+      "round": 61,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r61-100-optimized"
+    },
+    {
+      "round": 62,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r62-100-full"
+    },
+    {
+      "round": 62,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r62-100-gated"
+    },
+    {
+      "round": 62,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r62-100-optimized"
+    },
+    {
+      "round": 62,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r62-50-full"
+    },
+    {
+      "round": 62,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r62-50-gated"
+    },
+    {
+      "round": 62,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r62-50-optimized"
+    },
+    {
+      "round": 63,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r63-50-full"
+    },
+    {
+      "round": 63,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r63-50-gated"
+    },
+    {
+      "round": 63,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r63-50-optimized"
+    },
+    {
+      "round": 63,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r63-100-full"
+    },
+    {
+      "round": 63,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r63-100-gated"
+    },
+    {
+      "round": 63,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r63-100-optimized"
+    },
+    {
+      "round": 64,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r64-100-full"
+    },
+    {
+      "round": 64,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r64-100-gated"
+    },
+    {
+      "round": 64,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r64-100-optimized"
+    },
+    {
+      "round": 64,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r64-50-full"
+    },
+    {
+      "round": 64,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r64-50-gated"
+    },
+    {
+      "round": 64,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r64-50-optimized"
+    },
+    {
+      "round": 65,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r65-50-full"
+    },
+    {
+      "round": 65,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r65-50-gated"
+    },
+    {
+      "round": 65,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r65-50-optimized"
+    },
+    {
+      "round": 65,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r65-100-full"
+    },
+    {
+      "round": 65,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r65-100-gated"
+    },
+    {
+      "round": 65,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r65-100-optimized"
+    },
+    {
+      "round": 66,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r66-100-full"
+    },
+    {
+      "round": 66,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r66-100-gated"
+    },
+    {
+      "round": 66,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r66-100-optimized"
+    },
+    {
+      "round": 66,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r66-50-full"
+    },
+    {
+      "round": 66,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r66-50-gated"
+    },
+    {
+      "round": 66,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r66-50-optimized"
+    },
+    {
+      "round": 67,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r67-50-full"
+    },
+    {
+      "round": 67,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r67-50-gated"
+    },
+    {
+      "round": 67,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r67-50-optimized"
+    },
+    {
+      "round": 67,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r67-100-full"
+    },
+    {
+      "round": 67,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r67-100-gated"
+    },
+    {
+      "round": 67,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r67-100-optimized"
+    },
+    {
+      "round": 68,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r68-100-full"
+    },
+    {
+      "round": 68,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r68-100-gated"
+    },
+    {
+      "round": 68,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r68-100-optimized"
+    },
+    {
+      "round": 68,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r68-50-full"
+    },
+    {
+      "round": 68,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r68-50-gated"
+    },
+    {
+      "round": 68,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r68-50-optimized"
+    },
+    {
+      "round": 69,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r69-50-full"
+    },
+    {
+      "round": 69,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r69-50-gated"
+    },
+    {
+      "round": 69,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r69-50-optimized"
+    },
+    {
+      "round": 69,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r69-100-full"
+    },
+    {
+      "round": 69,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r69-100-gated"
+    },
+    {
+      "round": 69,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r69-100-optimized"
+    },
+    {
+      "round": 70,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r70-100-full"
+    },
+    {
+      "round": 70,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r70-100-gated"
+    },
+    {
+      "round": 70,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r70-100-optimized"
+    },
+    {
+      "round": 70,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r70-50-full"
+    },
+    {
+      "round": 70,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r70-50-gated"
+    },
+    {
+      "round": 70,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r70-50-optimized"
+    },
+    {
+      "round": 71,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r71-50-full"
+    },
+    {
+      "round": 71,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r71-50-gated"
+    },
+    {
+      "round": 71,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r71-50-optimized"
+    },
+    {
+      "round": 71,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r71-100-full"
+    },
+    {
+      "round": 71,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r71-100-gated"
+    },
+    {
+      "round": 71,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r71-100-optimized"
+    },
+    {
+      "round": 72,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r72-100-full"
+    },
+    {
+      "round": 72,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r72-100-gated"
+    },
+    {
+      "round": 72,
+      "budget_ms": 100,
+      "method": "optimized",
+      "directory": "r72-100-optimized"
+    },
+    {
+      "round": 72,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r72-50-full"
+    },
+    {
+      "round": 72,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r72-50-gated"
+    },
+    {
+      "round": 72,
+      "budget_ms": 50,
+      "method": "optimized",
+      "directory": "r72-50-optimized"
+    }
+  ],
+  "method_entry_points": {
+    "full": "experiments.piper_direct_fallback.planner.solve_full",
+    "gated": "experiments.piper_direct_fallback.planner.solve",
+    "optimized": "experiments.piper_proposal_gate.planner.solve"
+  },
+  "method_orders": [
+    [
+      "full",
+      "gated",
+      "optimized"
+    ],
+    [
+      "full",
+      "optimized",
+      "gated"
+    ],
+    [
+      "gated",
+      "full",
+      "optimized"
+    ],
+    [
+      "gated",
+      "optimized",
+      "full"
+    ],
+    [
+      "optimized",
+      "full",
+      "gated"
+    ],
+    [
+      "optimized",
+      "gated",
+      "full"
+    ]
+  ],
+  "certificate_build": {
+    "source_sha256": "2ea30dd92fe9f07eacbd5409435876ed82de4b802ae8f5be0dad1c622aaec54b",
+    "compiler": [
+      "/usr/bin/cc"
+    ],
+    "compiler_version": "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "flags": [
+      "-std=c11",
+      "-O2",
+      "-fPIC",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I/home/aa/anaconda3/include/python3.13",
+      "-shared"
+    ],
+    "python": "3.13.9",
+    "binary": "_kernel.cpython-313-x86_64-linux-gnu.so",
+    "binary_sha256": "40fece8a229a5b2aa7b25244c0db778509f03b97519eb54a4adc560643376542",
+    "numeric_mode": "binary64 round-to-nearest with gradual underflow"
+  },
+  "frontend_build": {
+    "source_sha256": "57e79c8ab9e804bb9523cac9af87574055f3698cadfff6eb7b165dd7d67f475a",
+    "flags": [
+      "-std=c11",
+      "-O2",
+      "-fPIC",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-I/home/aa/anaconda3/include/python3.13",
+      "-shared"
+    ],
+    "compiler": "/usr/bin/cc",
+    "compiler_version": "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "architecture": "x86_64",
+    "binary": "_piper_frontend.cpython-313-x86_64-linux-gnu.so",
+    "binary_sha256": "e4671e109c7618161af7328fc7388c661758d103f6330334b7a20c4435fad00f"
+  },
+  "numeric_mode": "binary64, round-to-nearest ties-to-even, gradual underflow",
+  "registered_inputs_sha256": "eafa03d280ec2444bcf13448459a2bb3c8d084e411f98fce8d27f2670ff47e6e",
+  "registration": {
+    "version": 1,
+    "baseline_commit": "f097324e37469cf58b272cb01d6c7d34e6f8fc58",
+    "primary_comparator": "experiments.piper_direct_fallback.planner.solve_full",
+    "previous_method": "experiments.piper_direct_fallback.planner.solve",
+    "metric": "P95(new PACES) minus P95(same-frontend complete scan), in microseconds; charge the full return including the gate, certificate, candidate solves, and queue validation and copy",
+    "equivalence_margin_us": 10.0,
+    "margin_rationale": "Ten microseconds is one percent of a nominal one-millisecond planner service time and 0.05 percent of the 20 ms release period. It is a resolution target for this single-platform comparison.",
+    "interval": "Two-sided percentile interval from the 2.5 and 97.5 percentiles of 2000 paired whole-round resamples; linear quantiles, seed 20261119. The point estimate is a difference of separately pooled quantiles.",
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261119,
+    "equivalence_rule": "The entire paired 95% interval must lie strictly inside (-10, 10) microseconds. Decide independently for frozen registered_147, live_no_gain_50 and live_no_gain_100. Claim joint equivalence only when all three pass. Report directional superiority separately.",
+    "frozen_rounds": 96,
+    "frozen_cases": "400 published observations in every sweep, all six permutations of the three methods, alternating sweep directions. The primary subset is the historical 147 moving inputs on which original ungated PACES required the entire grid. The previous gate's 146 direct fallbacks and its single unsuccessful opening are diagnostic subgroups.",
+    "closed_loop_rounds_per_budget": 72,
+    "budgets_ms": [
+      50,
+      100
+    ],
+    "release_period_ms": 20,
+    "control_tick_ms": 2,
+    "live_cases": "At each budget and round, require identical observation hashes across all three independently simulated plants at the same release. Classify observed moving inputs offline using the original ungated solver; select those requiring all nine candidates. Report matched counts and coverage for every round.",
+    "minimum_nonempty_live_rounds": 36,
+    "minimum_matched_live_requests": 1000,
+    "empty_clusters": "Retain all 72 round IDs in the live bootstrap. A resampled empty round contributes zero observations. Any entirely empty bootstrap draw or insufficient coverage makes that comparison inconclusive.",
+    "guardrails": "Report whole-motion P95 versus both comparators, full hold stop positions and candidate counts against the original ungated solver, 20 ms busy/missed releases, valid deliveries, task success and violations. Audit equality of selected horizon, binary64 objective and full six-axis torque queue on the same numerical platform.",
+    "resource": "Shared soar, pinned logical CPU 23, single-threaded numerical libraries, ordinary GC. Use independently timed plants and rotate planner order at each release.",
+    "stopping": "Run the fixed number of sweeps and episodes. Do not expand the margin, select favorable rounds or extend the series in response to the observed P95."
+  }
+}

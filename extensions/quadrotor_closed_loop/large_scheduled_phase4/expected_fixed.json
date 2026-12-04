@@ -1,0 +1,269 @@
+{
+  "arm": "fixed_refined",
+  "fields": {
+    "acados_commit": "503364817c872d474ab5bed219c26760ac267769",
+    "actual_options": {
+      "30": {
+        "exact": {
+          "hessian_approx": "EXACT",
+          "nlp_solver_max_iter": 20,
+          "nlp_solver_tol_comp": 1e-06,
+          "nlp_solver_tol_eq": 1e-06,
+          "nlp_solver_tol_ineq": 1e-06,
+          "nlp_solver_tol_stat": 1e-06,
+          "nlp_solver_warm_start_first_qp": false,
+          "nlp_solver_warm_start_first_qp_from_nlp": false,
+          "qp_solver_cond_N": 5,
+          "qp_solver_iter_max": 100,
+          "qp_solver_tol_comp": 1e-07,
+          "qp_solver_tol_eq": 1e-07,
+          "qp_solver_tol_ineq": 1e-07,
+          "qp_solver_tol_stat": 1e-07,
+          "qp_solver_warm_start": 0
+        },
+        "fallback": {
+          "hessian_approx": "GAUSS_NEWTON",
+          "nlp_solver_max_iter": 20,
+          "nlp_solver_tol_comp": 1e-06,
+          "nlp_solver_tol_eq": 1e-06,
+          "nlp_solver_tol_ineq": 1e-06,
+          "nlp_solver_tol_stat": 1e-06,
+          "nlp_solver_warm_start_first_qp": false,
+          "nlp_solver_warm_start_first_qp_from_nlp": false,
+          "qp_solver_cond_N": 10,
+          "qp_solver_iter_max": 100,
+          "qp_solver_tol_comp": 1e-07,
+          "qp_solver_tol_eq": 1e-07,
+          "qp_solver_tol_ineq": 1e-07,
+          "qp_solver_tol_stat": 1e-07,
+          "qp_solver_warm_start": 0
+        }
+      }
+    },
+    "affinity": [
+      4
+    ],
+    "audit_observer_installed": false,
+    "casadi": "3.7.2",
+    "closed_loop_arm": "fixed_refined",
+    "closed_loop_config": {
+      "arrival_price": 1.0,
+      "bound_engine": "multirhs",
+      "causal_pilot": true,
+      "certificate_engine": "forward",
+      "certificate_implementation": "shared_face_prefix",
+      "certificate_schedule": {
+        "face_min": 3,
+        "free_min": 3
+      },
+      "costate_policy": "qp_skip_minimum_cold",
+      "horizon_step": 5,
+      "hpipm_target": "AVX",
+      "max_outer": 20,
+      "n_max": 60,
+      "n_min": 30,
+      "nominal_tail": "zero",
+      "output_mode": "arrays",
+      "pointer_mode": "address",
+      "proposal_costate_seed": true,
+      "refinement_codegen": "native",
+      "refinement_io": "batched",
+      "refinement_qp_warm_start": 0,
+      "refiner": {
+        "condensing_horizon": 5,
+        "hessian": "EXACT",
+        "regularization": "NO_REGULARIZE"
+      },
+      "screening_policy": "lazy",
+      "stop_on_exclusion": true,
+      "strategy": "proposal"
+    },
+    "closed_loop_factory": "experiments.gc_lifetime_confirmation.factory:make_controller",
+    "closed_loop_frozen_backend": "fixed_refined",
+    "compiled_generated_c.generated_model_c_sha256": {
+      "refine_df0370396caa_30_model/refine_df0370396caa_30_dyn_disc_phi_fun.c": "80ff82098830d8d219d64116ab59bd01bffc5c585e6f0af91a200e399516ba53",
+      "refine_df0370396caa_30_model/refine_df0370396caa_30_dyn_disc_phi_fun_jac.c": "85c4a024827c0dd81483ddf402b897bceae63dc77c1b02527f877d3de574fee5",
+      "refine_df0370396caa_30_model/refine_df0370396caa_30_dyn_disc_phi_fun_jac_hess.c": "ccf47782a7b92e428f688162e6b950549344416b4d5c7f8ca6044f1175e8456e"
+    },
+    "condensing_horizon": 5,
+    "cost_scaling": "one per stage; terminal one",
+    "declared_factory": "experiments.gc_lifetime_confirmation.factory:make_controller",
+    "declared_mode": "fixed_refined",
+    "dt": 0.05,
+    "fallback.accounting": "failed and fallback work inside wall time and QP counts",
+    "fallback.backend.compiled_generated_c.generated_model_c_sha256": {
+      "hover_sqp_30_model/hover_sqp_30_dyn_disc_phi_fun.c": "42e518cd7e2f0d1c96643a7ece0db48d3c19d6a2b25e7db8f901d31fee4e974f",
+      "hover_sqp_30_model/hover_sqp_30_dyn_disc_phi_fun_jac.c": "85b308726d873efda6a7d4c21edf19bf67a138d516a19bc54d87e281712b7e44"
+    },
+    "fallback.max_iterations_per_attempt": 20,
+    "fallback.maximum_attempts": 2,
+    "fallback.policy": "only unusable exact-SQP returns; status 2 remains eligible",
+    "fallback.reset": "clear failed exact memory and canonical GN memory; restore original request seed/previous controls",
+    "gc_enabled": true,
+    "gc_threshold": [
+      700,
+      10,
+      10
+    ],
+    "hessian": "EXACT",
+    "horizon": 30,
+    "max_iterations": 20,
+    "maximum_motor_correction": 0.0001,
+    "model": "full 12-state pinned HOP Euler",
+    "nlp_tol": 1e-06,
+    "options": {
+      "30": {
+        "exact": {
+          "hessian_approx": "EXACT",
+          "nlp_solver_max_iter": 20,
+          "nlp_solver_tol_comp": 1e-06,
+          "nlp_solver_tol_eq": 1e-06,
+          "nlp_solver_tol_ineq": 1e-06,
+          "nlp_solver_tol_stat": 1e-06,
+          "nlp_solver_warm_start_first_qp": false,
+          "nlp_solver_warm_start_first_qp_from_nlp": false,
+          "qp_solver_cond_N": 5,
+          "qp_solver_iter_max": 100,
+          "qp_solver_tol_comp": 1e-07,
+          "qp_solver_tol_eq": 1e-07,
+          "qp_solver_tol_ineq": 1e-07,
+          "qp_solver_tol_stat": 1e-07,
+          "qp_solver_warm_start": 0
+        },
+        "fallback": {
+          "hessian_approx": "GAUSS_NEWTON",
+          "nlp_solver_max_iter": 20,
+          "nlp_solver_tol_comp": 1e-06,
+          "nlp_solver_tol_eq": 1e-06,
+          "nlp_solver_tol_ineq": 1e-06,
+          "nlp_solver_tol_stat": 1e-06,
+          "nlp_solver_warm_start_first_qp": false,
+          "nlp_solver_warm_start_first_qp_from_nlp": false,
+          "qp_solver_cond_N": 10,
+          "qp_solver_iter_max": 100,
+          "qp_solver_tol_comp": 1e-07,
+          "qp_solver_tol_eq": 1e-07,
+          "qp_solver_tol_ineq": 1e-07,
+          "qp_solver_tol_stat": 1e-07,
+          "qp_solver_warm_start": 0
+        }
+      }
+    },
+    "output_representation": {
+      "algorithm": "unchanged canonical exact-SQP attempt and original-seed GN fallback",
+      "mode": "arrays",
+      "ownership": "new solver extraction storage, separate raw/returned queue and warm history",
+      "residuals": "fresh recomputation for every attempt, unchanged",
+      "serialization": "common safe_json archival boundary; numerical validation remains timed"
+    },
+    "q": [
+      5.0,
+      5.0,
+      5.0,
+      1.0,
+      1.0,
+      1.0,
+      20.0,
+      20.0,
+      10.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "qf": [
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0,
+      300.0
+    ],
+    "qp_initialization": {
+      "nlp_solver_warm_start_first_qp": false,
+      "nlp_solver_warm_start_first_qp_from_nlp": false,
+      "qp_solver_warm_start": 0
+    },
+    "qp_tol": 1e-07,
+    "qp_warm_start_contract": {
+      "EXACT": 0,
+      "GAUSS_NEWTON": 0,
+      "first_qp": false,
+      "from_nlp": false,
+      "scope": "within-request"
+    },
+    "r": [
+      0.013300622115817244,
+      0.013300622115817244,
+      0.013300622115817244,
+      0.013300622115817244
+    ],
+    "regularization": "NO_REGULARIZE",
+    "regularization_epsilon": 0.0001,
+    "runtime.library_hashes": {
+      "libacados.so": "28f49909c4ab8d8f8078c70894b704c04a348cea62c4a4f5ab8af32ac8ecc8e1",
+      "libblasfeo.so": "ba400de3da6ddcfdb9da1d600cab0bdbe74bce289b925cfca945cf363ad950aa",
+      "libhpipm.so": "88af0f5b1d90286a62bcfc035e58c7ebf753b8d03873aef0196af63a49b3952d"
+    },
+    "runtime.manifest_sha256": "11a9fe8848b13a5f86a29d64723b033a8c5c7c5ae497de15f08293f4474b0ca9",
+    "runtime.onboard_software.packages": {
+      "casadi": "3.7.2",
+      "clarabel": "0.11.1",
+      "numpy": "2.4.4",
+      "scipy": "1.17.1"
+    },
+    "runtime.onboard_software.python": "3.12.15 (main, Oct  3 2026, 01:05:12) [Clang 22.1.3 ]",
+    "runtime.target": "GENERIC",
+    "runtime_ocp_view.owners": [
+      "30/exact",
+      "30/fallback"
+    ],
+    "runtime_ocp_view.pinned_solver_python_sha256": "0bb00015b1e514ddb273318c55bfbff33e00467d271176fecfb2e53b0d09b51e",
+    "runtime_reference_arm": "fixed_refined",
+    "scheme": "SQP",
+    "strict_runtime_sqp.frozen_backend_sha256": "a74331798dfcaedcd438e831ea1a4d5e49c251185e63913dcf6c9679733fbbd1",
+    "strict_runtime_sqp.kernel_sha256": "2c4771c1402f8ce7d03269cc6a4358191bf14e09be6d3e36fbcdd1ee1e3b1dba",
+    "warm_start": "explicit seed or causal previous solve; nonlinear re-rollout",
+    "worker_dependency_sha256": "25ddae52502119a24b592ba4bc3edf96dc5fc69ad9203f7a921d6d434761aaf7",
+    "worker_process_state.affinity": [
+      4
+    ],
+    "worker_process_state.gc_enabled": true,
+    "worker_process_state.gc_threshold": [
+      700,
+      10,
+      10
+    ],
+    "worker_process_state.thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "worker_reference_cleanup": {
+      "actual_arm": "fixed_refined",
+      "engineering_sources": {
+        "experiments/strict_runtime/engineering/gc_lifetime.py": "1508725ebcd6eb4ba481d241eaf3ddaa2c71cde736dc8346df915c49d0946cf4"
+      },
+      "explicit_clear": true,
+      "explicit_clear_arms": [
+        "full",
+        "paces",
+        "fixed_refined"
+      ],
+      "ordinary_gc": true,
+      "original_cleanup_arms": [
+        "previous_paces"
+      ],
+      "original_worker_sha256": "5f4c05ac02164bc32f67d675a4ffff9564dd3bc8a393b93f3203b3415b110140",
+      "prepared_source_sha256": "b516159af463aab27afd027e24d11794785194fb3086f08907798fe2fe7b5846",
+      "request_timer": "experiments.first_tick.run.timed_request"
+    }
+  },
+  "source": "experiments/onboard_three_arm/orangepi5max/results/setup.json",
+  "source_sha256": "519283c9d0d7fbbbb4a2cc8f429048f47e4bd02eeab0fffbbca4aa35160c5d3f"
+}

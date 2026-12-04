@@ -1,0 +1,11 @@
+{
+  "inputs": 114,
+  "candidate_costs": 6468,
+  "missing_candidates": 0,
+  "almost_solved": 0,
+  "max_winner_replay_error": 1.1368683772161603e-13,
+  "suffix_checks": 12708,
+  "max_suffix_excess": 0.0,
+  "reference_sha256": "5381bcf02bcf6d7a95a1d8886fe5ca1f5911ca83bed8ac2056eefd33665d13c5",
+  "clarabel": "0.11.1"
+}

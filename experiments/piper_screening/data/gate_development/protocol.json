@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "id": "fast-negative",
+      "duration_s": 5.4,
+      "q1_offset_rad": -0.035,
+      "dq1_initial_rad_s": -0.08
+    },
+    {
+      "id": "fast-positive",
+      "duration_s": 5.4,
+      "q1_offset_rad": 0.035,
+      "dq1_initial_rad_s": 0.08
+    },
+    {
+      "id": "slow-negative",
+      "duration_s": 6.6,
+      "q1_offset_rad": -0.035,
+      "dq1_initial_rad_s": -0.08
+    },
+    {
+      "id": "slow-positive",
+      "duration_s": 6.6,
+      "q1_offset_rad": 0.035,
+      "dq1_initial_rad_s": 0.08
+    }
+  ],
+  "thresholds": [
+    0.0,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    32.0,
+    64.0
+  ],
+  "minimum_full_scan_bypass_fraction_per_motion_case": 0.9,
+  "source": "Use each non-nominal closed-loop trace under the original PACES decision and immediate delivery.",
+  "measurement": "Count solved candidates only. The nominal episode and machine timings never enter selection.",
+  "selection": "Admit thresholds preserving every original hold-phase early stop and bypassing at least 90% of moving requests that originally solved all horizons, in each case. Maximize retained moving candidate savings across cases; break ties in favor of the smaller threshold. If none qualifies, use threshold zero.",
+  "feature": "Weighted minimum integrated squared relative torque of a fixed-mass double integrator between the reference endpoint states in the middle horizon, divided by the time-charge spread."
+}

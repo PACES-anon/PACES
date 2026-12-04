@@ -1,0 +1,194 @@
+{
+  "exact_T_asc": 114,
+  "exact_T_bidir": 114,
+  "exact_J_bidir": 113,
+  "exact_q_bidir": 111,
+  "max_rel_J_diff": 1.3186574450380473e-06,
+  "groups": {
+    "ROTOR ALL (n=48, H=6..60)": {
+      "full": {
+        "p50_ms": 83.613208,
+        "p95_ms": 595.5282,
+        "qps": 2640,
+        "exhausted": 48,
+        "count": 48
+      },
+      "orig_paces": {
+        "p50_ms": 76.366563,
+        "p95_ms": 594.91440395,
+        "qps": 2243,
+        "exhausted": 24,
+        "count": 48
+      },
+      "orig_strength": {
+        "p50_ms": 77.775187,
+        "p95_ms": 586.24298115,
+        "qps": 2167,
+        "exhausted": 24,
+        "count": 48
+      },
+      "v2_asc": {
+        "p50_ms": 106.294625,
+        "p95_ms": 592.8149351999999,
+        "qps": 2234,
+        "exhausted": 24,
+        "count": 48
+      },
+      "v2_bidir": {
+        "p50_ms": 40.537416500000006,
+        "p95_ms": 107.26670009999997,
+        "qps": 108,
+        "exhausted": 0,
+        "count": 48
+      }
+    },
+    "ROTOR MILD (n=24)": {
+      "full": {
+        "p50_ms": 51.370582999999996,
+        "p95_ms": 63.26275634999999,
+        "qps": 1320,
+        "exhausted": 24,
+        "count": 24
+      },
+      "orig_paces": {
+        "p50_ms": 38.478479,
+        "p95_ms": 52.06307314999999,
+        "qps": 923,
+        "exhausted": 0,
+        "count": 24
+      },
+      "orig_strength": {
+        "p50_ms": 38.224999999999994,
+        "p95_ms": 51.101285749999995,
+        "qps": 847,
+        "exhausted": 0,
+        "count": 24
+      },
+      "v2_asc": {
+        "p50_ms": 35.0093125,
+        "p95_ms": 53.790424949999995,
+        "qps": 914,
+        "exhausted": 0,
+        "count": 24
+      },
+      "v2_bidir": {
+        "p50_ms": 19.4441255,
+        "p95_ms": 37.81286685,
+        "qps": 52,
+        "exhausted": 0,
+        "count": 24
+      }
+    },
+    "ROTOR DEMANDING (n=24, Paper 0%!)": {
+      "full": {
+        "p50_ms": 140.644416,
+        "p95_ms": 610.7238375,
+        "qps": 1320,
+        "exhausted": 24,
+        "count": 24
+      },
+      "orig_paces": {
+        "p50_ms": 145.189667,
+        "p95_ms": 607.64121425,
+        "qps": 1320,
+        "exhausted": 24,
+        "count": 24
+      },
+      "orig_strength": {
+        "p50_ms": 152.2289165,
+        "p95_ms": 609.71403385,
+        "qps": 1320,
+        "exhausted": 24,
+        "count": 24
+      },
+      "v2_asc": {
+        "p50_ms": 148.150917,
+        "p95_ms": 604.8295276,
+        "qps": 1320,
+        "exhausted": 24,
+        "count": 24
+      },
+      "v2_bidir": {
+        "p50_ms": 52.4500625,
+        "p95_ms": 131.21714199999997,
+        "qps": 56,
+        "exhausted": 0,
+        "count": 24
+      }
+    },
+    "SCOUT ALL (n=66, H=3..60)": {
+      "full": {
+        "p50_ms": 188.42393750000002,
+        "p95_ms": 804.80625,
+        "qps": 3828,
+        "exhausted": 66,
+        "count": 66
+      },
+      "orig_paces": {
+        "p50_ms": 179.8461045,
+        "p95_ms": 784.7051769999999,
+        "qps": 2667,
+        "exhausted": 37,
+        "count": 66
+      },
+      "orig_strength": {
+        "p50_ms": 157.30981250000002,
+        "p95_ms": 658.90060425,
+        "qps": 2064,
+        "exhausted": 19,
+        "count": 66
+      },
+      "v2_asc": {
+        "p50_ms": 157.84552100000002,
+        "p95_ms": 672.99061425,
+        "qps": 2059,
+        "exhausted": 19,
+        "count": 66
+      },
+      "v2_bidir": {
+        "p50_ms": 13.982771,
+        "p95_ms": 156.839198,
+        "qps": 171,
+        "exhausted": 0,
+        "count": 66
+      }
+    },
+    "SCOUT DOCKING (n=48)": {
+      "full": {
+        "p50_ms": 284.7777295,
+        "p95_ms": 822.1186875,
+        "qps": 2784,
+        "exhausted": 48,
+        "count": 48
+      },
+      "orig_paces": {
+        "p50_ms": 284.85539600000004,
+        "p95_ms": 806.4994397999999,
+        "qps": 2462,
+        "exhausted": 37,
+        "count": 48
+      },
+      "orig_strength": {
+        "p50_ms": 227.383708,
+        "p95_ms": 738.4234351999997,
+        "qps": 1878,
+        "exhausted": 19,
+        "count": 48
+      },
+      "v2_asc": {
+        "p50_ms": 229.254729,
+        "p95_ms": 745.6468336499998,
+        "qps": 1875,
+        "exhausted": 19,
+        "count": 48
+      },
+      "v2_bidir": {
+        "p50_ms": 19.825874499999998,
+        "p95_ms": 183.80114604999997,
+        "qps": 132,
+        "exhausted": 0,
+        "count": 48
+      }
+    }
+  }
+}

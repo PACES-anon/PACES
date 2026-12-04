@@ -1,0 +1,98 @@
+{
+  "scope": "Exact same development state and cross-tick cache, initial speed .2, right turn, tick1039",
+  "baseline_fresh": {
+    "motor_targets_mps": [
+      0.7142441497091925,
+      0.75,
+      0.414244078537387,
+      0.40848789693693655
+    ],
+    "predicted_wheel_speeds_mps": [
+      0.6999990168257073,
+      0.6991455797904452,
+      0.39999903913784546,
+      0.3999981495026521
+    ],
+    "desired_wheel_speeds_mps": [
+      0.7,
+      0.7,
+      0.4,
+      0.4
+    ],
+    "prediction_steps": 85,
+    "iterations": 12,
+    "converged": false,
+    "feasible": true,
+    "predicted_speed_excess_mps": 0.0,
+    "predicted_acceleration_excess_mps2": 0.0,
+    "wall_seconds": 0.002149333246052265,
+    "cpu_seconds": 0.0021499999999999853
+  },
+  "warm_no_stagnation_stop": {
+    "motor_targets_mps": [
+      0.7142441488520395,
+      0.75,
+      0.414244077687764,
+      0.40848789030466925
+    ],
+    "predicted_wheel_speeds_mps": [
+      0.6999990166006274,
+      0.6991455797889963,
+      0.3999990389144576,
+      0.3999981481063838
+    ],
+    "desired_wheel_speeds_mps": [
+      0.7,
+      0.7,
+      0.4,
+      0.4
+    ],
+    "prediction_steps": 77,
+    "iterations": 12,
+    "converged": false,
+    "feasible": true,
+    "predicted_speed_excess_mps": 0.0,
+    "predicted_acceleration_excess_mps2": 0.0,
+    "wall_seconds": 0.0019898749887943268,
+    "cpu_seconds": 0.0019900000000000473
+  },
+  "warm_stagnation_stop": {
+    "motor_targets_mps": [
+      0.7142441488520395,
+      0.75,
+      0.414244077687764,
+      0.40848789030466925
+    ],
+    "predicted_wheel_speeds_mps": [
+      0.6999990166006274,
+      0.6991455797889963,
+      0.3999990389144576,
+      0.3999981481063838
+    ],
+    "desired_wheel_speeds_mps": [
+      0.7,
+      0.7,
+      0.4,
+      0.4
+    ],
+    "prediction_steps": 23,
+    "iterations": 6,
+    "converged": false,
+    "feasible": true,
+    "predicted_speed_excess_mps": 0.0,
+    "predicted_acceleration_excess_mps2": 0.0,
+    "wall_seconds": 0.000692583154886961,
+    "cpu_seconds": 0.0006930000000000547
+  },
+  "new_diagnostics": {
+    "cached_jacobian": true,
+    "fresh_jacobians": 3,
+    "line_backtracks": 5,
+    "stop_reason": "stagnation"
+  },
+  "exact_motor_targets_equal": true,
+  "maximum_motor_target_difference": 0.0,
+  "exact_desired_equal": true,
+  "exact_prediction_equal": true,
+  "module_sha256": "626d495dd0135a98bb820ad51c68de86caf4afb839a1270874343abe12bdcdff"
+}

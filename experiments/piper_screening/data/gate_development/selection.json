@@ -1,0 +1,857 @@
+{
+  "threshold": 0.25,
+  "candidates": [
+    {
+      "threshold": 0.0,
+      "admitted": true,
+      "retained_motion_savings": 0,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 0,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 136
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 0,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 136
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 0,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 157
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 0,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 157
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 0.0625,
+      "admitted": true,
+      "retained_motion_savings": 1708,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 286,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 136
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 286,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 136
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 568,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 157
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 568,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 157
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 0.125,
+      "admitted": true,
+      "retained_motion_savings": 1958,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 394,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 136
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 394,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 136
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 585,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 157
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 585,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 157
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 0.25,
+      "admitted": true,
+      "retained_motion_savings": 1988,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 401,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 129
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 401,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 129
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 147
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 147
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 113
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 113
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 119
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 119
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 1.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 84
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 84
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 41
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 41
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 2.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 4.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 8.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 16.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 32.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 64.0,
+      "admitted": false,
+      "retained_motion_savings": 1990,
+      "cases": {
+        "fast-negative": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "fast-positive": {
+          "motion": {
+            "releases": 270,
+            "original_savings": 402,
+            "retained_savings": 402,
+            "original_full_scans": 136,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 130,
+            "original_savings": 1034,
+            "retained_savings": 1034,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-negative": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        },
+        "slow-positive": {
+          "motion": {
+            "releases": 330,
+            "original_savings": 593,
+            "retained_savings": 593,
+            "original_full_scans": 157,
+            "full_scans_bypassed": 0
+          },
+          "hold": {
+            "releases": 70,
+            "original_savings": 560,
+            "retained_savings": 560,
+            "original_full_scans": 0,
+            "full_scans_bypassed": 0
+          }
+        }
+      }
+    }
+  ]
+}

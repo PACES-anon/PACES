@@ -1,0 +1,3 @@
+# P95 sensitivity across fixed starting states
+
+The point estimate is the difference of P95s computed across the medians of four repeats on each input. To describe sensitivity to cohort composition, resample physical starts with replacement 10,000 times, keeping both prices or acceleration limits and both policies together. Stratify the rotor draws by mild/demanding and Scout draws by dock/moving, maintaining their original counts. Use generator seed 20261112. Report the 2.5 and 97.5 percentiles of the paired differences in milliseconds. These are descriptive intervals for the fixed designs. The protocol does not estimate timing uncertainty across computers. This analysis was specified during measurement before reading any timing outcomes.

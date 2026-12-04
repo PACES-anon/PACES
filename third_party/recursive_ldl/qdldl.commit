@@ -1,0 +1,20 @@
+tree 1b01d63a2cd59c87a8f7f0d0f28ec0f50a34859b
+parent 69e845bf4e6bfcbc2029a739959a6723cbb04783
+parent ace8c5c8a6f06aaca68ed6928533fc5bbf0567f1
+author Bartolomeo Stellato <bartolomeo.stellato@gmail.com> 1596056392 -0400
+committer GitHub <noreply@github.com> 1596056392 -0400
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsBcBAABCAAQBQJfIeNICRBK7hj4Ov3rIwAAdHIIAGkcgdeP7s5qjNXA0zKLF/OM
+ KEtp/yiAKbTfs3BUvztQQpy9lGELSMNxITrocQZIB4Lsc6DRruhyd2tV+bBdru+V
+ 6axG18Tbj3W7hk1pvVyWyEf0n190ENHesMowkXoJ0APnD5U0SOKx1FyKnyAya3RV
+ bl/IQqfTZ8zsLxVroTwp2iQtCH4VTmqUFUUMajmbO5JHKp0SDID/B6UcLEXGD0We
+ Krt67mLwI/eL072NtwBXtFi2N3IdhN/L8+6seDIGFZ5oYbYrZ5GNvk0wG3SwfvJj
+ AZrqHkbvz3XuJhzjq4qD41XiHlN1DxdXVAt10WUGksdrAGUfG2OfBRxLkvNTaNU=
+ =5wWK
+ -----END PGP SIGNATURE-----
+ 
+
+Merge pull request #30 from ali5h/lsolve-perf
+
+reduce memory access in linear solve loop

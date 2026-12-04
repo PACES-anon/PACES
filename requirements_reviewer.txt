@@ -1,0 +1,4 @@
+# Direct runtime dependencies of the two headless closed-loop simulations.
+numpy==2.4.4
+scipy==1.17.1
+mujoco==3.10.0

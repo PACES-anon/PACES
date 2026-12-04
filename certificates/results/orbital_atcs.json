@@ -1,0 +1,40 @@
+{
+  "unique_queries": 218,
+  "exact_matches": 436,
+  "max_obj_err": 0.0,
+  "max_ctrl_err": 0.0,
+  "methods": {
+    "atcs": {
+      "cand_lps": 3069,
+      "aux_lps": 0,
+      "rec_lps": 218,
+      "total_lps": 3287,
+      "p50_ms": 10.3361665,
+      "p95_ms": 196.0449375
+    },
+    "envelope": {
+      "cand_lps": 1811,
+      "aux_lps": 0,
+      "rec_lps": 218,
+      "total_lps": 2029,
+      "p50_ms": 3.5286245,
+      "p95_ms": 168.2679895
+    },
+    "orig_prefix": {
+      "cand_lps": 518,
+      "aux_lps": 223,
+      "rec_lps": 218,
+      "total_lps": 959,
+      "p50_ms": 4.256541500000001,
+      "p95_ms": 12.74765575
+    },
+    "paces_v2": {
+      "cand_lps": 536,
+      "aux_lps": 100,
+      "rec_lps": 218,
+      "total_lps": 854,
+      "p50_ms": 3.308896,
+      "p95_ms": 11.6192295
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "frozen_replans_checked": 400,
+  "all_candidate_scores_checked": 3600,
+  "selected_torque_scalars_checked": 19710,
+  "bitwise_equal_selected_objectives": 400,
+  "bitwise_equal_complete_queues": 400,
+  "physical_ticks_checked": 4001,
+  "max_frozen_input_abs_error": 0.0,
+  "max_candidate_score_abs_error": 0.0,
+  "max_complete_torque_abs_error_nm": 0.0,
+  "max_stage_rollout_score_abs_error": 1.214306433183765e-16,
+  "max_physics_field_abs_error": 0.0,
+  "absolute_tolerances": {
+    "physical_fields": 1e-09,
+    "candidate_score": 1e-09,
+    "torque_nm": 1e-08
+  }
+}

@@ -1,0 +1,13 @@
+# Rotor-limited quadrotor hover capture
+
+The eight initial states are the four mild and four demanding starts from the motor-bounded flight experiment, including its standard transfer from 2 m away along each axis. Each target is a resting hover at $(0,0,1)$ m. The two time charges, 0.05 and 0.20 per step, come from the hover-transfer and inclined-flight studies. All three searches use the same 12-state hover linearization, a 0.05 s step and horizons from 6 to 60 steps. These are sixteen paired planning inputs. The original nonlinear hover experiment runs separately with its own 20–160 step domain. [Original flight starts and motor model](../bounded_quad/bounded_quad.py) · [Inclined-flight protocol](../inclined_flight/README.md)
+
+The state comprises position error, velocity, roll, pitch, yaw and body rates. The control $u=f-f_h$ is motor thrust relative to hover, with $f_h=mg/4=2.4525$ N per rotor. The state and wrench Jacobians at hover are taken from the existing 1 kg Euler-step quadrotor. Multiplying the wrench Jacobian by the four-motor mixer gives the input matrix $B$. Each physical $f_i$ lies between 0 and 4.905 N. The same motor box imposes collective thrust from 0 to 19.62 N and projected roll, pitch and yaw torque magnitudes up to 1.38735, 1.38735 and 0.15696 N m. Coupling is preserved by optimizing motor thrusts directly. The running state and terminal weights match the original hover problem. The input weight is $0.08/f_h^2$ per motor, obtained by linearizing its original smooth motor coordinate at hover. [Model and objective](flight.py) · [Jacobian](../../reproduction/quadrotor_derivatives.py)
+
+For a state projection with row $l$, the unconstrained drift is $l A^k x_0$ and the reachable motor contribution has radius
+
+$$f_h\sum_{j=0}^{k-1}\|l A^j B\|_1.$$
+
+Each term is the support function of the four independent rotor bounds applied through the same mixer. Taking $l$ successively as the state coordinate rows gives component intervals for every future step. A rational-arithmetic check evaluates every endpoint of the 5,856 intervals using the exact stored binary64 coefficients. Run `python -m experiments.multistep_reach.flight` from the repository root. [Projection and independent audit](flight.py)
+
+The returned control queue contains one four-rotor thrust vector in newtons for each stage. Queue construction checks motor feasibility to the solver's $10^{-8}$ tolerance, clips any sub-tolerance overshoot to the physical limits and verifies the resulting collective thrust and torques. These dispatch operations are included in request latency. The paired benchmark evaluates a constrained local planning request. The flight experiments linked above separately measure nonlinear execution.

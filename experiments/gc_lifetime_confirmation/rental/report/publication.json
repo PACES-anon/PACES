@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "ready": true,
+  "files": {
+    "all.json": "b21c41468d26b709f53495da1c0e25a4606c678318602fc1094486347a22dae1",
+    "immediate/all.json": "c1ebcf7554799f5709d66e0aacb51e4fc8e220471226b6297e90378c974fe9d6",
+    "immediate/all_conditions.csv": "29f04d65d7518e21e05ecc8ae301322ed707ccb34519b258975f5fa314045ecd",
+    "immediate/episodes.csv": "97357fce72823f00b0df5db1a8963230ecd5a399fe8e812911f9919966e841cd",
+    "immediate/grouped.csv": "b9b6ffe3fad7d93fcb311d48de3995746284e99ce5f90525b5efeac87203954d",
+    "immediate/latency_cost_table.tex": "3bd5daa9b376fe880cd7d8aed3c387032f8f21c92ff31540f2b755a07b41afd7",
+    "immediate/paired.csv": "479388e29559c231213bebfa597243711f1427e905484b441a663068cfab8679",
+    "immediate/pooled.csv": "78ec91fcc6979151113ce3aeaa8141a3327f847883e02f52bafac0cc1fe29c49",
+    "immediate/quality_table.tex": "5889dd00c9e76731f898460ba59914a287ced46d03e33c9e362ad077c891b06d",
+    "immediate/relative_cost.csv": "f9531d288fb146ce9f9960aef92230735053cb8841dfe7213fcf9f7aedc2b6f5",
+    "immediate/strict_groups.csv": "cfdc5958ca6eb484a8d49022499a87d3480b8250d145210b359c4c0c859e09dc",
+    "measured/all.json": "d883f069de3dd0d3f75e81a2278b235498794e00218d44705acfc9b1b85d4c1a",
+    "measured/all_conditions.csv": "7ead47b921f5f90da4e1b91d27b322d45ad4f1c02498844b29956845334fedb4",
+    "measured/episodes.csv": "ded4b8ffe26ec87c04142f5d913c541252a894804a604ba6361a7f81a3cfb93b",
+    "measured/grouped.csv": "42a0a2fe0332052e8e07327d8e36ead3ce768068fe84a7c0a799cc57166f6207",
+    "measured/latency_cost_table.tex": "132f773403d36710265f3e045bde983a8edba09ea1405c3e03dfba1d3894dd31",
+    "measured/paired.csv": "fba46bc6391f5a8fd79dc01cd88e884309193d4553ce33a82938fd7d12939b05",
+    "measured/pooled.csv": "737d273c4aaedcccfc7b665dc0057f9b17e94dfb85116e3b51a1a2ceb74a6c70",
+    "measured/quality_table.tex": "5cae9dccd70f36ed5350c11d051f46a67106a3d5e0dfba03f836a42578085a92",
+    "measured/relative_cost.csv": "b06cfea4dfb361c27fec7dfa96708f222ef3b7b02c0da2cc1898d874d8c0fe3d",
+    "measured/strict_groups.csv": "3e22ae02d3f50ef278b893e02e2a8b89db577fc025d42442414ca3f17dc7b648",
+    "paper_table.tex": "46dd1c2dfc45c630d10463ecd27e430697d9a8e75e0e2cef7456eb43c2797db5",
+    "plot_data.json": "f1609b5eb5b96b96023dae6eebe51133fa1e318d8c5954f344621571bd562186",
+    "timing_components.csv": "e9d6db3a8a6b22d72dc31de5dea135d6edfba457ab505203907f7e9b3acf8019",
+    "timing_components.json": "4ba188eb7ad6e56136d8e205dc069c7dbfb20766c1619c70bf064916a32dbfff"
+  },
+  "report_sources": {
+    "experiments/certificate_closed_loop/report.py": "0153baa0426d989245d7a667c16c2439e0fef3135a1c6e98a85e5a69f976302a",
+    "experiments/first_tick/report.py": "c27562b0402b7877ad791e3d2084d7fb8669f990e1ea7b7f8ef6bc424caeb4c1",
+    "experiments/fixed_nmpc/report.py": "53569b66ff9f169c6e4093fe64090ce1c57e47a68e6edf58a29e69c982c7ef0b",
+    "experiments/certificate_closed_loop/run.py": "5f4c05ac02164bc32f67d675a4ffff9564dd3bc8a393b93f3203b3415b110140",
+    "experiments/certificate_closed_loop/audit.py": "ce069eb564d0cdef87c32cf021176fdefb693329c38ec9f519d9fbe772341976",
+    "experiments/certificate_closed_loop/supplemental.py": "ed8811d1208b389c63aba8d0322461eea96aad91c366a0c91a17144a4791d818",
+    "experiments/certificate_closed_loop/workflow.py": "4f929e4cd7412a736eebe03cfd0c35006fadb091e9a6d59884e4103c51f8bb1f",
+    "experiments/certificate_closed_loop/figure.py": "a0559e381efca2427c14c8d7fd00077a27f43c4cf4825d0390c8ef17b9633190",
+    "experiments/strict_latency/campaign.py": "222332a32afead1ebe8c3f7a6cfcb744ba151f65615e25500a2bc5f110387d53",
+    "experiments/strict_latency/report.py": "f6753619f7849edebe88921cc94feeb76eb4db7672c5b28a184a1791b8d465b2",
+    "experiments/strict_runtime/report.py": "3b508e6ee604d03cfdaa39bdf7d4832135b3c9ebc0a9fe3c55cc5baceda83dde",
+    "experiments/strict_runtime/figure.py": "bc386ad9d78a84dcd72df64e77db7455fa405c246c46947c867466d37a2b4e00",
+    "experiments/strict_runtime/supplemental.py": "0234bbcff79715a0c9d5b551a7504d186080cd1079917a268348869684178952",
+    "experiments/gc_lifetime_confirmation/supplemental_queue.py": "b6999c6f2ba168603b86ab171103865405e4f87c5d4c74921aa815056c43ddc7",
+    "experiments/gc_lifetime_confirmation/_reuse.py": "04982ff576b7e8bb8ee029f8e06f1bc2409257946c1de5f2addde79677efd67a",
+    "experiments/certificate_closed_loop/supplemental_queue.py": "aabd2bf139ed8280d42a6b1ebd6c7a0c250577aeef9b65abb2ab259a0c85e50b",
+    "experiments/gc_lifetime_confirmation/report.py": "9998cf06a5837ed073da8d14ab9bc3aa3e9d073eaeb8461754db0f91b8510f9a"
+  },
+  "data_registration_sha256": "1963c4fbb487e57b22e6e41fa6820289e7bd0cfa0ea13bd35b3e99c9c159a9dc",
+  "physical_verification_route": "supplemental_predeclared",
+  "legacy_physical_validation_sha256": "3bb9f96d3c18b4a783d3ce30e7df5a36ffc2d70ecaa3221ffcc7e03c678d9bb6",
+  "legacy_physical_validation_verified": true,
+  "supplemental_validation_sha256": "ad2cc34066f578d40069b49ea34769d39d46e0924069cc6223510cb8c2d0d8b3",
+  "scope": "Integrity gate only; no performance threshold filters outcomes",
+  "study": "gc_lifetime_confirmation",
+  "engine_bindings": {
+    "package": "experiments.gc_lifetime_confirmation",
+    "sources": {
+      "experiments/certificate_closed_loop/run.py": "5f4c05ac02164bc32f67d675a4ffff9564dd3bc8a393b93f3203b3415b110140",
+      "experiments/certificate_closed_loop/audit.py": "ce069eb564d0cdef87c32cf021176fdefb693329c38ec9f519d9fbe772341976",
+      "experiments/certificate_closed_loop/supplemental.py": "ed8811d1208b389c63aba8d0322461eea96aad91c366a0c91a17144a4791d818",
+      "experiments/certificate_closed_loop/workflow.py": "4f929e4cd7412a736eebe03cfd0c35006fadb091e9a6d59884e4103c51f8bb1f",
+      "experiments/certificate_closed_loop/report.py": "0153baa0426d989245d7a667c16c2439e0fef3135a1c6e98a85e5a69f976302a",
+      "experiments/certificate_closed_loop/figure.py": "a0559e381efca2427c14c8d7fd00077a27f43c4cf4825d0390c8ef17b9633190",
+      "experiments/strict_latency/campaign.py": "222332a32afead1ebe8c3f7a6cfcb744ba151f65615e25500a2bc5f110387d53",
+      "experiments/strict_latency/report.py": "f6753619f7849edebe88921cc94feeb76eb4db7672c5b28a184a1791b8d465b2",
+      "experiments/strict_runtime/report.py": "3b508e6ee604d03cfdaa39bdf7d4832135b3c9ebc0a9fe3c55cc5baceda83dde",
+      "experiments/strict_runtime/figure.py": "bc386ad9d78a84dcd72df64e77db7455fa405c246c46947c867466d37a2b4e00",
+      "experiments/strict_runtime/supplemental.py": "0234bbcff79715a0c9d5b551a7504d186080cd1079917a268348869684178952"
+    }
+  },
+  "worker_implementations": {
+    "immediate": {
+      "setup_sha256": "23bc58a049918bc1a1a64db90802c8bebae5bfc920968790763791d80851bfdf",
+      "arms": {
+        "fixed_refined": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": null,
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "previous_paces": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": false
+        },
+        "paces": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": true
+        },
+        "full": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        }
+      }
+    },
+    "measured": {
+      "setup_sha256": "17865c18f9ee9168a73aafc598fd4eb94bb538656ee5fa04b94371c68c0bb335",
+      "arms": {
+        "fixed_refined": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": null,
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        },
+        "previous_paces": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": false
+        },
+        "paces": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": true
+        },
+        "full": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        }
+      }
+    },
+    "same_input": {
+      "setup_sha256": "70418db3b42a8d86d0b28b4da4d0747a468a6a81530e99b8b33995174b5b5fdb",
+      "arms": {
+        "previous_paces": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": false
+        },
+        "paces": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": true,
+          "explicit_reference_clear": true
+        },
+        "full": {
+          "sqp_library": "a5456431235e1051e4aab7e94918b70c2f921b0b3a779987e4c12059a2abdeb9",
+          "paired_lower_library": "957f7ecc916f4cddce1cf80d2ac2df654a3b6ad8bc5d03019c7f5cbd26580e12",
+          "compact_free_proposals": false,
+          "explicit_reference_clear": true
+        }
+      }
+    }
+  },
+  "method_labels": {
+    "full": "Full",
+    "previous_paces": "PACES",
+    "paces": "PACES + cleanup",
+    "fixed_refined": "Fixed SQP"
+  },
+  "registration_sha256": "1963c4fbb487e57b22e6e41fa6820289e7bd0cfa0ea13bd35b3e99c9c159a9dc"
+}

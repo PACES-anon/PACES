@@ -1,0 +1,12 @@
+{
+  "scout/scout_gazebo_sim/launch/scout_mini_spawn.launch.py": "7c8e03455743239ef76a340b83abb94f1c72f0e07cf672d7c29ba63a403b850a",
+  "scout/scout_description/package.xml": "351f93c3bc34e3edb428950765529a2f9b7f47285450b2819a48b766a14d697e",
+  "scout/scout_description/urdf/mini.xacro": "38f070968f350f47a45fe338d261cab32554b282bf9da27bafb3b95e4abfd979",
+  "scout/scout_description/urdf/scout_mini.gazebo": "423f7b53c9c3eaf74c88698fc617f76ae3a21dbd572a4c63d9107af4e8ce840e",
+  "scout/scout_description/urdf/scout_mini_wheel_1.xacro": "c8485696113d3529e4cb1d5c82c0239df1b095c42fb9cfa28eded23a1ee93330",
+  "scout/scout_description/urdf/scout_mini_wheel_2.xacro": "996229bf30f3a92fd42c751b7dfbba47f8793dfd08ec6b92bb1ca630faf4d7c4",
+  "scout/scout_description/urdf/scout_mini_wheel_3.xacro": "cdd9fc23f2210b139ecce917f5aad5a2c638f684127b122535ee4d8c4ed8dc3c",
+  "scout/scout_description/urdf/scout_mini_wheel_4.xacro": "c5614ec4c2625197f8cbda7ab98177187f86cb7b73fc2660863ee2ba7b970a12",
+  "scout/scout_description/meshes/scout_mini_base_link2.dae": "c91ba00c5822e49443202ef9cc9b512e210cca0e1c75ce91db5a8a26821dc6ad",
+  "scout/scout_description/meshes/wheel.dae": "71d7c2c16c03782d127b84fcddba7393f057566885a20c1257dcfbbf2e65439c"
+}

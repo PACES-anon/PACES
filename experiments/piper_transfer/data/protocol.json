@@ -1,0 +1,65 @@
+{
+  "protocol_version": 1,
+  "physics_dt_s": 0.002,
+  "control_dt_s": 0.02,
+  "reference_duration_s": 6.0,
+  "episode_duration_s": 8.0,
+  "settling": {
+    "position_m": 0.005,
+    "orientation_rad": 0.035,
+    "tcp_speed_m_s": 0.015,
+    "joint_speed_rad_s": 0.05,
+    "dwell_s": 0.4
+  },
+  "horizons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "joint_order": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6"
+  ],
+  "command_unit": "N m",
+  "selection": "ascending complete scan, smallest horizon on an exact score tie",
+  "delivery": "immediate at the release; first torque held until the next release",
+  "objective": {
+    "running_position": 80.0,
+    "running_velocity": 0.45,
+    "running_bias_relative_torque": 0.003,
+    "time_per_s": 0.02,
+    "terminal_position": 10.0,
+    "terminal_velocity": 0.06,
+    "terminal_target": "last row of the common longest reference window"
+  },
+  "solver_tolerances": {
+    "primal": 1e-09,
+    "stationarity": 1e-07
+  },
+  "source_sha256": {
+    "figure_source/platforms/piper.py": "f35df85976420d667c09d0f18f661c3c2325932da677eebfa38800af4cfa9d07",
+    "figure_source/platforms/piper_collision.xml": "55c5cf5f2325a746593cb685eaddaf1df8c23d1a42317ee3e801d82c10390930",
+    "figure_source/platforms/piper_trace.csv": "96d15640a625774515c51718b5820ba8b38224e90e13ffad8c4fe56719040066",
+    "experiments/piper_transfer/plant.py": "a7923c8b9b2c8bca1a632105ebd038253d5a8c66b395a21208a6f41d66b9f870",
+    "experiments/piper_transfer/planner.py": "ca8913c75ecccdf17d61f761abed8f5c01978ed102f69ac1f9bd00a8efd4c44b",
+    "experiments/piper_transfer/run.py": "1ebe2b20dfd8232fc53808895ef5a8eebf62accc322c17af9d8d9891032a95a1"
+  },
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "os": "Darwin",
+    "machine": "arm64"
+  }
+}

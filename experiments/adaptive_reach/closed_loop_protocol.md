@@ -1,0 +1,18 @@
+# Delay-coupled Scout Mini docking
+
+This protocol was set before timing the closed-loop episodes. Each of the four searches drives a fresh reset of the pinned AgileX Scout Mini MuJoCo model. Use seeds 9700–9707 in the original docking scenario generator, giving two straight approaches, two left turns, two right turns, and two heading-alignment starts. Both 50 and 100 ms deadlines use the same eight starts. Each of the 64 episodes runs 8 s at 2 ms physics steps with a planning request every 200 ms.
+
+The frozen gate from the fixed-input study selects the additional certificate. All searches use the same 3–60 step, 0.1 s longitudinal/yaw predictor with the 1.0 m/s² wheel-acceleration setting, 0.75 m/s wheel and motor target limits, and the same costs as the fixed-input study. Project displacement from the physical dock onto the observed chassis heading. A common heading reference points toward the physical dock outside 0.35 m and toward the final heading of zero inside 0.12 m. Between these distances it interpolates the wrapped line-of-sight angle linearly. At the dock set the bearing to zero. The fixed direction for longitudinal prediction cannot capture sideways translation during a turn. Contact is simulated by the four-wheel plant. Score the true planar displacement and heading at the physical dock.
+
+For each method, initialize stationary solver templates and warm the planner on disjoint states before running episodes, including one gate-enabled development-type straight case and one short moving case. Exclude this shared controller startup from delivery latency. Time from receipt of the five measured state components, through the local target and state construction, planning, gate decision, bound computation, recovery and validation of the physical command queue. Perform archive serialization outside the clock. All methods use the same numerical stack and one thread. Rotate the four methods by seed and budget, and alternate the two budgets by seed.
+
+At every release the preceding queue drives the contact plant through the measured compute delay. An eligible queue is installed at the first physics tick at or after completion. A result finishing later than the budget is discarded. A release while the preceding planner is still running is skipped. Queue commands are indexed by elapsed time since their own observation and end with zero command. No administrative clipping of physical wheel speeds is applied. Record failed requests as errors, late requests as late, and busy releases as busy. Apply the original four docking tolerances at 8 s: position 0.12 m, heading 0.15 rad, body speed 0.15 m/s, turn rate 0.15 rad/s, and zero error-status requests.
+
+Report all 8 outcomes per budget/method, misses, busy releases, errors, observed P50/P95 request times and final position/heading errors. Log the actual delivered queues and observations. Verify episodes by a separate event-list replay of the physics; the replay reconstructs the release statuses, on-time installations, contact states, and endpoint from the measured runs. Same-observation solver equivalence is tested separately on the paired held-out inputs. Independently timed closed loops can receive different observations.
+
+Run with the pinned experiment and reviewer dependencies and the converted official model used by the reviewer reproduction script.
+
+~~~sh
+python -B -m experiments.adaptive_reach.closed_loop measure --model build/reviewer-dependencies/scout/plant --out rerun/adaptive_closed_loop
+python -B -m experiments.adaptive_reach.closed_loop verify --model build/reviewer-dependencies/scout/plant --out rerun/adaptive_closed_loop
+~~~

@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "replans": 400,
+  "candidate_solves": 3600,
+  "horizon_counts": {
+    "4": 139,
+    "5": 6,
+    "6": 6,
+    "7": 6,
+    "8": 32,
+    "9": 43,
+    "10": 9,
+    "11": 20,
+    "12": 139
+  },
+  "physics_steps": 4000,
+  "settle_entry_s": 5.684,
+  "settle_confirmed_s": 6.0840000000000005,
+  "tracking_rms_m": 0.001319339027649702,
+  "transfer_tracking_rms_m": 0.0014861923302699875,
+  "peak_tracking_error_m": 0.0032248350629513985,
+  "final_goal_error_m": 0.0002506129969253999,
+  "final_orientation_error_rad": 0.0029256788212583856,
+  "final_tcp_speed_m_s": 0.00015511309505933848,
+  "target_world_m": [
+    -0.0766466567101915,
+    0.24219280034819518,
+    0.904
+  ],
+  "final_tcp_world_m": [
+    -0.07674345260431892,
+    0.24211323804017426,
+    0.9042170420886612
+  ],
+  "min_table_clearance_m": 0.014000324278501397,
+  "min_pad_plane_clearance_m": 0.008000324278501503,
+  "violation_ticks": {
+    "joint_limit_violation": 0,
+    "torque_limit_violation": 0,
+    "collision": 0,
+    "table_clearance_violation": 0,
+    "pad_plane_clearance_violation": 0,
+    "other_joint_limit_violation": 0,
+    "other_ctrl_limit_violation": 0
+  }
+}

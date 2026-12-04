@@ -1,0 +1,692 @@
+{
+  "hover": {
+    "call_groups": [
+      {
+        "condition": "all",
+        "distribution": {
+          "0": 864
+        },
+        "mean": 0.0,
+        "method": "full",
+        "metric": "constructed_witnesses",
+        "requests": 864,
+        "total": 0
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "0": 864
+        },
+        "mean": 0.0,
+        "method": "full",
+        "metric": "lower_calls",
+        "requests": 864,
+        "total": 0
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "7": 864
+        },
+        "mean": 7.0,
+        "method": "full",
+        "metric": "proposal_qps",
+        "requests": 864,
+        "total": 6048
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "7": 864
+        },
+        "mean": 7.0,
+        "method": "full",
+        "metric": "upper_calls",
+        "requests": 864,
+        "total": 6048
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "0": 288
+        },
+        "mean": 0.0,
+        "method": "full",
+        "metric": "constructed_witnesses",
+        "requests": 288,
+        "total": 0
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "0": 288
+        },
+        "mean": 0.0,
+        "method": "full",
+        "metric": "lower_calls",
+        "requests": 288,
+        "total": 0
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "7": 288
+        },
+        "mean": 7.0,
+        "method": "full",
+        "metric": "proposal_qps",
+        "requests": 288,
+        "total": 2016
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "7": 288
+        },
+        "mean": 7.0,
+        "method": "full",
+        "metric": "upper_calls",
+        "requests": 288,
+        "total": 2016
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "0": 576
+        },
+        "mean": 0.0,
+        "method": "full",
+        "metric": "constructed_witnesses",
+        "requests": 576,
+        "total": 0
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "0": 576
+        },
+        "mean": 0.0,
+        "method": "full",
+        "metric": "lower_calls",
+        "requests": 576,
+        "total": 0
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "7": 576
+        },
+        "mean": 7.0,
+        "method": "full",
+        "metric": "proposal_qps",
+        "requests": 576,
+        "total": 4032
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "7": 576
+        },
+        "mean": 7.0,
+        "method": "full",
+        "metric": "upper_calls",
+        "requests": 576,
+        "total": 4032
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "0": 294,
+          "1": 216,
+          "2": 66,
+          "5": 12,
+          "6": 276
+        },
+        "mean": 2.388888888888889,
+        "method": "paces",
+        "metric": "constructed_witnesses",
+        "requests": 864,
+        "total": 2064
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "1": 294,
+          "2": 216,
+          "3": 66,
+          "6": 12,
+          "7": 276
+        },
+        "mean": 3.388888888888889,
+        "method": "paces",
+        "metric": "lower_calls",
+        "requests": 864,
+        "total": 2928
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "1": 852,
+          "2": 12
+        },
+        "mean": 1.0138888888888888,
+        "method": "paces",
+        "metric": "proposal_qps",
+        "requests": 864,
+        "total": 876
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "1": 852,
+          "2": 12
+        },
+        "mean": 1.0138888888888888,
+        "method": "paces",
+        "metric": "upper_calls",
+        "requests": 864,
+        "total": 876
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "5": 12,
+          "6": 276
+        },
+        "mean": 5.958333333333333,
+        "method": "paces",
+        "metric": "constructed_witnesses",
+        "requests": 288,
+        "total": 1716
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "6": 12,
+          "7": 276
+        },
+        "mean": 6.958333333333333,
+        "method": "paces",
+        "metric": "lower_calls",
+        "requests": 288,
+        "total": 2004
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "1": 276,
+          "2": 12
+        },
+        "mean": 1.0416666666666667,
+        "method": "paces",
+        "metric": "proposal_qps",
+        "requests": 288,
+        "total": 300
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "1": 276,
+          "2": 12
+        },
+        "mean": 1.0416666666666667,
+        "method": "paces",
+        "metric": "upper_calls",
+        "requests": 288,
+        "total": 300
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "0": 294,
+          "1": 216,
+          "2": 66
+        },
+        "mean": 0.6041666666666666,
+        "method": "paces",
+        "metric": "constructed_witnesses",
+        "requests": 576,
+        "total": 348
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "1": 294,
+          "2": 216,
+          "3": 66
+        },
+        "mean": 1.6041666666666667,
+        "method": "paces",
+        "metric": "lower_calls",
+        "requests": 576,
+        "total": 924
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "1": 576
+        },
+        "mean": 1.0,
+        "method": "paces",
+        "metric": "proposal_qps",
+        "requests": 576,
+        "total": 576
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "1": 576
+        },
+        "mean": 1.0,
+        "method": "paces",
+        "metric": "upper_calls",
+        "requests": 576,
+        "total": 576
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "0": 294,
+          "1": 216,
+          "2": 66,
+          "5": 12,
+          "6": 276
+        },
+        "mean": 2.388888888888889,
+        "method": "previous_paces",
+        "metric": "constructed_witnesses",
+        "requests": 864,
+        "total": 2064
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "1": 294,
+          "2": 216,
+          "3": 66,
+          "6": 12,
+          "7": 276
+        },
+        "mean": 3.388888888888889,
+        "method": "previous_paces",
+        "metric": "lower_calls",
+        "requests": 864,
+        "total": 2928
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "1": 852,
+          "2": 12
+        },
+        "mean": 1.0138888888888888,
+        "method": "previous_paces",
+        "metric": "proposal_qps",
+        "requests": 864,
+        "total": 876
+      },
+      {
+        "condition": "all",
+        "distribution": {
+          "1": 852,
+          "2": 12
+        },
+        "mean": 1.0138888888888888,
+        "method": "previous_paces",
+        "metric": "upper_calls",
+        "requests": 864,
+        "total": 876
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "5": 12,
+          "6": 276
+        },
+        "mean": 5.958333333333333,
+        "method": "previous_paces",
+        "metric": "constructed_witnesses",
+        "requests": 288,
+        "total": 1716
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "6": 12,
+          "7": 276
+        },
+        "mean": 6.958333333333333,
+        "method": "previous_paces",
+        "metric": "lower_calls",
+        "requests": 288,
+        "total": 2004
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "1": 276,
+          "2": 12
+        },
+        "mean": 1.0416666666666667,
+        "method": "previous_paces",
+        "metric": "proposal_qps",
+        "requests": 288,
+        "total": 300
+      },
+      {
+        "condition": "first",
+        "distribution": {
+          "1": 276,
+          "2": 12
+        },
+        "mean": 1.0416666666666667,
+        "method": "previous_paces",
+        "metric": "upper_calls",
+        "requests": 288,
+        "total": 300
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "0": 294,
+          "1": 216,
+          "2": 66
+        },
+        "mean": 0.6041666666666666,
+        "method": "previous_paces",
+        "metric": "constructed_witnesses",
+        "requests": 576,
+        "total": 348
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "1": 294,
+          "2": 216,
+          "3": 66
+        },
+        "mean": 1.6041666666666667,
+        "method": "previous_paces",
+        "metric": "lower_calls",
+        "requests": 576,
+        "total": 924
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "1": 576
+        },
+        "mean": 1.0,
+        "method": "previous_paces",
+        "metric": "proposal_qps",
+        "requests": 576,
+        "total": 576
+      },
+      {
+        "condition": "later",
+        "distribution": {
+          "1": 576
+        },
+        "mean": 1.0,
+        "method": "previous_paces",
+        "metric": "upper_calls",
+        "requests": 576,
+        "total": 576
+      }
+    ],
+    "candidate_horizons": [
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60
+    ],
+    "candidate_qp_totals": {
+      "full": 6048,
+      "paces": 876,
+      "previous_paces": 876
+    },
+    "complete_decision_matches": 864,
+    "counter_definition": "proposal_qps counts canonical candidate QPs only; excludes witness generation, interval checks, SQP refinement, recovery and scheduling. It is not a wall-time or total-work fraction.",
+    "distinct_flights": 48,
+    "first_definition": "First request after each controller reset; native compilation precedes the timed replay.",
+    "horizons": {
+      "all": {
+        "horizon_counts": {
+          "30": 96,
+          "40": 48
+        },
+        "registered_input_records": 144,
+        "unique_input_hashes": 120
+      },
+      "first": {
+        "horizon_counts": {
+          "40": 48
+        },
+        "registered_input_records": 48,
+        "unique_input_hashes": 24
+      },
+      "later": {
+        "horizon_counts": {
+          "30": 96
+        },
+        "registered_input_records": 96,
+        "unique_input_hashes": 96
+      }
+    },
+    "host": "Xeon Gold 6430",
+    "paces_candidate_qp_fraction_of_full": 0.14484126984126985,
+    "passes": 6,
+    "ranking": "verified_feasible_cost_upper_then_earliest_horizon",
+    "releases_per_flight": [
+      0,
+      7,
+      19
+    ],
+    "repeat_definition": "144 registered input records (48 first, 96 later), each replayed six times. There are 120 unique input hashes: nominal/gust conditions share 24 first inputs. The 864 comparisons are repeated measurements, not independent inputs."
+  },
+  "schema": "paces-paper-revision-existing-evidence-v1",
+  "scope": "Reanalysis of archived inputs and outputs, not new simulations or timing measurements.",
+  "scout": {
+    "condition_definition": "Immediate installation is a separate intervention. 50/100 ms are delivery deadlines under measured service and scheduling, not imposed fixed delays. Requests release every 200 ms; the low-level controller runs every 2 ms.",
+    "fixed_horizon": 10,
+    "inference_scope": "Simulation outcomes. Same-input returned-queue identity does not assert that independently timed closed loops execute identical motor commands.",
+    "population": "48 test starts across 12 design strata (four per stratum); primary and reverse orders reuse these starts.",
+    "success_rows": [
+      {
+        "capped_mean_settling_s": 4.109416666666667,
+        "condition": "immediate",
+        "deadline_ms": "",
+        "episodes": 48,
+        "method": "full",
+        "order": "single_condition",
+        "source": "experiments/task_value/data/guard_selection/result.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 4.109416666666667,
+        "condition": "immediate",
+        "deadline_ms": "",
+        "episodes": 48,
+        "method": "paces",
+        "order": "single_condition",
+        "source": "experiments/task_value/data/guard_selection/result.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 4.367958333333333,
+        "condition": "immediate",
+        "deadline_ms": "",
+        "episodes": 48,
+        "method": "fixed",
+        "order": "single_condition",
+        "source": "experiments/task_value/data/guard_selection/result.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 8.0,
+        "condition": "measured",
+        "deadline_ms": 50,
+        "episodes": 48,
+        "method": "full",
+        "order": "primary",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 0
+      },
+      {
+        "capped_mean_settling_s": 4.4779583333333335,
+        "condition": "measured",
+        "deadline_ms": 50,
+        "episodes": 48,
+        "method": "paces",
+        "order": "primary",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 4.547041666666667,
+        "condition": "measured",
+        "deadline_ms": 50,
+        "episodes": 48,
+        "method": "fixed",
+        "order": "primary",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 8.0,
+        "condition": "measured",
+        "deadline_ms": 100,
+        "episodes": 48,
+        "method": "full",
+        "order": "primary",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 0
+      },
+      {
+        "capped_mean_settling_s": 4.525666666666667,
+        "condition": "measured",
+        "deadline_ms": 100,
+        "episodes": 48,
+        "method": "paces",
+        "order": "primary",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 47
+      },
+      {
+        "capped_mean_settling_s": 4.682791666666667,
+        "condition": "measured",
+        "deadline_ms": 100,
+        "episodes": 48,
+        "method": "fixed",
+        "order": "primary",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 8.0,
+        "condition": "measured",
+        "deadline_ms": 50,
+        "episodes": 48,
+        "method": "full",
+        "order": "reverse",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 0
+      },
+      {
+        "capped_mean_settling_s": 4.544625,
+        "condition": "measured",
+        "deadline_ms": 50,
+        "episodes": 48,
+        "method": "paces",
+        "order": "reverse",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 48
+      },
+      {
+        "capped_mean_settling_s": 4.689583333333333,
+        "condition": "measured",
+        "deadline_ms": 50,
+        "episodes": 48,
+        "method": "fixed",
+        "order": "reverse",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 47
+      },
+      {
+        "capped_mean_settling_s": 8.0,
+        "condition": "measured",
+        "deadline_ms": 100,
+        "episodes": 48,
+        "method": "full",
+        "order": "reverse",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 0
+      },
+      {
+        "capped_mean_settling_s": 4.650708333333333,
+        "condition": "measured",
+        "deadline_ms": 100,
+        "episodes": 48,
+        "method": "paces",
+        "order": "reverse",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 47
+      },
+      {
+        "capped_mean_settling_s": 4.636541666666667,
+        "condition": "measured",
+        "deadline_ms": 100,
+        "episodes": 48,
+        "method": "fixed",
+        "order": "reverse",
+        "source": "experiments/task_value_measured/data/summary.json",
+        "successes": 47
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/inputs.json",
+      "sha256": "85acef3138c776946287042c0de056690bf6329954ee8b1ca5b5be9d72697901"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/summary.json",
+      "sha256": "c537d0431cfba35ddbb2dcd2daa35dd3f8856570432e38b07fc755dab878d950"
+    },
+    {
+      "path": "experiments/task_value_measured/data/summary.json",
+      "sha256": "dbf33ad68f0a2c7a05f6e444bf06f00b1da1c6b23892a1d3108f939ad4fca143"
+    },
+    {
+      "path": "experiments/task_value/data/guard_selection/result.json",
+      "sha256": "591116066b6ab7a3f14dea8823b4beba72be603bfa0ec10fc2640c6546fae57e"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/pairs-000.jsonl.gz",
+      "sha256": "32c6f6ebf420faf8d1fa78d679d86e56d72077b585339c92dde7df2062ca7a47"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/pairs-001.jsonl.gz",
+      "sha256": "3720fbdbef3e78ec612e2f25e766558ba112707f2f6e0633c932c01d68cab0a3"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/pairs-002.jsonl.gz",
+      "sha256": "f875291ce8cce5bf17df5a4c3b01858d497026f1d38a5d09d5e809de5437ccde"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/pairs-003.jsonl.gz",
+      "sha256": "82448d25894433127492a97917e193fa89c29359111055ca03d9aa58de2fbf81"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/pairs-004.jsonl.gz",
+      "sha256": "dbc6c1108f6a10f7382e32fb64f47221a6ca75ff701d966eb2c996eb83e60a1b"
+    },
+    {
+      "path": "experiments/gc_lifetime_confirmation/rental/audit/pairs-005.jsonl.gz",
+      "sha256": "7495760e2957233ae8fdc9083ec97d3e07f8b1c0703866b06450b3fc2ffd60d4"
+    }
+  ]
+}

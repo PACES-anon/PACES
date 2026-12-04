@@ -1,0 +1,281 @@
+{
+  "same_input": {
+    "baseline": {
+      "calls": 15000,
+      "violation_ticks": 0,
+      "infeasible": 0,
+      "unconverged": 17,
+      "cpu_p95_ms_range": [
+        0.556049999999608,
+        0.6390499999996633
+      ],
+      "wall_p95_ms_range": [
+        0.5559678655117747,
+        0.6398956058546897
+      ],
+      "mean_shadows": 8.9728,
+      "median_shadows_range": [
+        8.0,
+        8.0
+      ],
+      "p95_shadows_range": [
+        17.0,
+        21.0
+      ],
+      "maximum_acceleration_mps2": 0.9951707503106921,
+      "maximum_physical_speed_mps": 0.7000000994663884,
+      "maximum_command_mps": 0.7420002542223424,
+      "prediction_error": 0.0,
+      "wall_calls_over_2ms": 12,
+      "wall_max_ms": 5.958499852567911,
+      "cpu_max_ms": 2.78199999999984
+    },
+    "secant": {
+      "calls": 15000,
+      "violation_ticks": 0,
+      "infeasible": 0,
+      "unconverged": 0,
+      "cpu_p95_ms_range": [
+        0.24805000000001048,
+        0.2639999999996423
+      ],
+      "wall_p95_ms_range": [
+        0.24817299563437697,
+        0.2652194118127226
+      ],
+      "mean_shadows": 4.114800000000001,
+      "median_shadows_range": [
+        4.0,
+        4.0
+      ],
+      "p95_shadows_range": [
+        6.0,
+        6.0
+      ],
+      "maximum_acceleration_mps2": 0.9950499830270187,
+      "maximum_physical_speed_mps": 0.7000000995473806,
+      "maximum_command_mps": 0.7420004608310042,
+      "prediction_error": 0.0,
+      "wall_calls_over_2ms": 1,
+      "wall_max_ms": 2.239250112324953,
+      "cpu_max_ms": 1.5939999999998733
+    },
+    "warm": {
+      "calls": 15000,
+      "violation_ticks": 0,
+      "infeasible": 0,
+      "unconverged": 11,
+      "cpu_p95_ms_range": [
+        0.3599999999996939,
+        0.4160999999995413
+      ],
+      "wall_p95_ms_range": [
+        0.3596313297748565,
+        0.42361945379525406
+      ],
+      "mean_shadows": 6.375933333333333,
+      "median_shadows_range": [
+        7.0,
+        7.0
+      ],
+      "p95_shadows_range": [
+        10.0,
+        11.0
+      ],
+      "maximum_acceleration_mps2": 0.9952040073998858,
+      "maximum_physical_speed_mps": 0.7000000999724498,
+      "maximum_command_mps": 0.7420002740759838,
+      "prediction_error": 0.0,
+      "wall_calls_over_2ms": 0,
+      "wall_max_ms": 1.6149170696735382,
+      "cpu_max_ms": 1.600000000000712
+    }
+  },
+  "own_closed_loop": {
+    "baseline": {
+      "calls": 30000,
+      "violation_ticks": 0,
+      "infeasible": 0,
+      "unconverged": 34,
+      "cpu_p95_ms_range": [
+        0.556100000000414,
+        0.7000500000001517
+      ],
+      "wall_p95_ms_range": [
+        0.555988727137446,
+        0.7686732104048118
+      ],
+      "mean_shadows": 8.9728,
+      "median_shadows_range": [
+        8.0,
+        8.0
+      ],
+      "p95_shadows_range": [
+        17.0,
+        21.0
+      ],
+      "maximum_acceleration_mps2": 0.9951707503106921,
+      "maximum_physical_speed_mps": 0.7000000994663884,
+      "maximum_command_mps": 0.7420002542223424,
+      "prediction_error": 0.0,
+      "wall_calls_over_2ms": 34,
+      "wall_max_ms": 47.66783304512501,
+      "cpu_max_ms": 2.2169999999999135
+    },
+    "secant": {
+      "calls": 30000,
+      "violation_ticks": 0,
+      "infeasible": 0,
+      "unconverged": 2,
+      "cpu_p95_ms_range": [
+        0.2549999999998942,
+        0.31004999999981714
+      ],
+      "wall_p95_ms_range": [
+        0.2548171440139412,
+        0.3244717605412006
+      ],
+      "mean_shadows": 4.136466666666666,
+      "median_shadows_range": [
+        4.0,
+        4.0
+      ],
+      "p95_shadows_range": [
+        6.0,
+        6.0
+      ],
+      "maximum_acceleration_mps2": 0.9950498691899123,
+      "maximum_physical_speed_mps": 0.7000000999890873,
+      "maximum_command_mps": 0.75,
+      "prediction_error": 0.0,
+      "wall_calls_over_2ms": 3,
+      "wall_max_ms": 2.3702080361545086,
+      "cpu_max_ms": 2.0290000000002806
+    }
+  },
+  "repeat_identity": [
+    {
+      "method": "baseline",
+      "speed": 0.0,
+      "side": -1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "baseline",
+      "speed": 0.0,
+      "side": 1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "baseline",
+      "speed": 0.2,
+      "side": -1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "baseline",
+      "speed": 0.2,
+      "side": 1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "baseline",
+      "speed": 0.4,
+      "side": -1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "baseline",
+      "speed": 0.4,
+      "side": 1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "secant",
+      "speed": 0.0,
+      "side": -1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "secant",
+      "speed": 0.0,
+      "side": 1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "secant",
+      "speed": 0.2,
+      "side": -1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "secant",
+      "speed": 0.2,
+      "side": 1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "secant",
+      "speed": 0.4,
+      "side": -1,
+      "computed_equal": true,
+      "physical_equal": true
+    },
+    {
+      "method": "secant",
+      "speed": 0.4,
+      "side": 1,
+      "computed_equal": true,
+      "physical_equal": true
+    }
+  ],
+  "cpu_p95_reduction_by_case": [
+    {
+      "speed": 0.0,
+      "side": -1,
+      "reduction": 0.6018459069020956
+    },
+    {
+      "speed": 0.0,
+      "side": 1,
+      "reduction": 0.5983970798282552
+    },
+    {
+      "speed": 0.2,
+      "side": -1,
+      "reduction": 0.5868867850719327
+    },
+    {
+      "speed": 0.2,
+      "side": 1,
+      "reduction": 0.5764937623122106
+    },
+    {
+      "speed": 0.4,
+      "side": -1,
+      "reduction": 0.5288193507787016
+    },
+    {
+      "speed": 0.4,
+      "side": 1,
+      "reduction": 0.545966554027125
+    }
+  ],
+  "scope": "Local development engineering only; no test starts, no soar, no changes to frozen implementation",
+  "source_hashes": {
+    "fast_feedback.py": "ead94b7a8f4491819e7734d275c4f8ee3d37cc1d350d8645719c09df1881a74f",
+    "fast_feedback_paired.json": "0fb1d928da27045dbcce9ba0f2695dd96da188b56d0c1eb06ee1d75cc2733e56",
+    "fast_feedback_closed.json": "e41a2860b4047970ee3b21e6f9f2ab159d8d09881c7feff538bd656c34f535e5"
+  },
+  "decision": "Promising for a second development/registered comparison, but retain all current campaign failures and never assert hard realtime safety from this probe."
+}

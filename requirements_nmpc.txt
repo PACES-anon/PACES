@@ -1,0 +1,15 @@
+# Python package pins used by experiments.fixed_nmpc.bootstrap.
+# This file alone does not install the native solvers. Use
+#   make fixed-nmpc-bootstrap
+# to build acados v0.6.0 at commit
+# 503364817c872d474ab5bed219c26760ac267769 and its pinned git submodules,
+# install the author acados_template interface, and build the Persson bridge.
+# The bootstrap records the complete installed package and native-library hashes.
+-r requirements_experiments.txt
+-r requirements_reviewer.txt
+casadi==3.7.2
+setuptools==80.9.0
+setuptools_scm==8.3.1
+wheel==0.45.1
+# pytest is optional campaign-development QA; it is not installed into or used
+# to alter the frozen benchmark environment by the reproducibility targets.

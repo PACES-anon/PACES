@@ -1,0 +1,32 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# Compiled shared libraries & local build outputs
+# Keep build/reviewer-dependencies/ tracked (verified MuJoCo plant models in SHA256SUMS)
+build/*
+!build/reviewer-dependencies/
+!build/reviewer-dependencies/**
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+*.tmp
+*.sha256
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

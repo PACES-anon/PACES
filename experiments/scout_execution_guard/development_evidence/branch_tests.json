@@ -1,0 +1,7 @@
+{
+  "command": "python -m unittest tests.test_scout_execution_guard -v",
+  "tests": 8,
+  "passed": 8,
+  "scope": "Local deterministic model tests with explicitly labelled proposal/load/predicate injections; no formal latency claim",
+  "test_source_sha256": "fdabc86302a0b41645ad022d3c0cea0af6d4dc05fc5708cbc7b7c01bd8abfeeb"
+}

@@ -1,0 +1,397 @@
+"""Read-only formal tail decomposition; no numerical-module imports or timing.
+
+All submitted requests remain in the reported population. GC-free records are
+an explicitly separate diagnostic, never a replacement latency distribution.
+"""
+import argparse
+import gzip
+import hashlib
+import json
+import math
+from collections import Counter, defaultdict
+from pathlib import Path
+
+
+MODES = ("full", "previous_paces", "paces")
+IDENTITY = ("T", "J", "common_rollout_J", "solver_nominal_J", "local_QP_J",
+            "raw_controls", "raw_queue", "queue", "states", "nominal_states",
+            "status", "iterations", "residuals", "refinement_fallback")
+METRICS = ("wall_ms", "thread_cpu_ms", "off_cpu_estimate_ms", "gc_ms", "backend_ms",
+           "outside_controller_ms", "unassigned_controller_ms", "certificate_ms",
+           "native_qp_ms", "native_refinement_ms")
+WORK = ("qps", "proposal_qps", "refinement_qps", "iterations", "status", "T",
+        "refinement_fallback", "failed_exact_memory_reset", "refinement_work_complete")
+CANONICAL_WORK = ("proposal_qps", "refinement_qps", "iterations", "status",
+                  "refinement_fallback", "candidate_order", "bound_work")
+
+
+def finite(value):
+    return isinstance(value, (int, float)) and math.isfinite(value)
+
+
+def quantile(values, fraction):
+    values = sorted(values)
+    if not values:
+        return None
+    index = (len(values)-1)*fraction
+    lower = math.floor(index)
+    return values[lower]+(values[min(lower+1, len(values)-1)]-values[lower])*(index-lower)
+
+
+def statistics(values):
+    values = [value for value in values if finite(value)]
+    return {"count":len(values), **{name:quantile(values, q) for name, q in
+            (("p50", .5), ("p95", .95), ("p99", .99))},
+            "max":max(values, default=None), "total":sum(values),
+            "mean":sum(values)/len(values) if values else None}
+
+
+def digest(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def value_hash(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":"),
+                                    allow_nan=False).encode()).hexdigest()
+
+
+def scaled(value, factor=1e-6):
+    return value*factor if finite(value) else None
+
+
+def difference(left, right):
+    return left-right if finite(left) and finite(right) else None
+
+
+def compact(result, context):
+    traces = result.get("search_trace", [])
+    calls = [bound for trace in traces for bound in trace.get("bound_evaluations", [])]
+    work = {key:result.get(key) for key in WORK}
+    work.update(candidate_order=[trace.get("order") for trace in traces],
+        bound_work=[{key:bound.get(key) for key in
+                     ("kind", "horizons", "riccati_solves", "riccati_stages", "forward_attempts",
+                      "counters", "forward_counters", "status", "forward_status")}
+                    for bound in calls],
+        excluded_horizons=[trace.get("excluded", []) for trace in traces],
+        bound_calls=len(calls), certificate_failures=sum(len(t.get("certificate_failures", [])) for t in traces),
+        riccati_solves=sum(b.get("riccati_solves", 0) for b in calls),
+        riccati_stages=sum(b.get("riccati_stages", 0) for b in calls),
+        forward_attempts=sum(b.get("forward_attempts", 0) for b in calls),
+        forward_stages=sum(b.get("forward_counters", {}).get("forward_stages", 0) for b in calls),
+        backward_stages=sum(b.get("forward_counters", {}).get("backward_stages", 0) for b in calls))
+    policy = {key:scaled(value) for key, value in result.get("policy_component_ns", {}).items()}
+    components = {container+"."+key:scaled(value)
+                  for container, values in result.items() if container.endswith("_ns") and isinstance(values, dict)
+                  for key, value in values.items() if finite(value)}
+    collections = result.get("gc_collections")
+    generations = result.get("gc_generation_ns")
+    gc_known = (isinstance(collections, list) and len(collections) == 3
+                and isinstance(generations, list) and len(generations) == 3
+                and all(finite(v) and v >= 0 for v in collections+generations))
+    backend = scaled(result.get("backend_wall_ns"))
+    wall = scaled(result.get("wall_ns"))
+    return context | {"error":result.get("error"), "valid": "error" not in result,
+        "identity_sha256":value_hash({key:result.get(key) for key in IDENTITY}), "work":work,
+        "wall_ms":wall, "thread_cpu_ms":scaled(result.get("thread_cpu_ns")),
+        "off_cpu_estimate_ms":scaled(result.get("wall_minus_thread_cpu_ns")),
+        "backend_ms":backend, "outside_controller_ms":difference(wall, backend),
+        "unassigned_controller_ms":difference(backend, sum(policy.values()))
+                                    if policy and all(finite(v) for v in policy.values()) else None,
+        "certificate_ms":scaled(result.get("certificate_ns")),
+        "native_qp_ms":scaled(sum(t["native_qp_ns"] for t in traces))
+                        if traces and all(finite(t.get("native_qp_ns")) for t in traces) else None,
+        "native_refinement_ms":scaled(result.get("solver_time_s"), 1000.),
+        "gc_known":gc_known, "gc_ms":scaled(result.get("gc_collection_ns")),
+        "gc_collections":collections if gc_known else None,
+        "gc_generation_ms":[scaled(v) for v in generations] if gc_known else None,
+        "gc_collected_objects":result.get("gc_collected_objects"),
+        "gc_uncollectable_objects":result.get("gc_uncollectable_objects"),
+        "components_ms":components,
+        "voluntary_switches":result.get("voluntary_context_switches"),
+        "involuntary_switches":result.get("involuntary_context_switches"),
+        "bound_calls":[{"kind":b.get("kind"), "horizons":b.get("horizons"),
+                         "wall_ms":scaled(b.get("wall_ns")), "forward_ms":scaled(b.get("forward_ns")),
+                         "riccati_solves":b.get("riccati_solves")} for b in calls]}
+
+
+def peer(record):
+    return {key:value for key, value in record.items() if key not in ("bound_calls",)}
+
+
+def no_gc(record):
+    return record["gc_known"] and not any(record["gc_collections"])
+
+
+def maximum(records, key):
+    known = [record for record in records if finite(record.get(key))]
+    return peer(max(known, key=lambda r:r[key])) if known else None
+
+
+def group_summary(records, label):
+    gc_rows = [r for r in records if r["gc_known"]]
+    keys = sorted({key for record in records for key in record["components_ms"]})
+    work_keys = ("qps", "proposal_qps", "refinement_qps", "iterations", "bound_calls", "certificate_failures",
+                 "riccati_solves", "riccati_stages", "forward_attempts", "forward_stages", "backward_stages")
+    return label | {"requests":len(records), "valid_requests":sum(r["valid"] for r in records),
+        "errors":Counter(r["error"] for r in records if r["error"] is not None),
+        "requests_above_50_ms":sum(finite(r["wall_ms"]) and r["wall_ms"] > 50 for r in records),
+        "requests_above_100_ms":sum(finite(r["wall_ms"]) and r["wall_ms"] > 100 for r in records),
+        **{key:statistics(r[key] for r in records) for key in METRICS},
+        "gc_known_requests":len(gc_rows), "gc_free_requests":sum(no_gc(r) for r in records),
+        "requests_with_gc":sum(any(r["gc_collections"]) for r in gc_rows),
+        "gc_collections_by_generation":[sum(r["gc_collections"][g] for r in gc_rows) for g in range(3)],
+        "gc_ms_by_generation":[sum(r["gc_generation_ms"][g] for r in gc_rows) for g in range(3)],
+        "gc_max_request_ms_by_generation":[max((r["gc_generation_ms"][g] for r in gc_rows), default=None) for g in range(3)],
+        "gc_collected_objects_by_generation":[sum(r["gc_collected_objects"][g] for r in gc_rows
+            if isinstance(r["gc_collected_objects"], list)) for g in range(3)],
+        "components_ms":{key:statistics(r["components_ms"].get(key) for r in records) for key in keys},
+        "work":{key:statistics(r["work"].get(key) for r in records) for key in work_keys},
+        "selected_horizons":dict(Counter(str(r["work"]["T"]) for r in records)),
+        "statuses":dict(Counter(str(r["work"]["status"]) for r in records)),
+        "fallback_requests":sum(r["work"]["refinement_fallback"] is True for r in records),
+        "voluntary_switches":statistics(r["voluntary_switches"] for r in records),
+        "involuntary_switches":statistics(r["involuntary_switches"] for r in records),
+        "maximum_wall_request":maximum(records, "wall_ms"),
+        "maximum_gc_request":maximum(gc_rows, "gc_ms"),
+        "maximum_gc_free_request":maximum([r for r in records if no_gc(r)], "wall_ms")}
+
+
+def paired(new, old):
+    keys = sorted(set(new["components_ms"]) | set(old["components_ms"]))
+    return {key:new[key] for key in ("order", "case_id", "cycle", "input_sha256")} | {
+        "valid_pair":new["valid"] and old["valid"], "gc_free_pair":no_gc(new) and no_gc(old),
+        "identity_match":new["identity_sha256"] == old["identity_sha256"],
+        "canonical_work_match":all(new["work"].get(k) == old["work"].get(k) for k in CANONICAL_WORK),
+        "new_minus_old_ms":{key:difference(new[key], old[key]) for key in METRICS},
+        "component_delta_ms":{key:difference(new["components_ms"].get(key), old["components_ms"].get(key)) for key in keys},
+        "new":peer(new), "old":peer(old)}
+
+
+def paired_summary(rows, order):
+    keys = sorted({key for row in rows for key in row["component_delta_ms"]})
+    return {"order":order, "pairs":len(rows), "valid_pairs":sum(r["valid_pair"] for r in rows),
+        "gc_free_pairs":sum(r["gc_free_pair"] for r in rows),
+        "identities_match":all(r["identity_match"] for r in rows),
+        "canonical_work_match":all(r["canonical_work_match"] for r in rows),
+        "new_minus_old_ms":{key:statistics(r["new_minus_old_ms"][key] for r in rows) for key in METRICS},
+        "component_delta_ms":{key:statistics(r["component_delta_ms"].get(key) for r in rows) for key in keys},
+        "largest_ten_regressions":sorted(rows, key=lambda r:r["new_minus_old_ms"]["wall_ms"]
+            if finite(r["new_minus_old_ms"]["wall_ms"]) else -math.inf, reverse=True)[:10],
+        "largest_ten_gc_free_regressions":sorted([r for r in rows if r["gc_free_pair"]],
+            key=lambda r:r["new_minus_old_ms"]["wall_ms"]
+            if finite(r["new_minus_old_ms"]["wall_ms"]) else -math.inf, reverse=True)[:10]}
+
+
+def provenance(source, paths):
+    return {path.name:digest(path) for path in paths if path.exists()}
+
+
+def source_snapshot(source):
+    manifest = json.loads((source/"manifest.json").read_text())
+    recorded = manifest.get("sources", {})
+    root = Path(__file__).resolve().parents[3]
+    current = {name:digest(root/name) for name in recorded if (root/name).is_file()}
+    missing = [name for name in recorded if name not in current]
+    return {"recorded_source_sha256":recorded, "current_source_sha256":current,
+            "missing_sources":missing, "all_recorded_sources_match_current":not missing and current == recorded,
+            "manifest_declares_sources_unchanged":manifest.get("sources_unchanged"),
+            "config":manifest.get("config"), "dependency_manifest_sha256":manifest.get("dependency_manifest_sha256"),
+            "note":"Registry read from frozen manifest; no numerical modules are imported and no registry is altered"}
+
+
+def diagnose(source):
+    records, comparisons, deltas = [], [], []
+    with gzip.open(source/"pairs.jsonl.gz", "rt") as stream:
+        for line in stream:
+            row = json.loads(line)
+            sample = row["sample"]
+            context = {key:sample.get(key) for key in ("case_id", "cycle", "input_sha256", "start_id", "condition")}
+            context.update(order=row["timing_order"], solver_execution_order=row.get("solver_execution_order"))
+            items = {mode:compact(row[mode], context | {"mode":mode}) for mode in MODES}
+            records.extend(items.values())
+            comparisons.append({key:row.get(key, {}).get("bitwise") for key in
+                                ("comparison", "old_backend_regression", "source_replay")})
+            deltas.append(paired(items["paces"], items["previous_paces"]))
+    by_case, by_group, by_mode, by_order = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
+    for record in records:
+        by_case[(record["case_id"], record["cycle"])].append(record)
+        by_group[(record["order"], record["mode"])].append(record)
+        by_mode[record["mode"]].append(record)
+    for row in deltas:
+        by_order[row["order"]].append(row)
+    groups = [group_summary(rows, {"order":order, "mode":mode}) for (order, mode), rows in sorted(by_group.items())]
+    work_checks = [len({value_hash(r["work"]) for r in rows if r["mode"] == mode}) == 1
+                   for rows in by_case.values() for mode in MODES]
+    top = {}
+    for mode, rows in by_mode.items():
+        top[mode] = {}
+        for label, population, key in (("wall_ms", rows, "wall_ms"), ("gc_ms", rows, "gc_ms"),
+                                      ("gc_free_wall_ms", [r for r in rows if no_gc(r)], "wall_ms")):
+            selected = sorted([r for r in population if finite(r[key])], key=lambda r:r[key], reverse=True)[:10]
+            top[mode][label] = [r | {"same_input_peers":[peer(p) for p in by_case[(r["case_id"], r["cycle"])]]}
+                               for r in selected]
+    return {"sources":provenance(source, [source/name for name in ("pairs.jsonl.gz", "manifest.json", "summary.json")]),
+        "numerical_source_snapshot":source_snapshot(source),
+        "requests":len(records), "paired_requests":len(comparisons), "case_cycles":len(by_case),
+        "unique_input_hashes":len({r["input_sha256"] for r in records}),
+        "all_archived_comparisons_bitwise":all(all(v is True for v in row.values()) for row in comparisons),
+        "comparison_coverage":{key:{"true":sum(row[key] is True for row in comparisons),
+                                   "false":sum(row[key] is False for row in comparisons),
+                                   "unknown":sum(row[key] is None for row in comparisons)} for key in comparisons[0]} if comparisons else {},
+        "complete_identity_hashes_match_across_modes_repeats":all(
+            len({r["identity_sha256"] for r in rows}) == 1 for rows in by_case.values()),
+        "within_mode_repeat_work_matches":all(work_checks), "within_mode_repeat_work_checks":len(work_checks),
+        "groups":groups, "top_ten_by_arm":top,
+        "paired_new_previous_by_pass":[paired_summary(rows, order) for order, rows in sorted(by_order.items())]}
+
+
+def closed_loop(source):
+    groups, files = defaultdict(list), sorted(source.glob("episodes-*.jsonl.gz"))
+    episodes = []
+    for path in files:
+        with gzip.open(path, "rt") as stream:
+            for line in stream:
+                episode = json.loads(line)
+                label = {"order":episode["phase"], "mode":episode["mode"], "budget_ms":episode["budget_ms"]}
+                episodes.append(label | {"case_id":episode["case_id"], "submitted":len(episode["plans"])})
+                for plan in episode["plans"]:
+                    context = label | {key:episode.get(key) for key in ("case_id", "start_id", "condition")}
+                    context.update(cycle=plan.get("cycle"))
+                    groups[(label["order"], label["mode"], label["budget_ms"])].append(compact(plan, context))
+    return {"scope":"Actual-delay closed-loop requests grouped by order/arm/budget; different arms have different states and are not paired as identical inputs",
+        "sources":provenance(source, files+[source/"manifest.json"]),
+        "numerical_source_snapshot":source_snapshot(source), "episodes":len(episodes),
+        "requests":sum(len(rows) for rows in groups.values()),
+        "groups":[group_summary(rows, {"order":order, "mode":mode, "budget_ms":budget})
+                  for (order, mode, budget), rows in sorted(groups.items())]}
+
+
+def group_contrasts(groups):
+    lookup = {(g["order"], g.get("budget_ms"), g["mode"]):g for g in groups}
+    contrasts = []
+    for new in groups:
+        if new["mode"] != "paces":
+            continue
+        for comparator in ("previous_paces", "full"):
+            old = lookup.get((new["order"], new.get("budget_ms"), comparator))
+            if old is None:
+                continue
+            metrics = {}
+            for key in ("p50", "p95", "p99", "max"):
+                a, b = new["wall_ms"][key], old["wall_ms"][key]
+                metrics[key] = {"new_ms":a, "comparator_ms":b, "delta_ms":difference(a, b),
+                                "change_percent":100.*(a/b-1.) if finite(a) and finite(b) and b else None}
+            contrasts.append({"order":new["order"], "budget_ms":new.get("budget_ms"),
+                              "comparator":comparator, "wall":metrics})
+    gc = {mode:{"requests":sum(g["requests"] for g in groups if g["mode"] == mode),
+                "known_requests":sum(g["gc_known_requests"] for g in groups if g["mode"] == mode),
+                "requests_with_gc":sum(g["requests_with_gc"] for g in groups if g["mode"] == mode),
+                "total_gc_ms":sum(g["gc_ms"]["total"] for g in groups if g["mode"] == mode),
+                "generations":[sum(g["gc_collections_by_generation"][i] for g in groups if g["mode"] == mode)
+                               for i in range(3)]} for mode in sorted({g["mode"] for g in groups})}
+    return {"wall_comparisons":contrasts, "gc_totals_by_arm":gc}
+
+
+def formatted(value):
+    return f"{value:.3f}" if finite(value) else "—"
+
+
+def markdown(result):
+    same = result["same_input"]
+    lines = ["# Formal runtime diagnosis", "",
+        "This read-only decomposition preserves every submitted request, including failures and GC pauses. No solver is run, no sources or data are changed, and no outlier is removed. GC-free events below are diagnostic examples only.", "",
+        "## Observed improvements and remaining regressions", ""]
+    contrasts = group_contrasts(same["groups"])
+    old_pairs = [c for c in contrasts["wall_comparisons"] if c["comparator"] == "previous_paces"]
+    better = sum(c["wall"]["p95"]["delta_ms"] < 0 for c in old_pairs)
+    lines.append(f"New PACES lowers same-input P95 in {better}/{len(old_pairs)} passes relative to preceding PACES. All requests remain in these comparisons.")
+    for row in old_pairs:
+        if row["wall"]["p95"]["delta_ms"] >= 0:
+            v = row["wall"]["p95"]
+            lines.append(f"The remaining `{row['order']}` P95 regression is {formatted(v['comparator_ms'])} to {formatted(v['new_ms'])} ms ({v['change_percent']:+.2f}%).")
+    if result.get("closed_loop"):
+        measured = group_contrasts(result["closed_loop"]["groups"])
+        rows = [c for c in measured["wall_comparisons"] if c["comparator"] == "previous_paces"]
+        lines.append(f"Actual-delay closed-loop P95 improves in {sum(c['wall']['p95']['delta_ms'] < 0 for c in rows)}/{len(rows)} order/budget groups. These comparisons use different closed-loop trajectories, not identical-input pairs.")
+        for row in rows:
+            for metric in ("p99", "max"):
+                value = row["wall"][metric]
+                if value["delta_ms"] > 0:
+                    lines.append(f"Residual closed-loop {metric} regression: `{row['order']}`, {row['budget_ms']} ms budget, {formatted(value['comparator_ms'])} to {formatted(value['new_ms'])} ms ({value['change_percent']:+.2f}%).")
+        old, new = (measured["gc_totals_by_arm"][mode] for mode in ("previous_paces", "paces"))
+        lines.append(f"Across the closed-loop requests, preceding/new PACES record {old['requests_with_gc']}/{new['requests_with_gc']} requests with GC and {formatted(old['total_gc_ms'])}/{formatted(new['total_gc_ms'])} ms of total GC; generation-2 collection counts are {old['generations'][2]}/{new['generations'][2]}.")
+    lines += ["", "## Same-input timing, all requests", "",
+        "| Pass | Arm | N | P50 | P95 | P99 | Max | >50 ms | >100 ms | CPU P95 | GC count 0/1/2 |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
+    for g in same["groups"]:
+        lines.append(f"| {g['order']} | {g['mode']} | {g['requests']} | " +
+            " | ".join(formatted(g["wall_ms"][k]) for k in ("p50", "p95", "p99", "max")) +
+            f" | {g['requests_above_50_ms']} | {g['requests_above_100_ms']} | {formatted(g['thread_cpu_ms']['p95'])} | " +
+            " / ".join(map(str, g["gc_collections_by_generation"])) + " |")
+    lines += ["", "Times are milliseconds. JSON retains component coverage, GC duration/object counts by generation, complete work counts, largest events, and same-input peers.", "",
+        f"Archived bitwise checks: **{same['all_archived_comparisons_bitwise']}**. Complete T/objective/control/state/status/residual hashes agree across arms and repeats: **{same['complete_identity_hashes_match_across_modes_repeats']}**. Within-arm repeated work agrees: **{same['within_mode_repeat_work_matches']}**.", "",
+        "## New and preceding PACES, paired by identical input", "",
+        "| Pass | Pairs | GC-free pairs | Median wall delta | P95 paired wall delta | Identity | Canonical work |",
+        "|---|---:|---:|---:|---:|---|---|"]
+    for p in same["paired_new_previous_by_pass"]:
+        values = p["new_minus_old_ms"]["wall_ms"]
+        lines.append(f"| {p['order']} | {p['pairs']} | {p['gc_free_pairs']} | {formatted(values['p50'])} | {formatted(values['p95'])} | {p['identities_match']} | {p['canonical_work_match']} |")
+    lines += ["", "Deltas are new minus preceding PACES. The P95 of paired deltas is distinct from the difference between marginal P95 values. Component quantiles are not additive.", "",
+        "## Largest events in each pass", ""]
+    for g in same["groups"]:
+        for label, key in (("Maximum", "maximum_wall_request"), ("Slowest GC-free", "maximum_gc_free_request")):
+            r = g[key]
+            if r is None:
+                continue
+            components = ", ".join(f"{k}={formatted(v)}" for k, v in sorted(r["components_ms"].items())
+                                   if k.startswith("policy_component_ns.") or k == "component_ns.solve")
+            lines.append(f"- {g['order']} / {g['mode']} — {label}: `{r['case_id']}`, cycle {r['cycle']}; wall {formatted(r['wall_ms'])}, CPU {formatted(r['thread_cpu_ms'])}, GC {formatted(r['gc_ms'])}, outside controller {formatted(r['outside_controller_ms'])} ms; voluntary/involuntary switches {r['voluntary_switches']}/{r['involuntary_switches']}; {components}.")
+    lines += ["", "## Largest paired GC-free regressions", "",
+        "| Pass | Input / cycle | Wall delta | CPU delta | Search delta | Refine delta | Solve delta |",
+        "|---|---|---:|---:|---:|---:|---:|"]
+    for p in same["paired_new_previous_by_pass"]:
+        for r in p["largest_ten_gc_free_regressions"][:3]:
+            delta, component = r["new_minus_old_ms"], r["component_delta_ms"]
+            lines.append(f"| {p['order']} | {r['case_id']} / {r['cycle']} | {formatted(delta['wall_ms'])} | {formatted(delta['thread_cpu_ms'])} | {formatted(component.get('policy_component_ns.search'))} | {formatted(component.get('policy_component_ns.refine'))} | {formatted(component.get('component_ns.solve'))} |")
+    if result.get("closed_loop"):
+        lines += ["", "## Actual-delay closed loop, all requests", "",
+            "These arm trajectories are not identical-input pairs.", "",
+            "| Order | Budget | Arm | N | P50 | P95 | P99 | Max | >50 ms | >100 ms |",
+            "|---|---:|---|---:|---:|---:|---:|---:|---:|---:|"]
+        for g in result["closed_loop"]["groups"]:
+            lines.append(f"| {g['order']} | {g['budget_ms']} | {g['mode']} | {g['requests']} | " +
+                " | ".join(formatted(g["wall_ms"][k]) for k in ("p50", "p95", "p99", "max")) +
+                f" | {g['requests_above_50_ms']} | {g['requests_above_100_ms']} |")
+    lines += ["", "## Interpretation limits", "",
+        "- Recorded GC spans identify pauses but do not measure cache or frequency. Component clocks only identify enclosing intervals; no unrecorded cause is assigned.",
+        "- Same-input identity/work checks distinguish changed computational work from timing variation. Wall/thread CPU differences and switches are reported per request.",
+        "- Native phase engineering evidence is separate from these production clocks. No phase probes are added to this formal dataset.",
+        "- Repeats reuse the same inputs; repeated request counts are not additional independent starts. No GC time is subtracted from end-to-end metrics.", "",
+        "Recompute using standard-library Python:", "", "```sh",
+        "python -m experiments.runtime_tail.engineering.formal_diagnose --same-input experiments/runtime_tail/data/same_input --measured experiments/runtime_tail/data/measured",
+        "```", ""]
+    return "\n".join(lines)
+
+
+def main():
+    here = Path(__file__).resolve().parent
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--same-input", type=Path, default=here.parent/"data/same_input")
+    parser.add_argument("--measured", type=Path)
+    args = parser.parse_args()
+    result = {"scope":"Read-only diagnosis of complete frozen formal requests; no optimization, filtering or new timing",
+              "script_sha256":digest(__file__), "same_input":diagnose(args.same_input)}
+    result["same_input"]["group_contrasts"] = group_contrasts(result["same_input"]["groups"])
+    if args.measured:
+        result["closed_loop"] = closed_loop(args.measured)
+        result["closed_loop"]["group_contrasts"] = group_contrasts(result["closed_loop"]["groups"])
+    (here/"formal_diagnosis.json").write_text(json.dumps(result, indent=2)+"\n")
+    (here/"formal_diagnosis.md").write_text(markdown(result))
+    print(json.dumps({key:result["same_input"][key] for key in
+        ("requests", "paired_requests", "case_cycles", "unique_input_hashes",
+         "all_archived_comparisons_bitwise", "complete_identity_hashes_match_across_modes_repeats",
+         "within_mode_repeat_work_matches")}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

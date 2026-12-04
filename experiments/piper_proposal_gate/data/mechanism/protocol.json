@@ -1,0 +1,66 @@
+{
+  "environment": {
+    "cpu_model": "arm64",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O",
+    "python": "3.13.12",
+    "affinity": null,
+    "sibling_cpus": null,
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      3.1298828125,
+      7.669921875,
+      5.67138671875
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "sources": {
+    "experiments/piper_proposal_gate/mechanism.py": "a29aba1a4353b89ea663b85a561fedbf343736764365261c553912d474c4caf8",
+    "experiments/piper_proposal_gate/planner.py": "344a1bcbe5003b0d5bed8af09d71a13d4b1db56ce1baa5bbccb51afdc4caa5e2",
+    "experiments/piper_direct_fallback/planner.py": "a5560e2a81245b7c78629cdc5b607b6542f1972ad9ce68648fa567a186db6554",
+    "experiments/piper_direct_fallback/frontend.py": "807ac0038d20fbe0fd65731db00ba81b13cc95884a7c24b5a76d519d68e583d8",
+    "experiments/piper_motion_tail/second.py": "bda9031fed5cb8324487a7da0e43178385373aad43332f4c6218ebad97fa52dd",
+    "experiments/piper_transfer/planner.py": "ca8913c75ecccdf17d61f761abed8f5c01978ed102f69ac1f9bd00a8efd4c44b",
+    "experiments/piper_transfer/screening.py": "06db83ca1acc1033b108e96a6e429e750a0f5d8dec5d149b19410d98858874fa",
+    "experiments/piper_transfer/fixed_development.py": "729783b6614b1e029fa42b498d241d080b2a451282a28b951fb4114aaf1e7c1b",
+    "experiments/piper_direct_fallback/frontend.c": "57e79c8ab9e804bb9523cac9af87574055f3698cadfff6eb7b165dd7d67f475a",
+    "experiments/piper_motion_tail/kernel.c": "2ea30dd92fe9f07eacbd5409435876ed82de4b802ae8f5be0dad1c622aaec54b"
+  },
+  "frozen_archive_sha256": "eafa03d280ec2444bcf13448459a2bb3c8d084e411f98fce8d27f2670ff47e6e",
+  "development": [
+    {
+      "id": "fast-negative",
+      "duration_s": 5.4,
+      "q1_offset_rad": -0.035,
+      "dq1_initial_rad_s": -0.08
+    },
+    {
+      "id": "fast-positive",
+      "duration_s": 5.4,
+      "q1_offset_rad": 0.035,
+      "dq1_initial_rad_s": 0.08
+    },
+    {
+      "id": "slow-negative",
+      "duration_s": 6.6,
+      "q1_offset_rad": -0.035,
+      "dq1_initial_rad_s": -0.08
+    },
+    {
+      "id": "slow-positive",
+      "duration_s": 6.6,
+      "q1_offset_rad": 0.035,
+      "dq1_initial_rad_s": 0.08
+    }
+  ],
+  "numeric_platform": "Bitwise comparisons use the local canonical solver for each recorded input.",
+  "method": "Untimed. Instrument canonical QP and SciPy dual proposal entry points. The four perturbation traces execute the independently scanned first command each replan."
+}

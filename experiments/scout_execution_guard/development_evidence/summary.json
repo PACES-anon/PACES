@@ -1,0 +1,340 @@
+{
+  "scope": "Complete development census only. mean_episode_cpu_p95_ms averages episode P95; it is not mean per-call CPU or a pooled P95.",
+  "groups": {
+    "analytic_24_development_census.json": {
+      "immediate/fixed_005": {
+        "episodes": 24,
+        "mean_episode_success": 1.0,
+        "mean_episode_execution_cost": 2.59130465105478,
+        "mean_episode_restricted_settle_s": 4.182250000000001,
+        "mean_episode_cpu_p95_ms": 0.33397499999974783,
+        "mean_episode_mean_shadow_steps": 3.5165208333333333,
+        "maximum_shadow_steps": 54,
+        "maximum_cpu_ms": 1.5270000000029427,
+        "violation_ticks": {
+          "motor_acceleration": 0,
+          "motor_speed": 0,
+          "side_acceleration": 0,
+          "side_speed": 0
+        },
+        "guard_counts": {
+          "applied_calls": 96000,
+          "applied_failed_hold_calls": 0,
+          "applied_infeasible_calls": 0,
+          "applied_unconverged_calls": 4,
+          "computed_calls": 96000,
+          "exhausted_calls": 0,
+          "failed_hold_calls": 0,
+          "final_infeasible_calls": 0,
+          "final_unconverged_calls": 4,
+          "held_fallback_infeasible_calls": 0,
+          "proposal_hold_infeasible_calls": 0,
+          "proposal_infeasible_calls": 0,
+          "proposal_unconverged_calls": 4,
+          "rejected_calls": 0,
+          "restoration_attempted_calls": 0,
+          "restoration_succeeded_calls": 0
+        }
+      },
+      "immediate/analytic": {
+        "episodes": 24,
+        "mean_episode_success": 1.0,
+        "mean_episode_execution_cost": 2.627214423575231,
+        "mean_episode_restricted_settle_s": 4.398333333333333,
+        "mean_episode_cpu_p95_ms": 0.32801666666709134,
+        "mean_episode_mean_shadow_steps": 3.5111041666666662,
+        "maximum_shadow_steps": 58,
+        "maximum_cpu_ms": 1.586999999999783,
+        "violation_ticks": {
+          "motor_acceleration": 0,
+          "motor_speed": 0,
+          "side_acceleration": 0,
+          "side_speed": 0
+        },
+        "guard_counts": {
+          "applied_calls": 96000,
+          "applied_failed_hold_calls": 0,
+          "applied_infeasible_calls": 0,
+          "applied_unconverged_calls": 4,
+          "computed_calls": 96000,
+          "exhausted_calls": 0,
+          "failed_hold_calls": 0,
+          "final_infeasible_calls": 0,
+          "final_unconverged_calls": 4,
+          "held_fallback_infeasible_calls": 0,
+          "proposal_hold_infeasible_calls": 0,
+          "proposal_infeasible_calls": 0,
+          "proposal_unconverged_calls": 4,
+          "rejected_calls": 0,
+          "restoration_attempted_calls": 0,
+          "restoration_succeeded_calls": 0
+        }
+      },
+      "fixed_2p1ms/fixed_005": {
+        "episodes": 24,
+        "mean_episode_success": 1.0,
+        "mean_episode_execution_cost": 2.5948204778403547,
+        "mean_episode_restricted_settle_s": 4.147666666666667,
+        "mean_episode_cpu_p95_ms": 0.37352708333324697,
+        "mean_episode_mean_shadow_steps": 3.5773884680134684,
+        "maximum_shadow_steps": 65,
+        "maximum_cpu_ms": 2.162999999995918,
+        "violation_ticks": {
+          "motor_acceleration": 431,
+          "motor_speed": 0,
+          "side_acceleration": 284,
+          "side_speed": 0
+        },
+        "guard_counts": {
+          "applied_calls": 94080,
+          "applied_failed_hold_calls": 0,
+          "applied_infeasible_calls": 0,
+          "applied_unconverged_calls": 7,
+          "computed_calls": 95040,
+          "exhausted_calls": 0,
+          "failed_hold_calls": 0,
+          "final_infeasible_calls": 0,
+          "final_unconverged_calls": 7,
+          "held_fallback_infeasible_calls": 0,
+          "proposal_hold_infeasible_calls": 0,
+          "proposal_infeasible_calls": 0,
+          "proposal_unconverged_calls": 7,
+          "rejected_calls": 0,
+          "restoration_attempted_calls": 0,
+          "restoration_succeeded_calls": 0
+        }
+      },
+      "fixed_2p1ms/analytic": {
+        "episodes": 24,
+        "mean_episode_success": 1.0,
+        "mean_episode_execution_cost": 2.632044650952977,
+        "mean_episode_restricted_settle_s": 4.384,
+        "mean_episode_cpu_p95_ms": 0.3825625000019408,
+        "mean_episode_mean_shadow_steps": 3.5759890572390574,
+        "maximum_shadow_steps": 65,
+        "maximum_cpu_ms": 2.732999999992103,
+        "violation_ticks": {
+          "motor_acceleration": 439,
+          "motor_speed": 0,
+          "side_acceleration": 283,
+          "side_speed": 0
+        },
+        "guard_counts": {
+          "applied_calls": 94080,
+          "applied_failed_hold_calls": 0,
+          "applied_infeasible_calls": 0,
+          "applied_unconverged_calls": 6,
+          "computed_calls": 95040,
+          "exhausted_calls": 0,
+          "failed_hold_calls": 0,
+          "final_infeasible_calls": 0,
+          "final_unconverged_calls": 6,
+          "held_fallback_infeasible_calls": 0,
+          "proposal_hold_infeasible_calls": 0,
+          "proposal_infeasible_calls": 0,
+          "proposal_unconverged_calls": 6,
+          "rejected_calls": 0,
+          "restoration_attempted_calls": 0,
+          "restoration_succeeded_calls": 0
+        }
+      }
+    },
+    "analytic_six_step_census.json": {
+      "immediate/guard1": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.36654166666673343,
+        "mean_episode_mean_shadow_steps": 4.132866666666667,
+        "maximum_shadow_steps": 40,
+        "maximum_cpu_ms": 1.4649999999996055,
+        "counts": {
+          "calls": 15000,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 1,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0
+        }
+      },
+      "immediate/analytic": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.31801666666684264,
+        "mean_episode_mean_shadow_steps": 4.1224,
+        "maximum_shadow_steps": 35,
+        "maximum_cpu_ms": 1.1660000000000004,
+        "counts": {
+          "calls": 15000,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 0,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0
+        }
+      },
+      "fixed_2p1ms/guard1": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.31771666666691917,
+        "mean_episode_mean_shadow_steps": 4.174612794612795,
+        "maximum_shadow_steps": 33,
+        "maximum_cpu_ms": 1.1810000000007648,
+        "counts": {
+          "calls": 14850,
+          "debt_skipped": 150,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "held_violation_ticks": 122,
+          "injected_overrun": 150,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 0,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0,
+          "violation_ticks": 122
+        }
+      },
+      "fixed_2p1ms/analytic": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.3839166666669944,
+        "mean_episode_mean_shadow_steps": 4.149562289562289,
+        "maximum_shadow_steps": 31,
+        "maximum_cpu_ms": 2.110999999999308,
+        "counts": {
+          "calls": 14850,
+          "debt_skipped": 150,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "held_violation_ticks": 126,
+          "injected_overrun": 150,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 0,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0,
+          "violation_ticks": 126
+        }
+      }
+    },
+    "six_step_census.json": {
+      "immediate/reuse": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.4281750000001166,
+        "mean_episode_mean_shadow_steps": 4.132866666666667,
+        "maximum_shadow_steps": 40,
+        "maximum_cpu_ms": 1.6770000000000396,
+        "counts": {
+          "calls": 15000,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 1,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0
+        }
+      },
+      "immediate/guard1": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.5537083333329768,
+        "mean_episode_mean_shadow_steps": 4.132866666666667,
+        "maximum_shadow_steps": 40,
+        "maximum_cpu_ms": 2.27400000000344,
+        "counts": {
+          "calls": 15000,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 1,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0
+        }
+      },
+      "immediate/guard3": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 7.846516666665631,
+        "mean_episode_mean_shadow_steps": 46.352066666666666,
+        "maximum_shadow_steps": 168,
+        "maximum_cpu_ms": 13.196999999998127,
+        "counts": {
+          "calls": 15000,
+          "guard_exhausted": 4882,
+          "guard_hold": 4882,
+          "guard_rejected": 9685,
+          "inverse_infeasible": 2681,
+          "inverse_unconverged": 9687,
+          "restoration_attempted": 9685,
+          "restoration_succeeded": 4803,
+          "updated_violation_ticks": 2681,
+          "violation_ticks": 2681
+        }
+      },
+      "fixed_2p1ms/reuse": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.29338333333311556,
+        "mean_episode_mean_shadow_steps": 4.174612794612795,
+        "maximum_shadow_steps": 33,
+        "maximum_cpu_ms": 1.2509999999963384,
+        "counts": {
+          "calls": 14850,
+          "debt_skipped": 150,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "held_violation_ticks": 122,
+          "injected_overrun": 150,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 0,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0,
+          "violation_ticks": 122
+        }
+      },
+      "fixed_2p1ms/guard1": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 0.36481666666846957,
+        "mean_episode_mean_shadow_steps": 4.174612794612795,
+        "maximum_shadow_steps": 33,
+        "maximum_cpu_ms": 1.4180000000010295,
+        "counts": {
+          "calls": 14850,
+          "debt_skipped": 150,
+          "guard_exhausted": 0,
+          "guard_hold": 0,
+          "guard_rejected": 0,
+          "held_violation_ticks": 122,
+          "injected_overrun": 150,
+          "inverse_infeasible": 0,
+          "inverse_unconverged": 0,
+          "restoration_attempted": 0,
+          "restoration_succeeded": 0,
+          "violation_ticks": 122
+        }
+      },
+      "fixed_2p1ms/guard3": {
+        "episodes": 6,
+        "mean_episode_cpu_p95_ms": 5.419100000003258,
+        "mean_episode_mean_shadow_steps": 51.79979797979798,
+        "maximum_shadow_steps": 150,
+        "maximum_cpu_ms": 12.485000000005186,
+        "counts": {
+          "calls": 14850,
+          "debt_skipped": 150,
+          "guard_exhausted": 5913,
+          "guard_hold": 5913,
+          "guard_rejected": 9330,
+          "held_violation_ticks": 81,
+          "injected_overrun": 150,
+          "inverse_infeasible": 3195,
+          "inverse_unconverged": 9330,
+          "restoration_attempted": 9330,
+          "restoration_succeeded": 3417,
+          "updated_violation_ticks": 3165,
+          "violation_ticks": 3246
+        }
+      }
+    }
+  }
+}

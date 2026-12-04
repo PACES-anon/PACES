@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-16T05:23:17.133427+00:00",
+  "seed": 2026111601,
+  "retained_count": 144,
+  "prospective_count": 48,
+  "inputs_sha256": "b6f0f4cfd16b24d6bf5f198cd9a67bb4abcd03853c7340b5fc9c7840db1f89e5",
+  "generator_sha256": "0df548837b89783e2c548cda4b9c52f256f12bf894995b080eec0cfded66809f",
+  "retained_inputs_sha256": "f775df37b9b9fe834358eacca2aeac77c242a951ebe3a460a38fe57a9d223fc4",
+  "cohorts": {
+    "retained_cold": 48,
+    "retained_warm": 96,
+    "prospective_cold": 48
+  },
+  "prospective_rule": "24 left/right pairs; simultaneous outer-envelope x/y displacement, outward x/y speed, nonzero attitude; all 12 coordinates within retained cold-state envelope",
+  "selection_rule": "Outcome-blind; all 48 prospective inputs retained, including failures. No test-output tuning or replacement.",
+  "scope": "Frozen per-request inputs; no new closed-loop or 5-ms first-command claim"
+}

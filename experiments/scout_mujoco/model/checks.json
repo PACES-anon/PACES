@@ -1,0 +1,162 @@
+{
+  "mujoco": "3.10.0",
+  "dt_s": 0.002,
+  "settle_s": 1,
+  "pulse_s": 3,
+  "mean_window_s": [
+    2,
+    3
+  ],
+  "sample_period_s": 0.01,
+  "mesh_sha256": {
+    "wheel.obj": "f66dc76901a2d0f525ad5830bc7feedacb3a19a1379c228e6879587f5cadface",
+    "chassis.obj": "12d577f3fd5dccacc01d4582e7f10926161e66029ca98cd2f9039e53b0928c40"
+  },
+  "mjcf_sha256": "0c529e19345eb15f3ee64ba8f21cc261b0640482e382f8455a1e4e380727e5f2",
+  "frame": {
+    "mesh_aabb_max_error_m": {
+      "chassis_collision": 2.3199568432996642e-08,
+      "chassis_visual": 1.639414509702064e-08,
+      "front_left_tire": 3.953800509215455e-09,
+      "rear_left_tire": 3.953800509215455e-09,
+      "front_right_tire": 2.9874138718355425e-09,
+      "rear_right_tire": 2.9874138718355425e-09
+    },
+    "hinge_axis_max_error": 1.1102230246251565e-16
+  },
+  "probes": {
+    "zero": {
+      "command_mps": [
+        0,
+        0
+      ],
+      "final_pose": [
+        0.00019690837056361506,
+        -2.71910587430171e-06,
+        0.0004227888022993545
+      ],
+      "mean_left_mps": 8.80612452581007e-06,
+      "mean_right_mps": 0.00016060600852826378,
+      "mean_body_speed_mps": 0.00014054892590666273,
+      "mean_yaw_rate_rps": 0.00016190121988342285,
+      "yaw_over_encoder_difference_per_m": null,
+      "effective_track_m": null,
+      "wheel_speed_step_t63_s": null,
+      "body_speed_step_t63_s": null
+    },
+    "forward": {
+      "command_mps": [
+        0.3,
+        0.3
+      ],
+      "final_pose": [
+        0.8641586189095296,
+        -0.0007431134533044915,
+        -0.0003875075788612616
+      ],
+      "mean_left_mps": 0.2981813295521151,
+      "mean_right_mps": 0.30113522337641807,
+      "mean_body_speed_mps": 0.2955052856135944,
+      "mean_yaw_rate_rps": -0.0005409338590111063,
+      "yaw_over_encoder_difference_per_m": null,
+      "effective_track_m": null,
+      "wheel_speed_step_t63_s": 0.020000000000000004,
+      "body_speed_step_t63_s": 0.10000000000000007
+    },
+    "reverse": {
+      "command_mps": [
+        -0.3,
+        -0.3
+      ],
+      "final_pose": [
+        -0.8639424563935598,
+        -0.0007323133798799024,
+        0.0003192162926402622
+      ],
+      "mean_left_mps": -0.2982046579333627,
+      "mean_right_mps": -0.3010038801748329,
+      "mean_body_speed_mps": 0.29539450096323927,
+      "mean_yaw_rate_rps": 0.0005771041172958331,
+      "yaw_over_encoder_difference_per_m": null,
+      "effective_track_m": null,
+      "wheel_speed_step_t63_s": 0.020000000000000004,
+      "body_speed_step_t63_s": 0.10000000000000007
+    },
+    "turn_left": {
+      "command_mps": [
+        -0.2,
+        0.2
+      ],
+      "final_pose": [
+        0.00026377528042650656,
+        -0.0007606354370826336,
+        1.150969711419439
+      ],
+      "mean_left_mps": -0.19244034725195927,
+      "mean_right_mps": 0.19182994751608867,
+      "mean_body_speed_mps": 0.0025593401114833952,
+      "mean_yaw_rate_rps": 0.39404962275629046,
+      "yaw_over_encoder_difference_per_m": 1.0254490865450463,
+      "effective_track_m": 0.9751824962555775,
+      "wheel_speed_step_t63_s": null,
+      "body_speed_step_t63_s": null
+    },
+    "turn_right": {
+      "command_mps": [
+        0.2,
+        -0.2
+      ],
+      "final_pose": [
+        -0.000393566474532623,
+        -0.000916894443490502,
+        -1.1504694632294272
+      ],
+      "mean_left_mps": 0.19232976594696907,
+      "mean_right_mps": -0.19182613568638282,
+      "mean_body_speed_mps": 0.0025913369234568874,
+      "mean_yaw_rate_rps": -0.39378412927280143,
+      "yaw_over_encoder_difference_per_m": 1.0250633339186312,
+      "effective_track_m": 0.9755494776865946,
+      "wheel_speed_step_t63_s": null,
+      "body_speed_step_t63_s": null
+    },
+    "arc_left": {
+      "command_mps": [
+        0.15,
+        0.4
+      ],
+      "final_pose": [
+        0.7334762038289532,
+        0.2265618592010095,
+        0.6651797084307124
+      ],
+      "mean_left_mps": 0.15824324564678235,
+      "mean_right_mps": 0.39176818239053823,
+      "mean_body_speed_mps": 0.2746270746596413,
+      "mean_yaw_rate_rps": 0.23609430161849418,
+      "yaw_over_encoder_difference_per_m": 1.0110025289400149,
+      "effective_track_m": 0.9891172092798319,
+      "wheel_speed_step_t63_s": null,
+      "body_speed_step_t63_s": null
+    },
+    "arc_right": {
+      "command_mps": [
+        0.4,
+        0.15
+      ],
+      "final_pose": [
+        0.7305032651626009,
+        -0.23558776373804743,
+        -0.6741687776482588
+      ],
+      "mean_left_mps": 0.39220646694306327,
+      "mean_right_mps": 0.15719592882236033,
+      "mean_body_speed_mps": 0.27047208162571384,
+      "mean_yaw_rate_rps": -0.2384635136711422,
+      "yaw_over_encoder_difference_per_m": 1.014692854107954,
+      "effective_track_m": 0.9855198998904244,
+      "wheel_speed_step_t63_s": null,
+      "body_speed_step_t63_s": null
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "selected_horizon": 4,
+  "development_episodes": 36,
+  "ranking": [
+    {
+      "horizon": 4,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3014.0,
+      "mean_execution_cost": 1.6050105634533378
+    },
+    {
+      "horizon": 5,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3028.0,
+      "mean_execution_cost": 0.8133167267260917
+    },
+    {
+      "horizon": 6,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3040.0,
+      "mean_execution_cost": 0.4023002362084629
+    },
+    {
+      "horizon": 7,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3049.5,
+      "mean_execution_cost": 0.2149917981997752
+    },
+    {
+      "horizon": 8,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3057.5,
+      "mean_execution_cost": 0.14657933622439281
+    },
+    {
+      "horizon": 9,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3063.0,
+      "mean_execution_cost": 0.13323492536367035
+    },
+    {
+      "horizon": 10,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3067.0,
+      "mean_execution_cost": 0.14051605042082982
+    },
+    {
+      "horizon": 11,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3070.0,
+      "mean_execution_cost": 0.15226544462578429
+    },
+    {
+      "horizon": 12,
+      "successes": 4,
+      "mean_penalized_settle_tick": 3071.0,
+      "mean_execution_cost": 0.16230019333704276
+    }
+  ],
+  "episodes_sha256": "cbeb76ccd48cf09da37021f12abbda2488ae59403d1d3804c8f86931e8b80ec5",
+  "protocol_sha256": "9092e66907ceec225f2640aa42b4ec8d90ada56b673793cb1a5d16efc392b760"
+}

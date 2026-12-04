@@ -1,0 +1,23 @@
+{
+  "physics/world.xml": "3e7babfdb8ef0722888c7c4ac1b48ced45ac9d9f6f0976a985e9da9f6c493980",
+  "source-manifest.json": "4316e8ea327eb89ee003bdea0e27eee567dc851c5b6995be0032ae74c466e53c",
+  "d435i/upstream/assets/d435i_0.obj": "dbaa9c4f2762320875ccc23f162df8d0879910611bbc4a53c677cc381642301e",
+  "d435i/upstream/assets/d435i_1.obj": "5ee79cc2bfee84b91ae9d04b508f6a4cd3a1caae989114d9ab043fbde6ac6d41",
+  "d435i/upstream/assets/d435i_2.obj": "2835a8c85afde2b561f01da2c722537637a1c3309b1b9577dfda093f26936dec",
+  "d435i/upstream/assets/d435i_3.obj": "cc6448c05f215b02f04c1960748b2bd5ef51c276e40f327c3b9e0e012e6b61b8",
+  "d435i/upstream/assets/d435i_4.obj": "bbc952be30c194decf1e86d107edeeb5dfa3dd96f972202f5a99ebbd0b39b701",
+  "d435i/upstream/assets/d435i_5.obj": "8495497738082c23f481b7809ed365bdfdc8f05717da9030880c0091d1440c05",
+  "d435i/upstream/assets/d435i_6.obj": "1f3733f318d55cbea0f6968596881454eb0902c74b85aa846e45f02a1efd26e7",
+  "d435i/upstream/assets/d435i_7.obj": "da2592b7c9dacc653cbfbbb6e47ddde74bfd76bb3d7627c4b7a145b4984a0c62",
+  "d435i/upstream/assets/d435i_8.obj": "fc882d749abb4392d89b02fcc4c12b7b857899b32d88e9d98cc19f66253ecd90",
+  "physics/meshes/base_link.STL": "fd4c7563638901bd4167246a3b6eae33cfceff8c7fc59e585f297a88a5752bac",
+  "physics/meshes/gripper_base_100_v3.STL": "cdc58c74a7795fb47c9450019ff0b6bf43563f5c4c6e2bdefa3d8c26abaa1835",
+  "physics/meshes/link1.STL": "84d753cd2a9dceac19c6870b0d3078a6abf44ea7ca7360fc5a2e8b1fd0b427cf",
+  "physics/meshes/link2.STL": "4d15e9870d8a3e9223fba8b304a508842acfc7cf69c4fc74bb3e9c1bf07260c0",
+  "physics/meshes/link3.STL": "f646b44895bceb1d26d8f1dd383d0fed26192e13d6f76a4d91b107703e5309b4",
+  "physics/meshes/link4.STL": "b694f92c0a86a805d2952c7943b50f50ec186e0678ad284380f2475932b003f4",
+  "physics/meshes/link5.STL": "de4e3c27a806fd4a60232760dfcf584dd20942ac941e0e0705ef23ecef923d2b",
+  "physics/meshes/link7.STL": "3db981ca51b3ac239435864bcbd43cca48e67b6069c283e8dc3bd10cd8d011f6",
+  "physics/meshes/link8.STL": "0e2d719005ea47983041496bae6faf97418c6026f18217409a8b92ed2f723760",
+  "physics/meshes/realsense_mid_stand_v2.STL": "c65d7e4a5e60a50a934949c3e08d8c0abcbb866d9ca586ec7b5580a7108b9b3b"
+}

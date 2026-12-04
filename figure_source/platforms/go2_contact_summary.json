@@ -1,0 +1,85 @@
+{
+  "dt_s": 0.002,
+  "samples": 17501,
+  "course_duration_s": 35.0,
+  "planar_tracking_rms_m": 0.18486227718884352,
+  "max_planar_reference_error_m": 0.20229689900230202,
+  "nonfoot_loaded_floor_contacts": 0,
+  "max_body_tilt_deg": 5.173719173752659,
+  "minimum_base_height_m": 0.2900993568504383,
+  "minimum_joint_limit_margin_rad": 0.6463994056258043,
+  "peak_actuator_torque_ratio": 1.0,
+  "max_foot_collision_penetration_mm": 0.9625325707513024,
+  "max_mesh_foot_penetration_mm": 1.4437769658508652,
+  "airborne_samples_at_0p1_N": 448,
+  "single_or_more_loaded_percent": 97.44014627735558,
+  "stance_windows_at_least_30ms": 681,
+  "stance_surface_slip_mm_median_p95_max": [
+    0.8735552141834445,
+    3.0642429983093735,
+    5.806694544090842
+  ],
+  "peak_clearance_mm_min_median_max_for_swings_at_least_50ms": [
+    1.910389161880903,
+    31.983714937558382,
+    49.08280345291074
+  ],
+  "foot_order": [
+    "FL",
+    "FR",
+    "RL",
+    "RR"
+  ],
+  "stride_period_s": 0.72,
+  "duty_factor": 0.77,
+  "foot_radius_m": [
+    0.022,
+    0.022,
+    0.022,
+    0.022
+  ],
+  "pictured_state_check": {
+    "max_foot_position_difference_m": 0.0,
+    "max_normal_force_difference_N": 0.0
+  },
+  "pictured_time_s": [
+    1.0300000000000002,
+    2.724,
+    4.164,
+    5.664,
+    7.292,
+    9.214,
+    11.468,
+    13.97,
+    16.252000000000002,
+    18.234,
+    20.1,
+    21.992,
+    23.998,
+    26.32,
+    28.754,
+    31.016000000000005,
+    32.878,
+    34.480000000000004
+  ],
+  "pictured_loaded_feet_at_5N": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2
+  ]
+}

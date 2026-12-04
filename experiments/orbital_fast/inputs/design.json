@@ -1,0 +1,345 @@
+{
+  "purpose": "Frozen evaluation streams for optimizing orbital search, no model or controller retuning",
+  "cases": [
+    {
+      "case_id": "orbital_00",
+      "seed": 2026111100,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_01",
+      "seed": 2026111101,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_02",
+      "seed": 2026111102,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_03",
+      "seed": 2026111103,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_04",
+      "seed": 2026111104,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_05",
+      "seed": 2026111105,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_06",
+      "seed": 2026111106,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_07",
+      "seed": 2026111107,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_08",
+      "seed": 2026111108,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_09",
+      "seed": 2026111109,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_10",
+      "seed": 2026111110,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_11",
+      "seed": 2026111111,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "original"
+    },
+    {
+      "case_id": "orbital_new_00",
+      "seed": 2026111200,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_01",
+      "seed": 2026111201,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_02",
+      "seed": 2026111202,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_03",
+      "seed": 2026111203,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_04",
+      "seed": 2026111204,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_05",
+      "seed": 2026111205,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_06",
+      "seed": 2026111206,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_07",
+      "seed": 2026111207,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_08",
+      "seed": 2026111208,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_09",
+      "seed": 2026111209,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_10",
+      "seed": 2026111210,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    },
+    {
+      "case_id": "orbital_new_11",
+      "seed": 2026111211,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cohort": "new"
+    }
+  ],
+  "original_streams": 12,
+  "new_streams": 12,
+  "distinct_initial_states": 1,
+  "new_stream_generation": "Independent numpy PCG64 uniform samples over the unchanged original W box",
+  "same_reference_and_constraints": true,
+  "sampling_s": 11.7,
+  "max_slots": 120,
+  "deadlines_ms": [
+    50,
+    100
+  ],
+  "timing_orders": [
+    "primary",
+    "reverse"
+  ],
+  "success_rule": "Unchanged: applied N=1, G+W membership, no sampled cone or raw input violation",
+  "terminal_membership_tolerance_normalized": 1e-09,
+  "constraint_tolerance_normalized": 1e-07,
+  "new_stream_role": "Evaluation only; freeze before new-stream closed-loop outcomes",
+  "original_files_sha256": {
+    "design.py": "b89e939943a6ae81d6826757d340d49d6dbdb2d0c10eb7b4a2c04f4148606b15",
+    "inputs/design.json": "dc0515b763562adf614003cca95377601dfec9b04928e06ea145df13248f9392",
+    "inputs/model.npz": "f3d1831c74b33ee7f4eda09f0a770e9bdd3ba2598980fa60ff2d61ce97b5b66a",
+    "inputs/disturbances.npz": "b641c21144ab82a1fb687b23192f93218edded3e046c7c11809f0fc0590ff4f0"
+  },
+  "files_sha256": {
+    "new_disturbances.npz": "b984e672074d96239f980531c42a2c051c4e7f6af3012924ce5ed04897a3857e"
+  }
+}

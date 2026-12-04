@@ -1,0 +1,593 @@
+{
+  "selected_horizon": 12,
+  "rule": "Maximize development successes; then minimize mean restricted settling time (8 s for failures); then mean execution cost with any incomplete episode penalized by infinity; then choose the smaller fixed horizon. No latency or test outcome enters selection.",
+  "development_episodes": 1392,
+  "development_cases": 24,
+  "latency_used": false,
+  "test_outcomes_used": false,
+  "frontier": [
+    {
+      "horizon": 3,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 4.107166666666667,
+      "mean_execution_cost": 2.3600979318633732,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.3600979318633732
+    },
+    {
+      "horizon": 4,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 4.011833333333334,
+      "mean_execution_cost": 2.35525675694197,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.35525675694197
+    },
+    {
+      "horizon": 5,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.987416666666667,
+      "mean_execution_cost": 2.358121801469924,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.358121801469924
+    },
+    {
+      "horizon": 6,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9803333333333337,
+      "mean_execution_cost": 2.365182448182661,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.365182448182661
+    },
+    {
+      "horizon": 7,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 4.009250000000001,
+      "mean_execution_cost": 2.3742856906409227,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.3742856906409227
+    },
+    {
+      "horizon": 8,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 4.0281666666666665,
+      "mean_execution_cost": 2.3834459880026273,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.3834459880026273
+    },
+    {
+      "horizon": 9,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.970666666666667,
+      "mean_execution_cost": 2.392045468699576,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.392045468699576
+    },
+    {
+      "horizon": 10,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.958083333333333,
+      "mean_execution_cost": 2.411958237404408,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.411958237404408
+    },
+    {
+      "horizon": 11,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8823333333333334,
+      "mean_execution_cost": 2.438984821263649,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.438984821263649
+    },
+    {
+      "horizon": 12,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.823,
+      "mean_execution_cost": 2.4649595643363664,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.4649595643363664
+    },
+    {
+      "horizon": 13,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8831666666666664,
+      "mean_execution_cost": 2.48473164287939,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.48473164287939
+    },
+    {
+      "horizon": 14,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8709166666666666,
+      "mean_execution_cost": 2.4987955409941756,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.4987955409941756
+    },
+    {
+      "horizon": 15,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8986666666666667,
+      "mean_execution_cost": 2.508899928474957,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.508899928474957
+    },
+    {
+      "horizon": 16,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9325833333333335,
+      "mean_execution_cost": 2.5113523590829137,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5113523590829137
+    },
+    {
+      "horizon": 17,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9773333333333336,
+      "mean_execution_cost": 2.5152175910320778,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5152175910320778
+    },
+    {
+      "horizon": 18,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9242500000000002,
+      "mean_execution_cost": 2.5125808076817013,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5125808076817013
+    },
+    {
+      "horizon": 19,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9088333333333334,
+      "mean_execution_cost": 2.5124601408259166,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5124601408259166
+    },
+    {
+      "horizon": 20,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.94275,
+      "mean_execution_cost": 2.510285035587812,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.510285035587812
+    },
+    {
+      "horizon": 21,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.908166666666667,
+      "mean_execution_cost": 2.5078491150957563,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5078491150957563
+    },
+    {
+      "horizon": 22,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8986666666666667,
+      "mean_execution_cost": 2.5081240187182554,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5081240187182554
+    },
+    {
+      "horizon": 23,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8983333333333334,
+      "mean_execution_cost": 2.507839193465825,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.507839193465825
+    },
+    {
+      "horizon": 24,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.920833333333333,
+      "mean_execution_cost": 2.508974872852304,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.508974872852304
+    },
+    {
+      "horizon": 25,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8995,
+      "mean_execution_cost": 2.50531470529829,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.50531470529829
+    },
+    {
+      "horizon": 26,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.90775,
+      "mean_execution_cost": 2.509364674552882,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.509364674552882
+    },
+    {
+      "horizon": 27,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.91325,
+      "mean_execution_cost": 2.5068040483585956,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5068040483585956
+    },
+    {
+      "horizon": 28,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.93875,
+      "mean_execution_cost": 2.5084457962840196,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5084457962840196
+    },
+    {
+      "horizon": 29,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9343333333333335,
+      "mean_execution_cost": 2.5077128740461543,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5077128740461543
+    },
+    {
+      "horizon": 30,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9171666666666667,
+      "mean_execution_cost": 2.5093972675626564,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5093972675626564
+    },
+    {
+      "horizon": 31,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.927,
+      "mean_execution_cost": 2.5089821630009697,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5089821630009697
+    },
+    {
+      "horizon": 32,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9317500000000005,
+      "mean_execution_cost": 2.51052959000775,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.51052959000775
+    },
+    {
+      "horizon": 33,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.923583333333333,
+      "mean_execution_cost": 2.5102178398668853,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5102178398668853
+    },
+    {
+      "horizon": 34,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9468333333333336,
+      "mean_execution_cost": 2.509705109034514,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.509705109034514
+    },
+    {
+      "horizon": 35,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9446666666666665,
+      "mean_execution_cost": 2.5081689861620124,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5081689861620124
+    },
+    {
+      "horizon": 36,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9776666666666665,
+      "mean_execution_cost": 2.508981871862762,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.508981871862762
+    },
+    {
+      "horizon": 37,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9235,
+      "mean_execution_cost": 2.5061191245472094,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5061191245472094
+    },
+    {
+      "horizon": 38,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9313333333333333,
+      "mean_execution_cost": 2.5089153369582773,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5089153369582773
+    },
+    {
+      "horizon": 39,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9183333333333334,
+      "mean_execution_cost": 2.507491251902529,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.507491251902529
+    },
+    {
+      "horizon": 40,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9434166666666663,
+      "mean_execution_cost": 2.5069443482349514,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5069443482349514
+    },
+    {
+      "horizon": 41,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9385,
+      "mean_execution_cost": 2.5064916880339525,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5064916880339525
+    },
+    {
+      "horizon": 42,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9350833333333335,
+      "mean_execution_cost": 2.5062443183335676,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5062443183335676
+    },
+    {
+      "horizon": 43,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9215,
+      "mean_execution_cost": 2.506087458836982,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.506087458836982
+    },
+    {
+      "horizon": 44,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.94225,
+      "mean_execution_cost": 2.506231591543329,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.506231591543329
+    },
+    {
+      "horizon": 45,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.89875,
+      "mean_execution_cost": 2.505499491493345,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505499491493345
+    },
+    {
+      "horizon": 46,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.935916666666667,
+      "mean_execution_cost": 2.505955922818252,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505955922818252
+    },
+    {
+      "horizon": 47,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.936083333333334,
+      "mean_execution_cost": 2.505968359456225,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505968359456225
+    },
+    {
+      "horizon": 48,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.939166666666667,
+      "mean_execution_cost": 2.506023163319188,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.506023163319188
+    },
+    {
+      "horizon": 49,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9356666666666666,
+      "mean_execution_cost": 2.5060012393701876,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5060012393701876
+    },
+    {
+      "horizon": 50,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.93925,
+      "mean_execution_cost": 2.5060189458844904,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5060189458844904
+    },
+    {
+      "horizon": 51,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9395000000000002,
+      "mean_execution_cost": 2.5060366400799707,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5060366400799707
+    },
+    {
+      "horizon": 52,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.923583333333333,
+      "mean_execution_cost": 2.5062782955108,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5062782955108
+    },
+    {
+      "horizon": 53,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.912333333333333,
+      "mean_execution_cost": 2.5056752837313394,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5056752837313394
+    },
+    {
+      "horizon": 54,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.9139166666666667,
+      "mean_execution_cost": 2.505558922893291,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505558922893291
+    },
+    {
+      "horizon": 55,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8960833333333333,
+      "mean_execution_cost": 2.505463766926542,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505463766926542
+    },
+    {
+      "horizon": 56,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.895,
+      "mean_execution_cost": 2.5053841133479,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5053841133479
+    },
+    {
+      "horizon": 57,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.89625,
+      "mean_execution_cost": 2.5053876406356337,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5053876406356337
+    },
+    {
+      "horizon": 58,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.893916666666667,
+      "mean_execution_cost": 2.5053839371669766,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.5053839371669766
+    },
+    {
+      "horizon": 59,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.8913333333333333,
+      "mean_execution_cost": 2.505401945368192,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505401945368192
+    },
+    {
+      "horizon": 60,
+      "episodes": 24,
+      "successes": 24,
+      "incomplete": 0,
+      "mean_restricted_settle_s": 3.892666666666667,
+      "mean_execution_cost": 2.505401568119952,
+      "execution_cost_penalized": false,
+      "mean_recorded_execution_cost": 2.505401568119952
+    }
+  ],
+  "development_archive": "/home/aa/.cache/paces-simulation/scout-fixed-20261114-3a2802e/study/development",
+  "development_archive_sha256": "09abe6e4e797e2e5c325c040ec3542379b00b9e3d313cd4a901b1f69a9c03a12",
+  "registration_sha256": "a9152c9db07ffad50b26ed10407141356af246bd15e2b762e8c2356cb6598d6e"
+}

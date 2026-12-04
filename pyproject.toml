@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paces-planning"
+version = "1.0.0"
+description = "PACES: Certified Horizon Pruning for Horizon-Optimal Trajectory Planning"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+mujoco = [
+    "mujoco>=3.1",
+]
+figures = [
+    "matplotlib>=3.8",
+]
+dev = [
+    "pytest>=8.0",
+    "matplotlib>=3.8",
+]
+
+[tool.setuptools.packages.find]
+include = ["certificates*", "reproduction*", "extensions*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

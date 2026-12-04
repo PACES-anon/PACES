@@ -1,0 +1,61 @@
+{
+  "environment": {
+    "cpu_model": "AMD Ryzen Threadripper PRO 7965WX 24-Cores",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9",
+    "affinity": [
+      23
+    ],
+    "sibling_cpus": "23,47",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      5.109375,
+      5.40576171875,
+      5.35595703125
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "end_environment": {
+    "cpu_model": "AMD Ryzen Threadripper PRO 7965WX 24-Cores",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9",
+    "affinity": [
+      23
+    ],
+    "sibling_cpus": "23,47",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      5.18115234375,
+      5.416015625,
+      5.35986328125
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "inputs_sha256": "eafa03d280ec2444bcf13448459a2bb3c8d084e411f98fce8d27f2670ff47e6e",
+  "clock": "Exclusive wrapper wall times including observer cost. Timer covers the frozen-input solve, queue validation and copy.",
+  "order": "Four sweeps, two orders per release, equally often forward and backward. One untimed warm-up per method.",
+  "source": {
+    "experiments/piper_motion_tail/profile.py": "e8d1023d53696fb7144b8aa2071817b12b31d916e9313949af384614908eb0f5",
+    "experiments/piper_transfer/planner.py": "ca8913c75ecccdf17d61f761abed8f5c01978ed102f69ac1f9bd00a8efd4c44b",
+    "experiments/piper_transfer/screening.py": "06db83ca1acc1033b108e96a6e429e750a0f5d8dec5d149b19410d98858874fa",
+    "experiments/piper_screening/gated.py": "d9c182ae061616e09bee902c225c042df43c12b7b44f67211a13a775b7b14f6e"
+  }
+}

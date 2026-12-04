@@ -1,0 +1,37 @@
+# AGX proposal-only follow-up: frozen-input four-arm replay
+
+Register this protocol and all numerical source hashes before the new controller measurement. This is a subsequent engineering retest on the same 144 previously observed inputs. Preserve both completed board three-arm acquisitions and the combined-kernel follow-up without alteration.
+
+## Motivation and frozen predecessor
+
+The completed combined-kernel acquisition `experiments/agx_hotspot_20261122/raw/formal/results` is retained intact. Its original 761-source closure has canonical sorted compact JSON SHA-256 `9b50dcc7268a63f286a4c169fcfa271d38d0067c4347f737d789cae96660f094`; this follow-up rejects any change in those files. The baseline 742-source numerical closure remains embedded and unchanged. The new files and selected variant are bound separately before measurement.
+
+This follow-up was chosen after inspecting the combined variant's actual results: proposal generation became cheaper, but the added interval/buffer/model-binding path added cost, particularly in history inputs that required no free-proposal batch. This is an explicit post-observation engineering correction, not an independent confirmation or unseen-input generalization claim. Preserve the previous combined variant's regressions and timings in the record.
+
+## Invariants and candidate
+
+Reuse exactly the archived input bytes (SHA-256 `85acef3138c776946287042c0de056690bf6329954ee8b1ca5b5be9d72697901`) and historical registration (`ecf2b03dcb107ab2c9c6e26bc542f2ce58ccd8f8bc95fbe786822c7599e579c0`). These are 48 first requests and 96 independently history-restored requests, comprising 120 unique complete-input hashes. Do not replace states, truncate histories, change elapsed-stage shifts or choose a favorable subset.
+
+Four persistent processes implement `full`, original `paces`, `optimized`, and original `fixed_refined` (N=30). The first, second and fourth retain the original native worker path. Optimized uses the original PACES controller and the sole new variant `proposal_only`. It installs only the previously tested specialized batched-adjoint free-proposal C function, with its existing generic fallback. The original paired outward-interval verifier, model-binding implementation and numerical-certificate metadata remain intact; no four-coordinate verifier or reusable-output-buffer adapter is installed. The inherited controller's seven candidates remain 30, 35, 40, 45, 50, 55, 60. No previous second-release singleton policy is used.
+
+Candidate QP arithmetic, SQP initialization and options, exact/Gauss--Newton fallback, constraints, residual tolerance and complete-queue checks remain unchanged. Free-proposal roundoff is never itself a certificate: every exclusion still needs strict outward-interval separation on the current request's model, and canonical enumeration remains available. No certificate or state-dependent bound is transported between requests.
+
+The prior native endpoint/proposal/fallback checks are retained as predecessor evidence. Check this new adapter's ownership/metadata invariants, then run a separate nine-input smoke: the first three archived records in each of cycles 0, 7 and 19, for 36 four-arm returns. If all unchanged numerical checks pass, run eight passes over all 144 records. Smoke timings are development diagnostics and are never pooled with formal timing. Retain failures and report a completed formal acquisition even if speedup or a five-millisecond benefit is absent. Do not change inputs, candidate domain, timer or GC policy after viewing results.
+
+## Ordering and timing
+
+Use the four Williams rows `(0,1,3,2)`, `(1,2,0,3)`, `(2,3,1,0)`, `(3,0,2,1)`, mapping 0--3 to Full, original PACES, optimized PACES and fixed SQP. In pass p and fixture i use row `(p+i) mod 4`. Repeat for eight passes, alternating ascending and descending fixture order. Thus each fixture sees every arm in every position twice, and every directed neighboring pair twice. Each arm has 384 first and 768 history-restored returns: 1,152 four-arm groups and 4,608 total returns. Repeats are not independent new inputs. The fresh original PACES and fixed SQP measurements are the concurrent controls; archived timings are historical diagnostics only.
+
+Use the existing isolated CPython 3.12.15 and pinned numerical dependencies/native runtime on AGX Orin 64 GB. Keep CPU 4 affinity, single-thread BLAS/OpenMP/MKL, current MODE_50W, governor/frequency policy and ordinary GC unchanged. Do not force collection, freeze/disable GC, alter thresholds or move cleanup to improve timing. Record before/after power, CPU policy, thermal and exposed cgroup/process observations; do not claim dedicated cores or a locked clock.
+
+Call the unchanged `experiments.first_tick.run.timed_request`. All online planning, certification, candidate solves, SQP, recovery, complete nonlinear queue checks, original instrumentation and any in-timer GC are charged. Native build/load/controller initialization, reset/history restoration, serialization/RPC and independent audit retain their original outside-timer boundary. Identical original explicit post-reply cleanup remains in every arm. No new online work is moved outside the request timer. Keep all raw wall/thread CPU clocks and nested component counters. Certification components nest inside certification; native candidate time nests inside candidate-call time; SQP initialization/solve/recovery nest inside refinement. Do not sum marginal P95s or double-count nested intervals.
+
+First means no previous queue after native initialization, not process cold boot. History restored means independent reconstruction of recorded history, not an uninterrupted closed loop. The 5 ms statistic measures a valid full planning return, not actuator publication. This offline replay communicates with no flight controller and issues no motor commands.
+
+## Acceptance and reporting
+
+For each group reuse all original Full/PACES/fixed checks. Independently apply the same Full/PACES trace, strict certificate, canonical seed, complete-array, residual and queue checks with optimized substituted for PACES. Require Full/original PACES/optimized horizon, objective and all returned raw/recovered motor commands to match bitwise, and stable per-method decisions across repeats. Preserve whole arrays and all failures, including changed decisions. Binding or numerical failure blocks performance acceptance; no tolerance is widened to admit an optimization.
+
+Fixed N=30 may differ in horizon, initialization and output, and is independently checked using its original contract. Retain raw objective fields and descriptive common-rollout/uniformly repriced scores, complete queue shapes, full-array errors where shapes agree, and explicitly labeled overlapping-prefix errors plus unmatched suffixes where they differ. Unequal-length queues never count as a full-sequence match. Predicted score differences are not executed task costs.
+
+Report first and history-restored P50/P95, valid 5 ms counts, per-pass behavior and all observed failures separately. Use the full 384/768 denominators per arm in formal runs. Diagnose P95 through the actual ranked observations and interpolation weights, not the sum of component P95s. Any uncertainty analysis must cluster repeated observations by the original start rather than treating passes as independent starts. Report speedups only after all unchanged acceptance checks pass. Retain source/runtime/input/order hashes and raw outputs for independent verification. Leave the AGX powered on.

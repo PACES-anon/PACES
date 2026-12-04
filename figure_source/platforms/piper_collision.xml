@@ -1,0 +1,186 @@
+<mujoco model="minetwin_fixed_dual_piper_lab">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep=".002" cone="elliptic" impratio="100" />
+  <default>
+    <default class="go2">
+      <joint axis="0 1 0" />
+      <geom friction="0.6" margin="0.001" />
+      <motor ctrlrange="-23.7 23.7" />
+      <default class="abduction">
+        <joint axis="1 0 0" range="-1.0472 1.0472" />
+      </default>
+      <default class="hip">
+        <default class="front_hip">
+          <joint range="-1.5708 3.4907" />
+        </default>
+        <default class="back_hip">
+          <joint range="-0.5236 4.5379" />
+        </default>
+      </default>
+      <default class="knee">
+        <joint range="-2.7227 -0.83776" />
+        <motor ctrlrange="-45.43 45.43" />
+      </default>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <material name="metal" rgba=".9 .95 .95 1" />
+    <material name="black" rgba="0 0 0 1" />
+    <material name="white" rgba="1 1 1 1" />
+    <material name="gray" rgba="0.671705 0.692426 0.774270 1" />
+    <material name="camera_Black_Acrylic" rgba="0.070360 0.070360 0.070360 1" />
+    <material name="camera_Cameras_Gray" rgba="0.296138 0.296138 0.296138 1" />
+    <material name="camera_IR_Emitter_Lens" rgba="0.287440 0.665387 0.327778 1" />
+    <material name="camera_IR_Lens" rgba="0.035601 0.035601 0.035601 1" />
+    <material name="camera_IR_Rim" rgba="0.799102 0.806952 0.799103 1" />
+    <material name="camera_Metal_Casing" rgba="1 1 1 1" />
+    <material name="camera_RGB_Pupil" rgba="0.087140 0.002866 0.009346 1" />
+  </asset>
+  <visual>
+    <global offwidth="640" offheight="480" />
+    <headlight ambient=".35 .35 .35" diffuse=".6 .6 .6" />
+    <map znear="0.0010241741604661736" zfar="6.401088502913585" />
+  </visual>
+  <worldbody>
+    <light pos="0 0 3.8" dir="0 0 -1" diffuse=".8 .8 .8" directional="false" />
+    <geom name="lab_floor" type="box" pos="0 0 -.06" size="3 2.5 .06" rgba=".82 .83 .81 1" />
+    <geom name="worktable_top" type="box" pos="0 0 .825" size="1.1 .65 .035" rgba=".86 .86 .82 1" friction=".8 .01 .001" />
+    <geom name="worktable_leg_0" type="box" pos="-0.94 -0.49 0.398" size=".0325 .0325 .398" rgba=".18 .21 .21 1" />
+    <geom name="worktable_leg_1" type="box" pos="-0.94 0.49 0.398" size=".0325 .0325 .398" rgba=".18 .21 .21 1" />
+    <geom name="worktable_leg_2" type="box" pos="0.94 -0.49 0.398" size=".0325 .0325 .398" rgba=".18 .21 .21 1" />
+    <geom name="worktable_leg_3" type="box" pos="0.94 0.49 0.398" size=".0325 .0325 .398" rgba=".18 .21 .21 1" />
+    <geom name="left_mount_plate" type="box" pos="-0.48 0.12 0.867" size=".1 .1 .007" rgba=".25 .29 .3 1" />
+    <body name="left_piper_base" childclass="go2" pos="-0.48 0.12 0.874" quat="0.962425197628 0 0 -0.271546936956">
+      <body name="left_link1" pos="0 0 .123">
+        <inertial pos="0.00201 -0.0022 -0.02127" quat="0.721009 0.591428 -0.23148 0.277084" mass="0.11" diaginertia="0.000114473 0.000110765 7.12023e-05" />
+        <joint name="left_joint1" pos="0 0 0" axis="0 0 1" range="-2.618 2.618" damping="0.1" armature="0.01" frictionloss="0.1" />
+        <body name="left_link2" quat="-0.0616195 0.0616141 0.704419 0.704416">
+          <inertial pos="0.25986 -0.00913 0.00237" quat="0.33951 0.630002 0.324014 0.618745" mass="1.16" diaginertia="0.0163176 0.0162777 0.000957388" />
+          <joint name="left_joint2" pos="0 0 0" axis="0 0 1" range="0 3.14" damping="0.1" armature="0.01" frictionloss="0.1" />
+          <geom size="0.04 0.02" pos="0 0.0 0.0" quat="1 0 0 1" type="capsule" class="collision" name="left_geom_8" />
+          <geom size="0.03 0.10" pos="0.15 -0.025 0.0" quat="1 0 1 -0.15" type="capsule" class="collision" name="left_geom_9" />
+          <body name="left_link3" pos="0.33823 0 0" quat="0.608799 0 0 -0.793324">
+            <inertial pos="-0.00726 -0.19029 -0.00045" quat="0.709181 0.703284 -0.0204559 0.0451178" mass="0.59" diaginertia="0.00558951 0.00554224 0.000258829" />
+            <joint name="left_joint3" pos="0 0 0" axis="0 0 1" range="-2.697 0" damping="0.1" armature="0.01" frictionloss="0.1" />
+            <geom size="0.04 0.02" pos="0 0.0 0.0" quat="1 0 0 1" type="capsule" class="collision" name="left_geom_14" />
+            <geom size="0.025 0.08" pos="-0.01 -0.17 0.0" quat="1 1 0 0.05" type="capsule" class="collision" name="left_geom_15" />
+            <body name="left_link4" pos="0 -0.3215 0" quat="0.707105 0.707108 0 0">
+              <inertial pos="0.00054 -0.00162 -0.00399" quat="0.859761 0.0861299 -0.104595 0.492395" mass="0.37" diaginertia="0.000174523 0.000169749 0.000142038" />
+              <joint name="left_joint4" pos="0 0 0" axis="0 0 1" range="-1.832 1.832" damping="0.1" armature="0.01" frictionloss="0.1" />
+              <geom size="0.03 0.015" pos="0 0.0 0.0" quat="1 1 0 0" type="capsule" class="collision" name="left_geom_20" />
+              <body name="left_link5" quat="0.707105 -0.707108 0 0">
+                <inertial pos="0.0002 -0.06142 -0.00257" quat="0.609413 0.425035 -0.377108 0.552947" mass="0.38" diaginertia="0.000302439 0.000295278 0.000150843" />
+                <joint name="left_joint5" pos="0 0 0" axis="0 0 1" range="-1.22 1.22" damping="0.1" armature="0.01" frictionloss="0.1" />
+                <geom size="0.03 0.025" pos="0 -0.08 0.0" quat="1 1 0 0" type="capsule" class="collision" name="left_geom_25" />
+                <body name="left_link6" pos="0 -0.091 0" quat="0.707105 0.707108 0 0">
+                  <inertial pos="-0.0418018 0 0.0408739" quat="1 0 0 0" mass="0.7976323" diaginertia="0.000195998 9.16013e-05 0.00024367" />
+                  <joint name="left_joint6" pos="0 0 0" axis="0 0 1" range="-3.14 3.14" damping="0.1" armature="0.01" frictionloss="0.1" />
+                  <geom size="0.082 0.01 0.01" pos="0.0 -0.0 0.06" quat="0.500398 -0.5 -0.499602 0.5" type="box" class="collision" name="left_geom_30" />
+                  <geom size="0.017 0.045 0.0125" pos="-0.0760961 -0.03 0.032" quat="0.819648 0 -0.572867 0" type="box" class="collision" name="left_geom_32" />
+                  <camera name="left_piper_wrist_camera" pos="-0.0736489853347 -0.0125116037466 0.0390536516157" fovy="58" quat="0.124246900897 0.695800087327 -0.695564000441 -0.128901774172" />
+                  <site name="left_attachment_site" size="0.01" pos="0 0 0.1" rgba="1 0 0 1" group="1" />
+                  <site name="left_grasp_center" size="0.006" pos="0 0 0.11003" rgba="0 1 0 1" group="1" />
+                  <body name="left_link7" pos="0 0 0.13503" quat="0.707105 0.707108 0 0">
+                    <inertial pos="0.000277817 -0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="1.45133e-05 1.0004e-05 5.87021e-06" />
+                    <joint name="left_joint7" pos="0 0 0" axis="0 0 -1" type="slide" range="0 0.05" damping="2" armature="0.01" frictionloss="0.1" />
+                    <geom name="left_link7_collision" size="0.01 0.03  0.002" pos="0.0 -0.025 -0.003" quat="1 0 0 0" type="box" class="collision" />
+                  </body>
+                  <body name="left_link8" pos="0 0 0.13503" quat="0.707105 -0.707108 0 0">
+                    <inertial pos="0.000277817 0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="1.45133e-05 1.0004e-05 5.87021e-06" />
+                    <joint name="left_joint8" pos="0 0 0" axis="0 0 1" type="slide" range="-0.05 0" damping="2" armature="0.01" frictionloss="0.1" />
+                    <geom name="left_link8_collision" size="0.01 0.03  0.002" pos="0.0 0.025 -0.003" quat="1 0 0 0" type="box" class="collision" />
+                  </body>
+                  <body name="left_d435i_visual" pos="-0.0721492992284 -0.0300388160751 0.0429636093614" quat="0.695564000441 0.128901774172 0.124246900897 0.695800087327">
+                    </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="right_mount_plate" type="box" pos="0.48 0.12 0.867" size=".1 .1 .007" rgba=".25 .29 .3 1" />
+    <body name="right_piper_base" childclass="go2" pos="0.48 0.12 0.874" quat="0.271546936956 0 0 -0.962425197628">
+      <body name="right_link1" pos="0 0 .123">
+        <inertial pos="0.00201 -0.0022 -0.02127" quat="0.721009 0.591428 -0.23148 0.277084" mass="0.11" diaginertia="0.000114473 0.000110765 7.12023e-05" />
+        <joint name="right_joint1" pos="0 0 0" axis="0 0 1" range="-2.618 2.618" damping="0.1" armature="0.01" frictionloss="0.1" />
+        <body name="right_link2" quat="-0.0616195 0.0616141 0.704419 0.704416">
+          <inertial pos="0.25986 -0.00913 0.00237" quat="0.33951 0.630002 0.324014 0.618745" mass="1.16" diaginertia="0.0163176 0.0162777 0.000957388" />
+          <joint name="right_joint2" pos="0 0 0" axis="0 0 1" range="0 3.14" damping="0.1" armature="0.01" frictionloss="0.1" />
+          <geom size="0.04 0.02" pos="0 0.0 0.0" quat="1 0 0 1" type="capsule" class="collision" name="right_geom_8" />
+          <geom size="0.03 0.10" pos="0.15 -0.025 0.0" quat="1 0 1 -0.15" type="capsule" class="collision" name="right_geom_9" />
+          <body name="right_link3" pos="0.33823 0 0" quat="0.608799 0 0 -0.793324">
+            <inertial pos="-0.00726 -0.19029 -0.00045" quat="0.709181 0.703284 -0.0204559 0.0451178" mass="0.59" diaginertia="0.00558951 0.00554224 0.000258829" />
+            <joint name="right_joint3" pos="0 0 0" axis="0 0 1" range="-2.697 0" damping="0.1" armature="0.01" frictionloss="0.1" />
+            <geom size="0.04 0.02" pos="0 0.0 0.0" quat="1 0 0 1" type="capsule" class="collision" name="right_geom_14" />
+            <geom size="0.025 0.08" pos="-0.01 -0.17 0.0" quat="1 1 0 0.05" type="capsule" class="collision" name="right_geom_15" />
+            <body name="right_link4" pos="0 -0.3215 0" quat="0.707105 0.707108 0 0">
+              <inertial pos="0.00054 -0.00162 -0.00399" quat="0.859761 0.0861299 -0.104595 0.492395" mass="0.37" diaginertia="0.000174523 0.000169749 0.000142038" />
+              <joint name="right_joint4" pos="0 0 0" axis="0 0 1" range="-1.832 1.832" damping="0.1" armature="0.01" frictionloss="0.1" />
+              <geom size="0.03 0.015" pos="0 0.0 0.0" quat="1 1 0 0" type="capsule" class="collision" name="right_geom_20" />
+              <body name="right_link5" quat="0.707105 -0.707108 0 0">
+                <inertial pos="0.0002 -0.06142 -0.00257" quat="0.609413 0.425035 -0.377108 0.552947" mass="0.38" diaginertia="0.000302439 0.000295278 0.000150843" />
+                <joint name="right_joint5" pos="0 0 0" axis="0 0 1" range="-1.22 1.22" damping="0.1" armature="0.01" frictionloss="0.1" />
+                <geom size="0.03 0.025" pos="0 -0.08 0.0" quat="1 1 0 0" type="capsule" class="collision" name="right_geom_25" />
+                <body name="right_link6" pos="0 -0.091 0" quat="0.707105 0.707108 0 0">
+                  <inertial pos="-0.0418018 0 0.0408739" quat="1 0 0 0" mass="0.7976323" diaginertia="0.000195998 9.16013e-05 0.00024367" />
+                  <joint name="right_joint6" pos="0 0 0" axis="0 0 1" range="-3.14 3.14" damping="0.1" armature="0.01" frictionloss="0.1" />
+                  <geom size="0.082 0.01 0.01" pos="0.0 -0.0 0.06" quat="0.500398 -0.5 -0.499602 0.5" type="box" class="collision" name="right_geom_30" />
+                  <geom size="0.017 0.045 0.0125" pos="-0.0760961 -0.03 0.032" quat="0.819648 0 -0.572867 0" type="box" class="collision" name="right_geom_32" />
+                  <camera name="right_piper_wrist_camera" pos="-0.0736489853347 -0.0125116037466 0.0390536516157" fovy="58" quat="0.124246900897 0.695800087327 -0.695564000441 -0.128901774172" />
+                  <site name="right_attachment_site" size="0.01" pos="0 0 0.1" rgba="1 0 0 1" group="1" />
+                  <site name="right_grasp_center" size="0.006" pos="0 0 0.11003" rgba="0 1 0 1" group="1" />
+                  <body name="right_link7" pos="0 0 0.13503" quat="0.707105 0.707108 0 0">
+                    <inertial pos="0.000277817 -0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="1.45133e-05 1.0004e-05 5.87021e-06" />
+                    <joint name="right_joint7" pos="0 0 0" axis="0 0 -1" type="slide" range="0 0.05" damping="2" armature="0.01" frictionloss="0.1" />
+                    <geom name="right_link7_collision" size="0.01 0.03  0.002" pos="0.0 -0.025 -0.003" quat="1 0 0 0" type="box" class="collision" />
+                  </body>
+                  <body name="right_link8" pos="0 0 0.13503" quat="0.707105 -0.707108 0 0">
+                    <inertial pos="0.000277817 0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="1.45133e-05 1.0004e-05 5.87021e-06" />
+                    <joint name="right_joint8" pos="0 0 0" axis="0 0 1" type="slide" range="-0.05 0" damping="2" armature="0.01" frictionloss="0.1" />
+                    <geom name="right_link8_collision" size="0.01 0.03  0.002" pos="0.0 0.025 -0.003" quat="1 0 0 0" type="box" class="collision" />
+                  </body>
+                  <body name="right_d435i_visual" pos="-0.0721492992284 -0.0300388160751 0.0429636093614" quat="0.695564000441 0.128901774172 0.124246900897 0.695800087327">
+                    </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="cooperative_object" pos="0 -.18 .895">
+      <freejoint name="cooperative_object_freejoint" />
+      <geom name="cooperative_object_geom" type="box" size=".14 .0325 .035" mass=".15" rgba=".62 .35 .18 1" friction=".9 .01 .001" condim="4" />
+    </body>
+  </worldbody>
+  <equality>
+    <joint name="left_parallel_gripper" joint1="left_joint8" joint2="left_joint7" polycoef="0 -1 0 0 0" solref="0.004 1" solimp="0.999 0.999 0.001 0.5 2" />
+    <joint name="right_parallel_gripper" joint1="right_joint8" joint2="right_joint7" polycoef="0 -1 0 0 0" solref="0.004 1" solimp="0.999 0.999 0.001 0.5 2" />
+  </equality>
+  <actuator>
+    <motor name="left_joint1" ctrlrange="-32 32" joint="left_joint1" />
+    <motor name="left_joint2" ctrlrange="-32 32" joint="left_joint2" />
+    <motor name="left_joint3" ctrlrange="-32 32" joint="left_joint3" />
+    <motor name="left_joint4" ctrlrange="-8 8" joint="left_joint4" />
+    <motor name="left_joint5" ctrlrange="-8 8" joint="left_joint5" />
+    <motor name="left_joint6" ctrlrange="-8 8" joint="left_joint6" />
+    <motor name="left_gripper" ctrlrange="-20 20" joint="left_joint7" gear="1" forcerange="-20 20" />
+    <motor name="right_joint1" ctrlrange="-32 32" joint="right_joint1" />
+    <motor name="right_joint2" ctrlrange="-32 32" joint="right_joint2" />
+    <motor name="right_joint3" ctrlrange="-32 32" joint="right_joint3" />
+    <motor name="right_joint4" ctrlrange="-8 8" joint="right_joint4" />
+    <motor name="right_joint5" ctrlrange="-8 8" joint="right_joint5" />
+    <motor name="right_joint6" ctrlrange="-8 8" joint="right_joint6" />
+    <motor name="right_gripper" ctrlrange="-20 20" joint="right_joint7" gear="1" forcerange="-20 20" />
+  </actuator>
+  <keyframe>
+    <key name="preview_home" qpos="0 0.8 -0.8 0 0.5 0 0.035 -0.035 0 0.8 -0.8 0 0.5 0 0.035 -0.035 0 -0.18 0.895 1 0 0 0" />
+  </keyframe>
+</mujoco>

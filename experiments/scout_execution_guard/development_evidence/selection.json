@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "chosen_hold_steps": 1,
+  "restoration_iterations": 6,
+  "reference_reserve_policy": "actuator_full_force_headroom",
+  "reference_speed_reserve_mps": 0.08099529002966979,
+  "constructor_reference_speed_reserve": null,
+  "acceleration_reserve_mps2": 0.005,
+  "inverse_residual_tolerance": 1e-07,
+  "engineering_scope": "Original 24 development starts and six pre-existing step/turn/stop inputs only; immediate and fixed 2.1 ms imposed-miss mechanism profiles; labelled branch injections. Retained 48 starts are not used to tune new guard parameters. Fixed MPC N=12 is unchanged. No formal timing or strict safety claim.",
+  "selection_reason": "Select minimal L1 strict raw admission plus bounded restoration to prevent known-invalid proposals from normal dispatch. Analytic reference headroom restores conditional full signed actuator authority within its wheel-state range. Preserve its observed execution-cost/settle penalty and held-command violations. Reject L3 because it sharply increases work and exhausted unsafe holds.",
+  "all_candidates": [
+    {
+      "hold_steps": 1,
+      "reference_reserve_policy": "fixed_explicit",
+      "reference_speed_reserve_mps": 0.05,
+      "selected": false
+    },
+    {
+      "hold_steps": 3,
+      "reference_reserve_policy": "fixed_explicit",
+      "reference_speed_reserve_mps": 0.05,
+      "selected": false,
+      "reason": "Retained failed finite-hold candidate; not recursively feasible."
+    },
+    {
+      "hold_steps": 1,
+      "reference_reserve_policy": "actuator_full_force_headroom",
+      "reference_speed_reserve_mps": 0.08099529002966979,
+      "selected": true
+    }
+  ],
+  "limitations": [
+    "A failed admission search returns explicitly unaccepted current-command hold, not a certified safe command.",
+    "Deadline overruns discard a valid computed result and can make the previously applied command unsafe on a subsequent step.",
+    "Reference reserve proves conditional actuator authority, not invariance.",
+    "Safe inverse-unconverged returns remain labelled unconverged to the original desired target.",
+    "These local engineering CPU observations are not formal soar latency results."
+  ],
+  "evidence_sha256": {
+    "experiments/scout_execution_guard/development_evidence/README.md": "03375eec4ea6f616eb97f40dee0cd872e91f9e57ef545023fe9332ca7779ef56",
+    "experiments/scout_execution_guard/development_evidence/analytic_24_development_census.json": "12428aa41e9396e92d2f9cd2756bd21508f630d3681a5fdcdf40d3575e6d28e7",
+    "experiments/scout_execution_guard/development_evidence/analytic_headroom.json": "568610fe719d5fcb70834a912890f64ca1212efc204663b3d8482d7d5605b5b2",
+    "experiments/scout_execution_guard/development_evidence/analytic_six_step_census.json": "0c68979a7b01c165f131e913c8c7537a78b93bb1a4d86d8d0f4f46b6107b8786",
+    "experiments/scout_execution_guard/development_evidence/branch_tests.json": "394b481d380461ccdc23e57c10f99a993d4fb61b4faf1040cd1b54d4a5c5d6c1",
+    "experiments/scout_execution_guard/development_evidence/headroom_actuator_source.py": "f91ead0c9b273ac030b0abdddc18fcc75f4333d6d8e30ca229dd941ab0182e57",
+    "experiments/scout_execution_guard/development_evidence/headroom_step_source.py": "5b9571291e8f23448f5967a7640409055ea9e5d393736f88afb6028b6199ed0d",
+    "experiments/scout_execution_guard/development_evidence/headroom_task_source.py": "6ccf6f595c3554a0ccefd328d4614e6afefe3976725ec77eceeeb65515e64289",
+    "experiments/scout_execution_guard/development_evidence/hold_census_source.py": "1bc049e37409ab0c2480a398766bc48cd7f336fdca1858969ec6e8c05d1f22bb",
+    "experiments/scout_execution_guard/development_evidence/previous_failure_diagnosis.json": "74e1d5aca77b9b0c1d33080bb0aa5f14e8ded98517d0c153391bfa4302af44df",
+    "experiments/scout_execution_guard/development_evidence/six_step_census.json": "ecb5193054292ca6c9330aea269b057bccd996331d88da2af92383feca09174c",
+    "experiments/scout_execution_guard/development_evidence/summary.json": "54c613a56814a04e5ba12b6573f3f1fe47c964d0269786a07ae703046f32b5b8"
+  },
+  "selected_actuator_sha256": "8895f6c4aa95b50a25b08d42782254630ffaa150fa26226466c1dc14929711d4",
+  "development_entrypoint_sha256": "7edf0a496dd1cd8ca5e67e28b0b719378aadf39eaa365f56b4264c46a759481c"
+}

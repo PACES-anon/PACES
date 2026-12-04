@@ -1,0 +1,209 @@
+{
+  "title": "Fixed simulated debris-servicing example from Automatica 2025 Section 4.2",
+  "provenance": "Transparent equation/parameter reconstruction; not author code or author trajectories",
+  "theta_s": 0.0123,
+  "dt_s": 11.7,
+  "eta_rad_s": 0.0010512820512820513,
+  "position_scale_m": 18096.371207614517,
+  "velocity_scale_m_s": 19.024390243902438,
+  "physical_x0_m": [
+    -39.55323854848305,
+    9.887857227840573,
+    0.0
+  ],
+  "acceleration_limit_m_s2": 0.02,
+  "port_radius_m": 1.5,
+  "capture_radius_m": 1.7,
+  "half_cone_rad": 0.5235987755982988,
+  "spin_period_s": 500.0,
+  "phase_rad": 2.8966247556526112,
+  "phase_choice": "Initial docking axis aligned with exact published x0; author phase unavailable",
+  "phase_validation": "Assumption1 initial feasibility only, before timed comparison; provisional pi was infeasible at stage2",
+  "rotation_sign": 1,
+  "disturbance_halfwidth": [
+    1e-06,
+    1e-06,
+    1e-06,
+    0.0005,
+    0.0005,
+    0.0005
+  ],
+  "disturbance_law": "Independent uniform box samples, numpy PCG64; disturbances applied once per Eq.22 slot",
+  "cases": [
+    {
+      "case_id": "orbital_00",
+      "seed": 2026111100,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_01",
+      "seed": 2026111101,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_02",
+      "seed": 2026111102,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_03",
+      "seed": 2026111103,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_04",
+      "seed": 2026111104,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_05",
+      "seed": 2026111105,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_06",
+      "seed": 2026111106,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_07",
+      "seed": 2026111107,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_08",
+      "seed": 2026111108,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_09",
+      "seed": 2026111109,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_10",
+      "seed": 2026111110,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case_id": "orbital_11",
+      "seed": 2026111111,
+      "x0": [
+        -0.0021857,
+        0.0005464,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "horizon_cap": 96,
+  "max_slots": 120,
+  "gain_construction": "C=inv([B,A B])[3:]; K=-C A\u00b2+1.1 C A-0.3 C",
+  "gain_poles": [
+    0.5,
+    0.5,
+    0.5,
+    0.6,
+    0.6,
+    0.6
+  ],
+  "published_decrement": 0.58,
+  "reconstructed_decrement_lower_enclosure": 0.528364897125009,
+  "used_decrement": 0.528364897,
+  "norm": "one norm; gamma_z=100 and gamma_v=1",
+  "terminal_success": "Nk=1, reached terminal tube membership, sampled constraints; physical miss distance reported separately",
+  "deadlines_ms": [
+    50,
+    100
+  ],
+  "deadline_provenance": "Added compute-budget experiment; original sample period is 11.7 seconds",
+  "sources": {
+    "automatica": "https://doi.org/10.1016/j.automatica.2025.112465",
+    "author_pdf": "https://www3.diism.unisi.it/~giannibi/research/papers/ATCS_Automatica.pdf",
+    "predecessor": "https://doi.org/10.2514/1.G006340",
+    "predecessor_author_pdf": "https://www3.diism.unisi.it/~giannibi/research/papers/jgcd21.pdf"
+  },
+  "files": {
+    "model.npz": "f3d1831c74b33ee7f4eda09f0a770e9bdd3ba2598980fa60ff2d61ce97b5b66a",
+    "disturbances.npz": "b641c21144ab82a1fb687b23192f93218edded3e046c7c11809f0fc0590ff4f0"
+  }
+}

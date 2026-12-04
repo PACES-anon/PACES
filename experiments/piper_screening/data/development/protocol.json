@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "id": "fast-negative",
+      "duration_s": 5.4,
+      "q1_offset_rad": -0.035,
+      "dq1_initial_rad_s": -0.08
+    },
+    {
+      "id": "fast-positive",
+      "duration_s": 5.4,
+      "q1_offset_rad": 0.035,
+      "dq1_initial_rad_s": 0.08
+    },
+    {
+      "id": "slow-negative",
+      "duration_s": 6.6,
+      "q1_offset_rad": -0.035,
+      "dq1_initial_rad_s": -0.08
+    },
+    {
+      "id": "slow-positive",
+      "duration_s": 6.6,
+      "q1_offset_rad": 0.035,
+      "dq1_initial_rad_s": 0.08
+    }
+  ],
+  "horizons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "control_dt_s": 0.02,
+  "physics_dt_s": 0.002,
+  "episode_duration_s": 8.0,
+  "settling": {
+    "position_m": 0.005,
+    "orientation_rad": 0.035,
+    "tcp_speed_m_s": 0.015,
+    "joint_speed_rad_s": 0.05,
+    "dwell_s": 0.4
+  },
+  "terminal_preview_s": 0.24,
+  "delivery": "immediate, hold first torque until next release",
+  "reference": "Fig. 1 joint spline and Cartesian arc, time-rescaled by case duration",
+  "plant": "MuJoCo, original dynamics, joint and torque bounds, and solver tolerances",
+  "test_excluded": "Nominal 6 s, zero-offset/zero-rate trace is never used to rank horizons",
+  "execution_cost": "2 ms left-endpoint integral of 80 * squared joint tracking error + 0.45 * squared joint velocity tracking error + 0.003 * squared bias-relative six-axis torque",
+  "ranking": [
+    "maximize successes",
+    "minimize mean confirmed settling tick with failures assigned the final episode tick",
+    "minimize mean execution cost",
+    "smallest horizon"
+  ],
+  "validation": "At releases 0 and 200, rescore every command by a stage-wise rollout and compare the score with the corresponding full-scan candidate."
+}

@@ -1,0 +1,110 @@
+{
+  "threshold": 0.125,
+  "options": [
+    {
+      "threshold": 0.0,
+      "admissible": true,
+      "avoided_motion_qps": 0,
+      "bypassed_unproductive_motion": 586,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 0.0625,
+      "admissible": true,
+      "avoided_motion_qps": 1708,
+      "bypassed_unproductive_motion": 586,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 0.125,
+      "admissible": true,
+      "avoided_motion_qps": 1958,
+      "bypassed_unproductive_motion": 586,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 0.25,
+      "admissible": false,
+      "avoided_motion_qps": 1988,
+      "bypassed_unproductive_motion": 552,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 0.5,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 464,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 1.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 250,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 2.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 0,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 4.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 0,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 8.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 0,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 16.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 0,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 32.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 0,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    },
+    {
+      "threshold": 64.0,
+      "admissible": false,
+      "avoided_motion_qps": 1990,
+      "bypassed_unproductive_motion": 0,
+      "unproductive_motion": 586,
+      "avoided_hold_qps": 3188
+    }
+  ],
+  "cases": [
+    "fast-negative",
+    "fast-positive",
+    "slow-negative",
+    "slow-positive"
+  ],
+  "source_sha256": "eb83842ae8d36d68db7bb99037de50cf00b8a7f0ff0c907e69df53122de32348",
+  "design_sha256": "4d079d8d5f05a8781c42515fcc549264b8d32cbbbe162f7002068fb356f1e3ff",
+  "rule": "Bypass every unproductive moving input on each of four development trajectories. Retain all original hold savings in each case. Maximize total retained motion savings, then choose the smaller threshold. The nominal transfer is excluded."
+}

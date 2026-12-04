@@ -1,0 +1,98 @@
+{
+  "start": {
+    "cpu_model": "AMD Ryzen Threadripper PRO 7965WX 24-Cores",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9",
+    "affinity": [
+      23
+    ],
+    "sibling_cpus": "23,47",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      10.74072265625,
+      10.18896484375,
+      9.5908203125
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "end": {
+    "cpu_model": "AMD Ryzen Threadripper PRO 7965WX 24-Cores",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9",
+    "affinity": [
+      23
+    ],
+    "sibling_cpus": "23,47",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      10.9345703125,
+      10.2490234375,
+      9.6171875
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "sources": {
+    "experiments/piper_screening/frozen.py": "ab5c1193dadf94c014771c20232ca7fe2aa8f733a6515c96af7b7a64eb7312b7",
+    "experiments/piper_screening/benchmark_env.py": "4f212b93a6a38a769c2875cae0cede63da0262182e47da865bff95451ccc9bfa",
+    "experiments/piper_transfer/screening.py": "06db83ca1acc1033b108e96a6e429e750a0f5d8dec5d149b19410d98858874fa",
+    "experiments/piper_transfer/planner.py": "ca8913c75ecccdf17d61f761abed8f5c01978ed102f69ac1f9bd00a8efd4c44b"
+  },
+  "archive_sha256": "eafa03d280ec2444bcf13448459a2bb3c8d084e411f98fce8d27f2670ff47e6e",
+  "methods": [
+    "full",
+    "time",
+    "paces"
+  ],
+  "method_orders": [
+    [
+      "full",
+      "time",
+      "paces"
+    ],
+    [
+      "full",
+      "paces",
+      "time"
+    ],
+    [
+      "time",
+      "full",
+      "paces"
+    ],
+    [
+      "time",
+      "paces",
+      "full"
+    ],
+    [
+      "paces",
+      "full",
+      "time"
+    ],
+    [
+      "paces",
+      "time",
+      "full"
+    ]
+  ],
+  "scope": "Existing frozen arrays through canonical planning, screening, torque validation and queue copy.",
+  "repeats": "Six permutations per release; alternating forward and reverse archive sweeps. One warm-up per method."
+}

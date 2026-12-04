@@ -1,0 +1,39 @@
+{
+  "started_utc": "2026-11-19T05:59:58.041723+00:00",
+  "hostname": "soar",
+  "workers": 8,
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "clarabel": "0.11.1",
+    "mujoco": "3.10.0",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "native_sha256": {
+      "clarabel.clarabel": "b84b62df13711e2c45d7a8f58072c2d812c79480ff4b2dba9b98dc94036db44f",
+      "numpy._core._multiarray_umath": "273fd14efc4ca2bfedbdf941d00606c7932f2259cc8ca5b654938cc08d4ff66a",
+      "scipy.linalg._fblas": "cb029b1a4a3501ecf4a8de4e9fbbe17cde082348456221e8cc358062aff2403a",
+      "mujoco._functions": "9ba9ab1000ba43bb856fee292299eb27b5afb46a1cf1eecb211eba7b6154230a",
+      "libmujoco.so.3.10.0": "872b2954e9760b1df122e3c807a907ff806e1980099b00e15789ae67e08b75d5"
+    },
+    "affinity": [
+      6,
+      7,
+      8,
+      10,
+      11,
+      18,
+      19,
+      20
+    ],
+    "load": [
+      24.296875,
+      27.48388671875,
+      28.244140625
+    ]
+  },
+  "protocol_sha256": "ec9d5f825bc80f067cf3e17ed1fae0696bb438f8abfe89b3cff4b0c672cbed3b",
+  "runner_sha256": "1c33327e7314d00c254b7e88d8c84de9576f9cdc8a2b5c0b46447003d6e4545a",
+  "priority": 15,
+  "timing_endpoints": false
+}

@@ -1,0 +1,158 @@
+{
+  "selected_horizon": 10,
+  "development_archive_matches": 24,
+  "validation_archive_matches": 48,
+  "validated_full_paces": 48,
+  "immediate": {
+    "methods": {
+      "full": {
+        "successes": 48,
+        "episodes": 48,
+        "settle_s": 4.109416666666667,
+        "cost": 2.701512336122272,
+        "violation_ticks": {
+          "side_speed": 0,
+          "side_acceleration": 0,
+          "motor_speed": 0,
+          "motor_acceleration": 0
+        },
+        "max_applied_command_excess": 0.0
+      },
+      "paces": {
+        "successes": 48,
+        "episodes": 48,
+        "settle_s": 4.109416666666667,
+        "cost": 2.701512336122272,
+        "violation_ticks": {
+          "side_speed": 0,
+          "side_acceleration": 0,
+          "motor_speed": 0,
+          "motor_acceleration": 0
+        },
+        "max_applied_command_excess": 0.0
+      },
+      "fixed": {
+        "successes": 48,
+        "episodes": 48,
+        "settle_s": 4.367958333333333,
+        "cost": 2.703406749797766,
+        "violation_ticks": {
+          "side_speed": 0,
+          "side_acceleration": 0,
+          "motor_speed": 0,
+          "motor_acceleration": 0
+        },
+        "max_applied_command_excess": 0.0
+      }
+    },
+    "settle_vs_fixed_pct_ci95": [
+      -5.919050662494829,
+      -6.940453411276076,
+      -4.826086015154393
+    ],
+    "cost_vs_fixed_pct_ci95": [
+      -0.07007505162271999,
+      -0.2897082280895627,
+      0.13994242260564768
+    ],
+    "effect_by_distance": {
+      "far": [
+        -5.433592236281227,
+        0.1530576119974647
+      ],
+      "near": [
+        -6.552618848674108,
+        -1.9717307754427038
+      ]
+    },
+    "effect_by_turn": {
+      "left": [
+        -6.08357114508723,
+        -0.1442381877969745
+      ],
+      "right": [
+        -5.751377171693828,
+        0.011720321209929274
+      ]
+    },
+    "effect_by_initial_speed": {
+      "0.0": [
+        -6.001671132624542,
+        -0.02169731475220038
+      ],
+      "0.2": [
+        -7.245006500413664,
+        -0.0672549660284294
+      ],
+      "0.4": [
+        -4.603087100330761,
+        -0.13860258918697577
+      ]
+    },
+    "effect_by_stratum": {
+      "far_left_speed0": [
+        -4.744969583528302,
+        -0.052237213766981316
+      ],
+      "far_left_speed1": [
+        -6.2835171506627425,
+        -0.18423290405223947
+      ],
+      "far_left_speed2": [
+        -5.994521702486333,
+        0.3487309946609507
+      ],
+      "far_right_speed0": [
+        -6.3391442155309115,
+        0.22357795769734068
+      ],
+      "far_right_speed1": [
+        -5.9114793856103525,
+        0.26541403828601595
+      ],
+      "far_right_speed2": [
+        -3.257714224276964,
+        0.4661434088343741
+      ],
+      "near_left_speed0": [
+        -6.5214275476566,
+        -0.715537615901185
+      ],
+      "near_left_speed1": [
+        -8.925318761384338,
+        -1.2582304884353745
+      ],
+      "near_left_speed2": [
+        -4.9204714498226165,
+        -2.237351333665527
+      ],
+      "near_right_speed0": [
+        -6.921859260325225,
+        -1.1827767383890686
+      ],
+      "near_right_speed1": [
+        -8.790415704388,
+        -0.9527037428887941
+      ],
+      "near_right_speed2": [
+        -4.206675811614091,
+        -4.931860268286659
+      ]
+    },
+    "starts_settling_faster": 45
+  },
+  "development_episodes": 1392,
+  "validation_episodes": 96,
+  "elapsed_wall_s": 573.1424477891997,
+  "finished_utc": "2026-11-19T06:09:31.184171+00:00",
+  "source_episodes_sha256": {
+    "development": "6c667b967e20825e5b97f280eef2e605ec7da2cba44772b0abf9c1936d75bc6b",
+    "immediate": "71b8406bd8fe1114570ec07e633f7fe4d105e796525512067556471d99809f3a"
+  },
+  "checksums": {
+    "development.jsonl.gz": "a91f1608d340ac608f9f12200cabeab7d441aba3e4f65aa67c2c0972840205cd",
+    "environment.json": "8e20c7947ada021b1e362e32a0d5e1d545da5bc7074b812dda29720bed9793ca",
+    "selection.json": "a3d588c792a252eea0ee60b611afe5f2046d06a0ddc378dbd502f9759de5cdb0",
+    "validation.jsonl.gz": "e53ce09fa13caa084d563e06f166627257c5e6173fe3f2cde337b0012d2eaa15"
+  }
+}

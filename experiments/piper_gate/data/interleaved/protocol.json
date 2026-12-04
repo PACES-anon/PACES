@@ -1,0 +1,341 @@
+{
+  "protocol_version": 4,
+  "physics_dt_s": 0.002,
+  "control_dt_s": 0.02,
+  "reference_duration_s": 6.0,
+  "episode_duration_s": 8.0,
+  "settling": {
+    "position_m": 0.005,
+    "orientation_rad": 0.035,
+    "tcp_speed_m_s": 0.015,
+    "joint_speed_rad_s": 0.05,
+    "dwell_s": 0.4
+  },
+  "horizons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "joint_order": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6"
+  ],
+  "command_unit": "N m",
+  "selection": "independent plants for full, original PACES and gated PACES",
+  "delivery": "Measure observation through validated queue copy separately per controller and release. Charge only that controller's own time to its simulated nonpreemptive worker. 2 ms delivery ticks.",
+  "objective": {
+    "running_position": 80.0,
+    "running_velocity": 0.45,
+    "running_bias_relative_torque": 0.003,
+    "time_per_s": 0.02,
+    "terminal_position": 10.0,
+    "terminal_velocity": 0.06,
+    "terminal_target": "last row of the common longest reference window"
+  },
+  "solver_tolerances": {
+    "primal": 1e-09,
+    "stationarity": 1e-07
+  },
+  "source_sha256": {
+    "figure_source/platforms/piper.py": "f35df85976420d667c09d0f18f661c3c2325932da677eebfa38800af4cfa9d07",
+    "figure_source/platforms/piper_collision.xml": "55c5cf5f2325a746593cb685eaddaf1df8c23d1a42317ee3e801d82c10390930",
+    "figure_source/platforms/piper_trace.csv": "96d15640a625774515c51718b5820ba8b38224e90e13ffad8c4fe56719040066",
+    "experiments/piper_transfer/plant.py": "a7923c8b9b2c8bca1a632105ebd038253d5a8c66b395a21208a6f41d66b9f870",
+    "experiments/piper_transfer/planner.py": "ca8913c75ecccdf17d61f761abed8f5c01978ed102f69ac1f9bd00a8efd4c44b",
+    "experiments/piper_transfer/run.py": "1ebe2b20dfd8232fc53808895ef5a8eebf62accc322c17af9d8d9891032a95a1",
+    "experiments/piper_gate/delayed.py": "810f1d41eaa1d8cd1e18f6e788c66cb163c9c3a38ec37a43542bc703b26c3c17",
+    "experiments/piper_screening/gated.py": "d9c182ae061616e09bee902c225c042df43c12b7b44f67211a13a775b7b14f6e",
+    "experiments/piper_screening/benchmark_env.py": "4f212b93a6a38a769c2875cae0cede63da0262182e47da865bff95451ccc9bfa",
+    "experiments/piper_transfer/screening.py": "06db83ca1acc1033b108e96a6e429e750a0f5d8dec5d149b19410d98858874fa",
+    "experiments/piper_transfer/delayed.py": "cf632c9870f78ed415164563d5d9977ad2ca626a8078697835dc79e63de47db1",
+    "experiments/piper_gate/interleaved.py": "a08a6a0b9a11c7641e424c1f3a8b493adf04e6559e0a065068ddafe3953aa383"
+  },
+  "environment": {
+    "cpu_model": "AMD Ryzen Threadripper PRO 7965WX 24-Cores",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9",
+    "affinity": [
+      23
+    ],
+    "sibling_cpus": "23,47",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "mujoco": "3.10.0",
+    "gc_enabled": true,
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "load_average": [
+      9.3876953125,
+      9.11669921875,
+      9.24169921875
+    ],
+    "physical_host_exclusive": "unverified"
+  },
+  "ordering": "At slot j (zero-based) in round r (one-based) execute ORDERS[(j+r-1) % 6]. Within each round, execute the entire budget triplet before switching budget. Alternate 50/100 and 100/50 ms across rounds. One warm-up per method before recording.",
+  "orders": [
+    [
+      "full",
+      "paces",
+      "gated"
+    ],
+    [
+      "paces",
+      "gated",
+      "full"
+    ],
+    [
+      "gated",
+      "full",
+      "paces"
+    ],
+    [
+      "gated",
+      "paces",
+      "full"
+    ],
+    [
+      "paces",
+      "full",
+      "gated"
+    ],
+    [
+      "full",
+      "gated",
+      "paces"
+    ]
+  ],
+  "phase_definition": "Release tick < 3000 is motion; all later releases belong to hold.",
+  "archive": "Full returned queues, raw service times and diagnostics; SHA-256 of each frozen input and each original measured physical channel. Recover complete measured arrays by deterministic replay on the benchmark host.",
+  "schedule": [
+    {
+      "round": 1,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r01-50-full"
+    },
+    {
+      "round": 1,
+      "budget_ms": 50,
+      "method": "paces",
+      "directory": "r01-50-paces"
+    },
+    {
+      "round": 1,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r01-50-gated"
+    },
+    {
+      "round": 1,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r01-100-full"
+    },
+    {
+      "round": 1,
+      "budget_ms": 100,
+      "method": "paces",
+      "directory": "r01-100-paces"
+    },
+    {
+      "round": 1,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r01-100-gated"
+    },
+    {
+      "round": 2,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r02-100-full"
+    },
+    {
+      "round": 2,
+      "budget_ms": 100,
+      "method": "paces",
+      "directory": "r02-100-paces"
+    },
+    {
+      "round": 2,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r02-100-gated"
+    },
+    {
+      "round": 2,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r02-50-full"
+    },
+    {
+      "round": 2,
+      "budget_ms": 50,
+      "method": "paces",
+      "directory": "r02-50-paces"
+    },
+    {
+      "round": 2,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r02-50-gated"
+    },
+    {
+      "round": 3,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r03-50-full"
+    },
+    {
+      "round": 3,
+      "budget_ms": 50,
+      "method": "paces",
+      "directory": "r03-50-paces"
+    },
+    {
+      "round": 3,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r03-50-gated"
+    },
+    {
+      "round": 3,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r03-100-full"
+    },
+    {
+      "round": 3,
+      "budget_ms": 100,
+      "method": "paces",
+      "directory": "r03-100-paces"
+    },
+    {
+      "round": 3,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r03-100-gated"
+    },
+    {
+      "round": 4,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r04-100-full"
+    },
+    {
+      "round": 4,
+      "budget_ms": 100,
+      "method": "paces",
+      "directory": "r04-100-paces"
+    },
+    {
+      "round": 4,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r04-100-gated"
+    },
+    {
+      "round": 4,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r04-50-full"
+    },
+    {
+      "round": 4,
+      "budget_ms": 50,
+      "method": "paces",
+      "directory": "r04-50-paces"
+    },
+    {
+      "round": 4,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r04-50-gated"
+    },
+    {
+      "round": 5,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r05-50-full"
+    },
+    {
+      "round": 5,
+      "budget_ms": 50,
+      "method": "paces",
+      "directory": "r05-50-paces"
+    },
+    {
+      "round": 5,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r05-50-gated"
+    },
+    {
+      "round": 5,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r05-100-full"
+    },
+    {
+      "round": 5,
+      "budget_ms": 100,
+      "method": "paces",
+      "directory": "r05-100-paces"
+    },
+    {
+      "round": 5,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r05-100-gated"
+    },
+    {
+      "round": 6,
+      "budget_ms": 100,
+      "method": "full",
+      "directory": "r06-100-full"
+    },
+    {
+      "round": 6,
+      "budget_ms": 100,
+      "method": "paces",
+      "directory": "r06-100-paces"
+    },
+    {
+      "round": 6,
+      "budget_ms": 100,
+      "method": "gated",
+      "directory": "r06-100-gated"
+    },
+    {
+      "round": 6,
+      "budget_ms": 50,
+      "method": "full",
+      "directory": "r06-50-full"
+    },
+    {
+      "round": 6,
+      "budget_ms": 50,
+      "method": "paces",
+      "directory": "r06-50-paces"
+    },
+    {
+      "round": 6,
+      "budget_ms": 50,
+      "method": "gated",
+      "directory": "r06-50-gated"
+    }
+  ]
+}

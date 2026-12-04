@@ -1,0 +1,19 @@
+{
+  "records": 144,
+  "passes": 6,
+  "total_checks": 6048,
+  "valid_pairs": 1008,
+  "same_exclusions": 1008,
+  "exclusions_orig": 576,
+  "exclusions_rump": 576,
+  "lazy_escalations": 0,
+  "max_rel_diff": 3.4928698996336133e-13,
+  "orig_p50_us": 430.687,
+  "orig_p95_us": 454.833,
+  "rump_single_p50_us": 50.125,
+  "rump_single_p95_us": 54.06524999999999,
+  "rump_batch_p50_us": 32.917,
+  "rump_batch_p95_us": 35.28484999999999,
+  "speedup_single_p95": 8.412668026135089,
+  "speedup_batch_p95": 12.890319783136393
+}
